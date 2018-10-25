@@ -574,7 +574,7 @@ This might occur if you are using external sound cards like *pHat BEAT* or the l
 
 This could happen if you are using an external soundcard. Generally, if you have audio troubles, try searching the web, because it might get complicated. But try this first:
 
-Learn here why [to specify the audio iFace](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/MANUAL.md#settingsaudio_iface_name) in the file `settings/Audio_iFace_Name`. 
+Learn here why [to specify the audio iFace](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/MANUAL.md#settingsaudio_iface_name) in the file `settings/Audio_iFace_Name`. 
 
 If that doesn't work, check if the device is recognised by your Pi:
 ~~~
