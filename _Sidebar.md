@@ -2,5 +2,7 @@
 ## Installation
 
 * OS Stretch
-  * [Install](INSTALL-stretch.md)
-  * Configure
+  * [Install](INSTALL-stretch)
+  * [Configure](CONFIGURE-stretch)
+* [Manual](MANUAL)
+  * [Troubleshooting](MANUAL#faq)
