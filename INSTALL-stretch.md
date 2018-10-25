@@ -2,9 +2,9 @@
 
 *Written for an tested on Raspbian GNU/Linux 9.4 (stretch) Kernel version: 4.14*
 
-The installation is the first step to get your Phoniebox up and running. Once you have done this, proceed to the [configuration](CONFIGURE-stretch.md).
+The installation is the first step to get your Phoniebox up and running. Once you have done this, proceed to the [configuration](CONFIGURE-stretch).
 
-And Once you finished with the configuration, read the [manual](MANUAL.md) to add audio files and RFID cards.
+And Once you finished with the configuration, read the [manual](MANUAL) to add audio files and RFID cards.
 
 This project has been tested on Raspberry Pi model 1, 2, 3 HiFiBerry and Zero.
 
@@ -45,7 +45,7 @@ Install and configure via SSH: if you need to install and configure the Phoniebo
 
 IMPORTANT: if you want to be sure that you have the same system running that this documentation was written for, you need to use the stretch distribution which you can download here: [2018-03-13-raspbian-stretch.zip](https://downloads.raspberrypi.org/raspbian/images/raspbian-2018-03-14/2018-03-13-raspbian-stretch.zip).
 
-After you downloaded the `zip` file, follow the instructions on the official [INSTALLING OPERATING SYSTEM IMAGES](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) page. I have used [etcher](https://etcher.io/) to make the SD card as described.
+After you downloaded the `zip` file, follow the instructions on the official [INSTALLING OPERATING SYSTEM IMAGES](https://www.raspberrypi.org/documentation/installation/installing-images/README) page. I have used [etcher](https://etcher.io/) to make the SD card as described.
 
 Plug the SD into your Pi, connect keyboard, monitor and mouse. And fire it up.
 
@@ -415,7 +415,7 @@ Find these options and change to the following:
 * `user "root"`
 * `auto_update "yes"` (you have to remove the # in front of that line)
 
-Maybe you need to change the audio iFace in the config file, too. By default it uses `PCM` which should work out of the box. If it does not work, try `Master` or `Speakers`. Here you can find more information on [how to find the right audio iFace name](CONFIGURE-stretch.md#configAudioIFace) in the section 'Create settings for audio playout'.
+Maybe you need to change the audio iFace in the config file, too. By default it uses `PCM` which should work out of the box. If it does not work, try `Master` or `Speakers`. Here you can find more information on [how to find the right audio iFace name](CONFIGURE-stretch#configAudioIFace) in the section 'Create settings for audio playout'.
 
 * `mixer_control "yourAudioIfaceNameHere"` (you need to uncomment this line and change the audio iFace shortname)
 
@@ -441,7 +441,7 @@ sudo reboot
 
 # Configure the Phoniebox
 
-Continue with the configuration in the file [`CONFIGURE-stretch.md`](CONFIGURE-stretch.md).
+Continue with the configuration in the file [`CONFIGURE-stretch.md`](CONFIGURE-stretch).
 
 # APPENDIX
 

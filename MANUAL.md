@@ -1,7 +1,7 @@
 # Phoniebox Manual
 
 Before you can run the Phoniebox, you need to have it installed and configured.
-Make sure to go through the [installation](INSTALL-stretch.md) and [configuration](CONFIGURE-stretch.md) first.
+Make sure to go through the [installation](INSTALL-stretch) and [configuration](CONFIGURE-stretch) first.
 
 In this manual you will learn:
 
@@ -438,9 +438,9 @@ mpc update
 
 The Pi onboard audio quality is not the best. If you don't intend to go with an external USB card, these hints might help to improve the quality. Please share your experience in the "issues" section on github. These suggestions might depend on your operating system, so don't just throw them all in the mix :) Here you can find a [good list of audio improvements to try](https://github.com/superjamie/lazyweb/wiki/Raspberry-Pi-3.5mm-Audio-Hiss). What seems to work for many:
 
-* **Setting 'audio dither'**: The onboard audio output uses config options to change the way the analogue audio is driven, and whether some firmware features are enabled or not. See the official Raspberry page for [more information on `disable_audio_dither` and `enable_audio_dither`](https://www.raspberrypi.org/documentation/configuration/config-txt/audio.md).
+* **Setting 'audio dither'**: The onboard audio output uses config options to change the way the analogue audio is driven, and whether some firmware features are enabled or not. See the official Raspberry page for [more information on `disable_audio_dither` and `enable_audio_dither`](https://www.raspberrypi.org/documentation/configuration/config-txt/audio).
 * **Settings for PMW driver**: Available in newer Raspbian as of Feb 2016  is a PWM audio driver that significantly increases the audio quality available from the 3.5mm TRRS jack. In `/boot/config.txt` add the following line: `audio_pwm_mode=2`
-* **Firmware update**:  If you want to update the RPI firmware, this is the right point to do so. This manual was written for the default firmware. Read more about how to update and why you might want to give it a try in a separate [Firmware Update document](FIRMWARE_UPDATE.md).
+* **Firmware update**:  If you want to update the RPI firmware, this is the right point to do so. This manual was written for the default firmware. Read more about how to update and why you might want to give it a try in a separate [Firmware Update document](FIRMWARE_UPDATE).
 
 ## <a name="changewifisettings"></a>I am moving, how do I get the Phoniebox into my new WiFi network?
 
@@ -454,7 +454,7 @@ $ startx
 ~~~
 And you are good to go.
 
-If you want to do it in the command line, here you can read more about the [WiFi configuration in the terminal on a Raspberry Pi](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md).
+If you want to do it in the command line, here you can read more about the [WiFi configuration in the terminal on a Raspberry Pi](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli).
 
 What you need to do, in a nutshell: open the file with your WiFi SSID and password.
 
@@ -574,7 +574,7 @@ This might occur if you are using external sound cards like *pHat BEAT* or the l
 
 This could happen if you are using an external soundcard. Generally, if you have audio troubles, try searching the web, because it might get complicated. But try this first:
 
-Learn here why [to specify the audio iFace](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/MANUAL.md#settingsaudio_iface_name) in the file `settings/Audio_iFace_Name`. 
+Learn here why [to specify the audio iFace](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/MANUAL#settingsaudio_iface_name) in the file `settings/Audio_iFace_Name`. 
 
 If that doesn't work, check if the device is recognised by your Pi:
 ~~~
@@ -701,7 +701,7 @@ Run this script every minute by adding the following line via crontab:
 
 There could be many reasons why the RFID Reader is not working reliably or behaves strangely. This could be due to a weak power supply or an insuficient power bank. Worth trying out before you try anything else.
 
-If you used the install script, you might have forgotten to register your RFID card reader. See the section *Register your USB device for the Phoniebox* inside [CONFIGURE-stretch.md](CONFIGURE-stretch.md) (if you are still running *jessie*, see [CONFIGURE-jessie.md](CONFIGURE-jessie.md). 
+If you used the install script, you might have forgotten to register your RFID card reader. See the section *Register your USB device for the Phoniebox* inside [CONFIGURE-stretch.md](CONFIGURE-stretch) (if you are still running *jessie*, see [CONFIGURE-jessie.md](CONFIGURE-jessie). 
 
 ## How can I disable the beeping noixe of the RFID Reader?
 

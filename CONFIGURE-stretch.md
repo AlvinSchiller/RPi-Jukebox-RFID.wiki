@@ -2,9 +2,9 @@
 
 *Written for an tested on Raspbian GNU/Linux 9.4 (stretch) Kernel version: 4.14*
 
-This is the second step. Make sure to go through the [installation](INSTALL-stretch.md) first.
+This is the second step. Make sure to go through the [installation](INSTALL-stretch) first.
 
-Once you finished with the configuration, read the [manual](MANUAL.md) to add audio files and RFID cards.
+Once you finished with the configuration, read the [manual](MANUAL) to add audio files and RFID cards.
 
 ## Identify and configure your RFID reader
 
@@ -171,8 +171,8 @@ Once the software is all in place, make sure the hardware is connected correctly
 
 # Push buttons (GPIO) for volume control and the like
 
-Adding control buttons for volume, skipping tracks, pause, play, read the [GPIO buttons installation guide](GPIO-BUTTONS.md).
+Adding control buttons for volume, skipping tracks, pause, play, read the [GPIO buttons installation guide](GPIO-BUTTONS).
 
 # Phoniebox manual
 
-Now the installation and configuration are complete. Time to read the manual of the Phoniebox to add songs, web streams, register new cards and so on. Read the [`MANUAL.md`](MANUAL.md).
+Now the installation and configuration are complete. Time to read the manual of the Phoniebox to add songs, web streams, register new cards and so on. Read the [`MANUAL.md`](MANUAL).
