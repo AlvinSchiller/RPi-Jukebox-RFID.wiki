@@ -1,6 +1,6 @@
-<hr>
 <small>
-* GitHub Code: []()
+
+* Code: [https://github.com/MiczFlor/RPi-Jukebox-RFID](https://github.com/MiczFlor/RPi-Jukebox-RFID)
 * Phoniebox home page: [English](http://phoniebox.de/index.php?l=en) | [Deutsch](http://phoniebox.de/)
 
 <hr>
