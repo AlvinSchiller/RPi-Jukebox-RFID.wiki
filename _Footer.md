@@ -1,14 +1,11 @@
 <hr>
 <small>
-<ul>
-<li>GitHub Code: <a href=''></a></li>
-<li>Phoniebox home page: <a href='http://phoniebox.de/index.php?l=en'>English</a> | <a href='http://phoniebox.de/'>Deutsch</a></li>
-</ul>
+* GitHub Code: []()
+* Phoniebox home page: [English](http://phoniebox.de/index.php?l=en) | [Deutsch](http://phoniebox.de/)
+
 <hr>
-<p>
+
 Phoniebox is a contactless jukebox for the Raspberry Pi, playing audio files, playlists, podcasts, web streams and spotify triggered by RFID cards. All plug and play via USB, no soldering iron needed. Update: if you must, it now also features a howto for adding GPIO buttons controls.
-</p>
-<p>
-Visit <a href='http://phoniebox.de/'>Phoniebox.de</a>
-</p>
+
+Visit [Phoniebox.de](http://phoniebox.de/)
 </small>
