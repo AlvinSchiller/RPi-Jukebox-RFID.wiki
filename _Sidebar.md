@@ -9,9 +9,13 @@
 
 # Specials
 
-## Soundcards
+## Soundcards & Audio
+
+* [Volume control with rotary knob](Audio-RotaryKnobVolume)
 
 ## Bluetooth
+
+* [Connecting Bluetooth device to Phoniebox](Bluetooth)
 
 ## AirPlay
 
