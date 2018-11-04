@@ -399,6 +399,12 @@ sudo chown -R pi:www-data /home/pi/RPi-Jukebox-RFID/htdocs
 sudo chmod -R 775 /home/pi/RPi-Jukebox-RFID/htdocs
 ~~~~
 
+If your audiofiles are not in the `shared` folder, you may want to make them accessible by the web server as well:
+~~~~
+sudo chown -R pi:www-data /path/to/your/audiofiles
+sudo chmod -R 775 /path/to/your/audiofiles
+~~~~
+
 ## Install MPD, the music player daemon
 
 [Music Player Daemon](https://www.musicpd.org/) (MPD) is a flexible, powerful, server-side application for playing music. Through plugins and libraries it can play a variety of sound files while being controlled by its network protocol. While MPD is running in the background, MPC acts like a player 'on top'. 
