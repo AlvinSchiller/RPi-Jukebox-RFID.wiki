@@ -387,7 +387,7 @@ This assures that you can make changes to `config.php` which will not be affecte
 in the upstream repository.
 
 ~~~~
-sudo cp /home/pi/RPi-Jukebox-RFID/htconfig.php.sample /home/pi/RPi-Jukebox-RFID/htconfig.php
+sudo cp /home/pi/RPi-Jukebox-RFID/htdocs/config.php.sample /home/pi/RPi-Jukebox-RFID/config.php
 ~~~~
 
 Make sure the `shared` and `htdocs` folders are accessible by the web server:
