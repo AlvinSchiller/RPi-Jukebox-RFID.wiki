@@ -9,8 +9,8 @@
 
 # Specials
 
-## Soundcards & Audio
-
+## Hardware Buttons
+* [Using GPIO hardware buttons](Using-GPIO-hardware-buttons)
 * [Volume control with rotary knob](Audio-RotaryKnobVolume)
 
 ## Bluetooth
