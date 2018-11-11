@@ -10,7 +10,7 @@ From upper picture you see that you need to connect the PIN12 to ground to pullu
 My cabling doesn't look good but it just works.
 ![How I build this](img/PAM8403_shutdownpin.jpg)
 
-I connected the PIN12 to GPIO23 (PIN16). Now the amplifier is active when this GPIO is sending a signal to amplifier. If you want to to use another pin you need to change the script. in the next section. 
+I connected the PIN12 of PAM8403 board to GPIO23 (PIN16) of the Raspberry PI. Now the amplifier is active when this GPIO is sending a signal to amplifier. If you want to to use another pin you need to change the script. in the next section. 
 
 ## Setting up the software
 We need to run [GPIO Zero](https://gpiozero.readthedocs.io/en/stable/), a simple interface to GPIO devices with Raspberry Pi. GPIO Zero is installed by default in Raspbian Jessie. To install see the [installing](https://gpiozero.readthedocs.io/en/stable/installing.html) chapter on their site. Better safe than sorry, so lets install the packages on our machine:
