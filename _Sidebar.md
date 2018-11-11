@@ -13,6 +13,9 @@
 * [Using GPIO hardware buttons](Using-GPIO-hardware-buttons)
 * [Volume control with rotary knob](Audio-RotaryKnobVolume)
 
+## Hardware Hacks
+* [Hardware Hack PAM8403 Poweroff](Hardware-Hack-PAM8403-Poweroff)
+
 ## Bluetooth
 
 * [Connecting Bluetooth device to Phoniebox](Bluetooth)
