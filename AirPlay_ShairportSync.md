@@ -5,7 +5,7 @@
 
 I updated my installation of Phoniebox with AIRPLAY compability!
 Just want to share my experience here.
-I followed [this](https://github.com/mikebrady/shairport-sync/blob/master/INSTALL#build-and-install) step by step installation guide, on top of the running phoniebox.
+I followed [this](https://github.com/mikebrady/shairport-sync/blob/master/INSTALL.md) step by step installation guide, on top of the running phoniebox.
 
 Everything is just working fine and I can see no problems...
 I can now swipe cards to use phoniebox, and I can also send music from my iPhone to the Rpi.
