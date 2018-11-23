@@ -417,9 +417,10 @@ sudo nano /etc/mpd.conf
 Find these options and change to the following:
 
 * `music_directory "/home/pi/RPi-Jukebox-RFID/shared/audiofolders"`
-* `playlist_directory "/tmp"`
+* `playlist_directory "/home/pi/RPi-Jukebox-RFID/playlists"`
 * `user "root"`
 * `auto_update "yes"` (you have to remove the # in front of that line)
+* `auto_update_depth "10"` (remove the # and change the value to 10)
 
 Maybe you need to change the audio iFace in the config file, too. By default it uses `PCM` which should work out of the box. If it does not work, try `Master` or `Speakers`. Here you can find more information on [how to find the right audio iFace name](CONFIGURE-stretch#configAudioIFace) in the section 'Create settings for audio playout'.
 
