@@ -22,3 +22,13 @@ Every Phoniebox is an individual! This is one of the most inspiring and gratifyi
 
 **See more innovation, upcycling and creativity in the [Phoniebox Gallery](GALLERY) or visit and share the project's homepage at [phoniebox.de](http://phoniebox.de/). There is also an [english Phoniebox page](http://phoniebox.de/index.php?l=en).**
 
+## Reporting bugs
+
+To make maintenance easier for everyone, please run the following script 
+and post the results when reporting a bug.
+(Note: the results contain some personal information like IP or SSID.
+You might want to erase some of it before sharing with the bug report.)
+~~~
+/home/pi/RPi-Jukebox-RFID/scripts/helperscripts/Analytics_AfterInstallScript.sh 
+~~~
+Just copy this line and paste it into your terminal on the pi.
