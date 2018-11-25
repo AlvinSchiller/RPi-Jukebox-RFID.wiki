@@ -15,14 +15,14 @@ For the impatient: there is the one line script. If you have your
 * Raspberry Pi up and running on stretch and 
 * are connected to the Internet
 
-You need to decide if you want to install the pure Phoniebox version OR the version which supports Spotify as well. There are two different one liner scripts to pick from. Make your choice:
+You need to decide if you want to install the *Phoniebox Classic* OR the version which supports Spotify: *Phoniebox +Spotify*. There are two different one liner scripts to pick from. Make your choice. Unsure? [More about the changes in the +Spotify edition here.](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/SPOTIFY-INTEGRATION.md)
 
-Phoniebox pure:
+Phoniebox Classic:
 ~~~
 cd; rm stretch-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/master/scripts/installscripts/stretch-install-default.sh; chmod +x stretch-install-default.sh; ./stretch-install-default.sh
 ~~~
 
-Phoniebox with Spotify integration:
+Phoniebox +Spotify Edition:
 ~~~
 cd; rm stretch-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/master/scripts/installscripts/stretch-install-spotify.sh; chmod +x stretch-install-spotify.sh; ./stretch-install-spotify.sh
 ~~~

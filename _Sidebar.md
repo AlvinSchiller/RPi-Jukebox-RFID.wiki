@@ -9,6 +9,9 @@
 
 # Specials
 
+## RFID Reader
+* [Non-USB RFID readers](RFID-Reader-Special)
+
 ## Hardware Buttons
 * [Using GPIO hardware buttons](Using-GPIO-hardware-buttons)
 * [Volume control with rotary knob](Audio-RotaryKnobVolume)
@@ -23,5 +26,3 @@
 ## AirPlay
 
 * [AirPlay using Shairport Sync](AirPlay_ShairportSync)
-
-## RFID Reader
