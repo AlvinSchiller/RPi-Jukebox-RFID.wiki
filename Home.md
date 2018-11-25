@@ -2,6 +2,8 @@ Welcome to the Phoniebox Wiki
 
 Phoniebox is a contactless jukebox for the Raspberry Pi, playing audio files, playlists, podcasts, web streams and spotify triggered by RFID cards. All plug and play via USB, no soldering iron needed. Update: if you must, it now also features a howto for adding GPIO buttons controls.
 
+**On the right you see the list of available documentation.**
+
 This wiki is in the making. I plan to move all the documentation and community contributions for third party solutions (like soundcards, special RFID reader, AirPlay, Bluetooth, etc.) to the wiki.
 
 If you want to help working on the wiki, you are more than welcome to do so :)
