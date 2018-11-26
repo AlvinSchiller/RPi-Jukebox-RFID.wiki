@@ -16,8 +16,9 @@
 * [Using GPIO hardware buttons](Using-GPIO-hardware-buttons)
 * [Volume control with rotary knob](Audio-RotaryKnobVolume)
 
-## Hardware Hacks
-* [Hardware Hack PAM8403 Poweroff](Hardware-Hack-PAM8403-Poweroff)
+## Hacks
+* [Playlist(s) triggered by GPIO button](Hack-Playlist-triggered-by-GPIO-Button)
+* [PAM8403 Poweroff](Hardware-Hack-PAM8403-Poweroff)
 
 ## Bluetooth
 
