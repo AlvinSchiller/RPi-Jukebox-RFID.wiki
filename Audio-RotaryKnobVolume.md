@@ -12,7 +12,7 @@
 ## Circuit diagram
 (capacitors are optionally)
 
-Tested version: Used 5V Pin on Raspberry Pi. Connected everything without Capacitors.
+Tested version: Used 3.3V Pin on Raspberry Pi. Connected everything without Capacitors.
 
 ```
   .---------------.                      .---------------.
