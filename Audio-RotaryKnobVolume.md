@@ -23,7 +23,7 @@ Tested version: Used 5V Pin on Raspberry Pi. Connected everything without Capaci
   |               |      |    |          |               |
   |           SW  |------)----)----------| GPIO 13       |
   |               |      |    |          |               |
-  |           +   |------)----)----------| 5V            |
+  |           +   |------)----)----------| 3.3V          |
   |               |      |    |          |               |
   |           GND |------)----)----------| GND           |
   |               |      |    |          |               |
