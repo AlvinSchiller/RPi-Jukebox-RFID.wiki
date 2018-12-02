@@ -597,6 +597,21 @@ with:
 defaults.ctl.card 1
 defaults.pcm.card 1
 ~~~
+[According to this post](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/356) the better way is to add or modify file `/etc/asound.conf`. 
+~~~
+$ sudo nano /etc/asound.conf
+~~~
+And add the following content. You can change this, of course to match your settings:
+~~~
+pcm.!default {
+    type hw
+    card 1
+}
+ctl.!default {
+    type hw
+    card 1
+}
+~~~
 Now the audio card for the system is set to 1. Reboot the RPi:
 ~~~
 $ sudo reboot
