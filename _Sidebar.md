@@ -8,6 +8,7 @@
  * [Troubleshooting](MANUAL#faq)
 
 # Specials
+* [Hardware Pinout Overview](Hardware-Pinout-Overview)
 
 ## RFID Reader
 * [Non-USB RFID readers](RFID-Reader-Special)
