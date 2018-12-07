@@ -11,6 +11,32 @@ In this manual you will learn:
 * [How to control the Phoniebox through the web app.](#webapp)
 * [How to assign cards specific tasks such as changing the volume level or shutting down the Phoniebox.](#cardcontrol)
 
+## Sample content 
+
+### ... for kids
+
+To get going, this will create a few (German) kids podcasts:
+~~~
+cd /home/pi/RPi-Jukebox-RFID/scripts/helperscripts/; ./CreatePodcastsKidsDeutsch.sh
+~~~
+
+### ... for testing
+
+If you just finished your install and you want to see if it works, you can create some sample content with the following command in the terminal:
+~~~
+cd /home/pi/RPi-Jukebox-RFID/scripts/helperscripts/; ./CreateSampleAudiofoldersStreams.sh
+~~~
+This will create a collection of:
+* podcasts
+* sample audio files (.mp3, .wav, .aac, .flac, .ac3, .ogg, .m4a, .aiff, .wma)
+* live streams
+* nested folders
+
+You can later delete these folders with the following command:
+~~~
+cd /home/pi/RPi-Jukebox-RFID/scripts/helperscripts/; ./DeleteSampleAudiofoldersStreams.sh
+~~~
+
 ## <a name="settings"></a>Changing Phoniebox settings
 
 There is a folder called `settings` which contains audio and card settings. How to change the card settings, you will find below in this document. Here is a list of the other available settings.
