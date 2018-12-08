@@ -44,7 +44,7 @@ This pinout has compatibility issues with other hardware! I recommend changing t
 | 26   | 37  | Next         |                |  Amp Shutdown | collision with Hifiberry MiniAmp                                                 |
 
 ### Flexible Pin Out
-This pin out is designed to give the least collisions with current and upcoming non-usb hardware.
+This pin out is designed to give the least collisions with current and upcoming non-usb hardware by not using any GPIO with additional special functions like SPI, I2S, I2C, UART, or PWM.
 
 | GPIO | Pin | Button       | Rotary Encoder     | other         | comment                                                                                                            |
 |------|-----|--------------|--------------------|---------------|--------------------------------------------------------------------------------------------------------------------|
