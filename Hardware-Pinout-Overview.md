@@ -40,7 +40,7 @@ This pinout has compatibility issues with other hardware! I recommend changing t
 | 19   | 35  | Volume Up    |                |               | collision with I2S DAC / Hifiberry                                               |
 | 20   | 38  | Previous     |                |               | collision with some I2S DAC / all Hifiberry                                      |
 | 21   | 40  | Play / Pause |                |               | collision with I2S DAC / Hifiberry                                               |
-| 23   | 16  |              |                | Amp Shutdown  | https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Hack-PAM8403-Poweroff |
+| 23   | 16  |              |                | Amp Shutdown  |  [PAM8403-Poweroff](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Hack-PAM8403-Poweroff) |
 | 26   | 37  | Next         |                |  Amp Shutdown | collision with Hifiberry MiniAmp                                                 |
 
 ### Flexible Pin Out
@@ -55,5 +55,5 @@ This pin out is designed to give the least collisions with current and upcoming 
 | 22   | 15  | Previous     | Track              |               |                                                                                                                    |
 | 23   | 16  | Next         | Track              |               |                                                                                                                    |
 | 27   | 13  | Play / Pause | Switch from Volume |               |                                                                                                                    |
-| 26   | 37  |              |                    |  Amp Shutdown |  collision with Hifiberry MiniAmp https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Hack-PAM8403-Poweroff |
+| 26   | 37  |              |                    |  Amp Shutdown |  usable with Hifiberry MiniAmp and [PAM8403-Poweroff](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Hack-PAM8403-Poweroff) |
 
