@@ -11,7 +11,7 @@ Because the "one py script fits all" resulted in many USB devices NOT to work an
 
 If you are using a non-USB card, you need to use the experimental version of `scripts/Reader.py` which is called `scripts/Reader.py.experimental`.
 ~~~
-cp /home/pi/RPi-Jukebox-RFID/scripts/Reader.py /home/pi/RPi-Jukebox-RFID/scripts/Reader.py.experimental
+cp /home/pi/RPi-Jukebox-RFID/scripts/Reader.py.experimental /home/pi/RPi-Jukebox-RFID/scripts/Reader.py
 chmod +x /home/pi/RPi-Jukebox-RFID/scripts/Reader.py.experimental
 ~~~
 **NOTE: if you `git pull` this file will be overwritten. You need to execute the above lines after git pull.**
