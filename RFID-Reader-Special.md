@@ -17,7 +17,7 @@ cp /home/pi/RPi-Jukebox-RFID/scripts/Reader.py.experimental /home/pi/RPi-Jukebox
 
 After you copied the `Reader.py.experimental` over `Reader.py` you have to manually register your Non-USB device:
 
-`python ~/RPi-Jukebox-RFID/scripts/RegisterDevice.py`
+`python /home/pi/RPi-Jukebox-RFID/scripts/RegisterDevice.py`
 
 Because you are using a non USB reader and know how to use a soldering iron, I will keep this doc raw for the time being. Feel free to edit the wiki and add more information.
 
