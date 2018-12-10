@@ -191,6 +191,9 @@ Now you have the code repo of the Phoniebox in the directory `/home/pi/RPi-Jukeb
 To make the Phoniebox easy to administer, it is important that you can add new songs and register new RFID cards over your home network. This can be done from any machine. The way to integrate your RPi into your home network is using *Samba*, the standard [Windows interoperability suite for Linux and Unix](https://www.samba.org/).
 
 Open a terminal and install the required packages with this line:
+~~~~
+sudo apt install samba samba-common smbclient
+~~~~
 
 First, let's edit the *Samba* configuration file and define the workgroup the RPi should be part of.
 
