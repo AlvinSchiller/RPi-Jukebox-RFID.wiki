@@ -19,3 +19,5 @@ raab.when_pressed = def_raab
 fsam.when_pressed = def_fsam
 bobo.when_pressed = def_bobo
 ~~~
+
+Please consult the [pin out](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview) to find available pins for your project.
