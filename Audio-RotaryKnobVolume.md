@@ -48,3 +48,5 @@ sudo systemctl enable phoniebox-rotary-encoder
 sudo reboot
 ~~~
 The reboot is needed to enable the service and start it.
+
+The scripts now also provide support for a second knob to navigate through the tracks of a folder. Please not that you may use the switch also for other functionality. See the [pin out page](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview) for details.
