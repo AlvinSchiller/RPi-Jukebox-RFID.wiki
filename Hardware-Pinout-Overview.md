@@ -58,7 +58,6 @@ Suggested GPIOs for [playlists](https://github.com/MiczFlor/RPi-Jukebox-RFID/iss
 | 17   | 11  | Mute         |                    |               |                                                                                                                    |
 | 22   | 15  | Previous     | Track              |               |                                                                                                                    |
 | 23   | 16  | Next         | Track              |               |                                                                                                                    |
-| 27   | 13  | Play / Pause | Switch from Volume |               |                                                                                                                    |
 | 26   | 37  |              |                    |  Amp Shutdown |  usable with Hifiberry MiniAmp and [PAM8403-Poweroff](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Hack-PAM8403-Poweroff) |
 | 27   | 13  | Play / Pause | Switch from Volume |               |                                                                                                                    |
 
