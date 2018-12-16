@@ -43,7 +43,7 @@ On the above image you can also see the pin numbering, in this case containing b
 
 ***
 ## How to connect the buttons
-Here is how to connect the buttons:
+Here is how to connect the buttons using the [classic pinout](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview#classic-pinout):
 
 * **Volume Down** GPIO19 (PIN35) and GND (PIN39)
 * **Volume Up** GPIO16 (PIN36) and GND (PIN34)
@@ -53,6 +53,8 @@ Here is how to connect the buttons:
 * **Shutdown (you need to hold button for 2 secs for shutdown)** GPIO3 (PIN5) and GND (PIN6)
 
 **!!! IMPORTANT Only when using the above listed pins for wiring your shutdown pin you will be able to power-up the Raspberry PI from firmware halt. !!!**
+
+Please not that the classic pin out blocks some special GPIO functions and you may want to use the [new layout](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview#flexible-pin-out).
 
 ### Circuit example(s) for the button wiring
 
