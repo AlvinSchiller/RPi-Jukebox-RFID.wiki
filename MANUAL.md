@@ -843,4 +843,13 @@ STOPRECORD = "%STOPRECORD%"
 
 If a recording is already is runnig, no other recording will be started.
 The recordings will be stored in the $audiofiles/Recordings, the filename contains date and time of the record start.
+
+## Using pHAT BEAT DAC from Pimoroni
+By default the installer script activates GPIO buttons.
+This breaks the pHAT BEAT DAC because the DAC uses some GPIO pins which are also used by the default GPIO config.
+To use Pimoroni's pHAT BEAT DAC one has to disable the GPIO service:
+~~~
+sudo systemctl disable phoniebox-gpio-buttons
+~~~
+The GPIO service can also be disable via the settings tab on the Phoniebox web interface.
    
