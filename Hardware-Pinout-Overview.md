@@ -44,8 +44,8 @@ This pinout has compatibility issues with other hardware! I recommend changing t
 | 23   | 16  |              |                | Amp Shutdown  |  [PAM8403-Poweroff](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Hack-PAM8403-Poweroff) |
 | 26   | 37  | Next         |                |  Amp Shutdown | collision with Hifiberry MiniAmp                                                 |
 
-### Flexible Pin Out
-This pin out is designed to give the least collisions with current and upcoming non-usb hardware by not using any GPIO with additional special functions like SPI (9-11), I2S (18-21), I2C (2,3), UART (14,15), PWM (1: 16,18; 2: 13,19). Please note, that also the special functions overlap (e.g. I2S and PWM).
+### Flexible Pinout
+This pinout is designed to give the least collisions with current and upcoming non-usb hardware by not using any GPIO with additional special functions like SPI (9-11), I2S (18-21), I2C (2,3), UART (14,15), PWM (1: 16,18; 2: 13,19). Please note, that also the special functions overlap (e.g. I2S and PWM).
 
 Suggested GPIOs for [playlists](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/340) are 7, 12-15 and as a second choice PWM and UART GPIOs as they are currently not used in the project.
 
