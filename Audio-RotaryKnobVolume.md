@@ -46,7 +46,32 @@ sudo chmod 644 /etc/systemd/system/phoniebox-rotary-encoder.service
 # enable the services needed
 sudo systemctl enable phoniebox-rotary-encoder
 sudo reboot
+
+sudo chmod +x /home/pi/RPi-Jukebox-RFID/scripts/rotary-encoder.py
+sudo reboot 
 ~~~
 The reboot is needed to enable the service and start it.
 
 The scripts now also provide support for a second knob to navigate through the tracks of a folder. Please not that you may use the switch also for other functionality. See the [pin out page](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview) for details.
+
+If you want to have the Button on the knop as the fuction Halt/Play (Pause) you have to do as follow:
+1. Open the folder scripts and in it the data rotary-encoder.py
+2. Change these lines
+from
+
+def switchPreessed():
+check call ......
+
+to
+
+def switchPreessed():
+check_call("./scripts/playout_controls.sh -c=playerpause", shell=True)
+
+In the last days the rotary script was change to an option with to rotary encoders.
+So you have to add the funktion to one of knops / GPIOs
+
+Under 
+if __name__ == "__main__":
+
+you have to add
+SWITCHPIN = 13
