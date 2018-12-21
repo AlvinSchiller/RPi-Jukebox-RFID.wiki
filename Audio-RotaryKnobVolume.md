@@ -76,3 +76,5 @@ if __name__ == "__main__":
 
 you have to add
 SWITCHPIN = 13
+
+IMPORTANT use the same lettering like the lines before in the scrips also the spaces!
