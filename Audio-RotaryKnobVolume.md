@@ -65,6 +65,7 @@ check call ......
 to
 
 def switchPreessed():
+
 check_call("./scripts/playout_controls.sh -c=playerpause", shell=True)
 
 In the last days the rotary script was change to an option with to rotary encoders.
