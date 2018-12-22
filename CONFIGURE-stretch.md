@@ -171,7 +171,7 @@ Once the software is all in place, make sure the hardware is connected correctly
 
 # Push buttons (GPIO) for volume control and the like
 
-Adding control buttons for volume, skipping tracks, pause, play, read the [GPIO buttons installation guide](GPIO-BUTTONS).
+Adding control buttons for volume, skipping tracks, pause, play, read the [GPIO buttons installation guide](Using-GPIO-hardware-buttons).
 
 # Phoniebox manual
 
