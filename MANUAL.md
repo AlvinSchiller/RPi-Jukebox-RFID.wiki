@@ -373,7 +373,7 @@ The commands which are available in the script are:
 * **CMDREBOOT** - reboot the Phoniebox
 
 * **CMDNEXT** and **CMDPREV** - to skip one track forward or backward
-* **CMDPAUSE** and **CMDPLAY** - pause and resume audio playout
+* **CMDPAUSE** and **CMDPLAY** - pause/toggle and resume audio playout 
 
 * **STOPAFTER5** to **STOPAFTER60** - timer to stop after x minutes
 * **SHUTDOWNAFTER5** to **SHUTDOWNAFTER60** - timer to shutdown the Phoniebox after x minutes
