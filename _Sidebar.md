@@ -5,7 +5,8 @@
   * [Install](INSTALL-stretch)
   * [Configure](CONFIGURE-stretch)
 * [Manual](MANUAL)
- * [Troubleshooting](MANUAL#faq)
+ * [Spotify FAQ](Spotify-FAQ)
+ * [Troubleshooting FAQ](Troubleshooting-FAQ)
 
 # Specials
 * [Hardware Pinout Overview](Hardware-Pinout-Overview)
