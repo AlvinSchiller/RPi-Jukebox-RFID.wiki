@@ -47,7 +47,7 @@ This pinout has compatibility issues with other hardware! I recommend changing t
 ### Flexible Pinout
 This pinout is designed to give the least collisions with current and upcoming non-usb hardware by not using any GPIO with additional special functions like SPI (9-11), I2S (18-21), I2C (2,3), UART (14,15), PWM (1: 16,18; 2: 13,19). Please note, that also the special functions overlap (e.g. I2S and PWM).
 
-Suggested GPIOs for [playlists](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/340) are 7, 12-15 and as a second choice PWM and UART GPIOs as they are currently not used in the project.
+Suggested GPIOs for [playlists](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/340) are 7, 13-15 and as a second choice PWM and UART GPIOs as they are currently not used in the project.
 
 | GPIO | Pin | Button       | Rotary Encoder     | other         | comment                                                                                                            |
 |------|-----|--------------|--------------------|---------------|--------------------------------------------------------------------------------------------------------------------|
@@ -55,6 +55,7 @@ Suggested GPIOs for [playlists](https://github.com/MiczFlor/RPi-Jukebox-RFID/iss
 | 4    | 7  |     |              |[Stop on RFID removal for USB reader](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/62)|                                                                                                                  |
 | 5    | 29  | Volume up    | Volume             |               |                                                                                                                    |
 | 6    | 31  | Volume Down  | Volume             |               |                                                                                                                    |
+| 12   | 32  |   |     |  Status LED      |                                                                                                                    |
 | 17   | 11  | Mute         |                    |               |                                                                                                                    |
 | 22   | 15  | Previous     | Track              |               |                                                                                                                    |
 | 23   | 16  | Next         | Track              |               |                                                                                                                    |
