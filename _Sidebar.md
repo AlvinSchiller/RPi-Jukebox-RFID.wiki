@@ -20,7 +20,8 @@
 
 ## Hacks
 * [Playlist(s) triggered by GPIO button](Hack-Playlist-triggered-by-GPIO-Button)
-* [PAM8403 Poweroff](Hardware-Hack-PAM8403-Poweroff)
+* [PAM8403 Amplifier Power Off](Hardware-Hack-PAM8403-Amplifier-Power-Off)
+* [Hardware Hack TPA3118 Power Off and EMI improvement](Hardware-Hack-TPA3118-Power-Off-and-EMI-improvement)
 
 ## Bluetooth
 
