@@ -21,7 +21,8 @@
 ## Hacks
 * [Playlist(s) triggered by GPIO button](Hack-Playlist-triggered-by-GPIO-Button)
 * [PAM8403 Amplifier Power Off](Hardware-Hack-PAM8403-Amplifier-Power-Off)
-* [Hardware Hack TPA3118 Power Off and EMI improvement](Hardware-Hack-TPA3118-Power-Off-and-EMI-improvement)
+* [TPA3118 Amplifier Power Off and EMI improvement](TPA3118-Power-Off-and-EMI-improvement)
+* [External Non-USB Audio DAC ES9023](External-Non-USB-Audio-DAC-ES9023)
 
 ## Bluetooth
 
