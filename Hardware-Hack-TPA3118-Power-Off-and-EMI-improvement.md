@@ -1,8 +1,0 @@
-# Introduction
-Similar to the hack shown [here](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Hack-PAM8403-Amplifier-Power-Off), I wanted to shutdown the amp, when the Pi shuts down. Since I use a Pi Zero W, I had to modify the code to use RPi.GPIO instead of the gpiozero lib, which loads much faster and enables the sound earlier. Otherwise the startup sound was not audible.
-
-## Hardware Connections
-I use a TPA3118 mono class-D amplifier board as found on ebay etc. The SDZ pin (pin no 2) is permanently pulled to the amplifiers Vcc by R2. The resistor needs to be removed and a thin cable is attached to the pad connected to the TPA3118. The other end of the cable is connected directly to the GPIO. **Adivce: Do check that the connection to the pin is made correctly to avoid frying your pi!** Hot melt glue enables some degree of shock resistance for this connection.
-
-## Differential Input to Reduce Noise
-The pcb I received directly grounds negative input on the input connector and the negative input capacitor next to the amplifier. So the layout effectively degrades the differential amplifier to the single ended one. I highly recommend to make a truly differential connection to reduce EMI interference. To do so remove C1 and C2 and replace them by 1µF/50V X7R caps (just to be sure, you could also reuse the original ones) mounted upright. Then connect a shielded cable to the input source and ground the negative input there if it is single ended.
