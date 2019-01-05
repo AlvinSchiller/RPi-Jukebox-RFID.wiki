@@ -28,7 +28,7 @@ sudo service mpd restart
 mpc update
 ~~~
 
-## I added new folders with audiophiles but the layout does not work
+## I added new folders with audiofiles but the playout does not work
 
 * Check if permissions are set correctly (`777` for folders - `766`for audio files)
 * Update mpc
