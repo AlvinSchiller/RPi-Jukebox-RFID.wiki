@@ -30,9 +30,7 @@ mpc update
 
 ## I added new folders with audiophiles but the layout does not work
 
-* Check if permissions are set correctly
-** `777` for folders
-** `766`for audio files
+* Check if permissions are set correctly (`777` for folders - `766`for audio files)
 * Update mpc
 ~~~
 mpc update
