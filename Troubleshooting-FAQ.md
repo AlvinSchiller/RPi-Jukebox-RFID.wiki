@@ -28,6 +28,16 @@ sudo service mpd restart
 mpc update
 ~~~
 
+## I added new folders with audiophiles but the layout does not work
+
+* Check if permissions are set correctly
+** `777` for folders
+** `766`for audio files
+* Update mpc
+~~~
+mpc update
+~~~
+
 ## <a name="faqaudioimprovement"></a>I want to improve the onboard audio quality
 
 The Pi onboard audio quality is not the best. If you don't intend to go with an external USB card, these hints might help to improve the quality. Please share your experience in the "issues" section on github. These suggestions might depend on your operating system, so don't just throw them all in the mix :) Here you can find a [good list of audio improvements to try](https://github.com/superjamie/lazyweb/wiki/Raspberry-Pi-3.5mm-Audio-Hiss). What seems to work for many:
