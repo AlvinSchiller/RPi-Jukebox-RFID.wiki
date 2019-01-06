@@ -64,12 +64,12 @@ check call ......
 
 to
 
-def switchPreessed():
+def switchPressed():
 
 check_call("./scripts/playout_controls.sh -c=playerpause", shell=True)
 
 In the last days the rotary script was change to an option with to rotary encoders.
-So you have to add the funktion to one of knops / GPIOs
+So you have to add the function to one of knops / GPIOs
 
 Under 
 if __name__ == "__main__":
