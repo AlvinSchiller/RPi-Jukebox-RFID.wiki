@@ -1,4 +1,7 @@
 <small>
+If you like Phoniebox: [buy me a coffee](https://www.buymeacoffee.com/MiczFlor) :)
+
+<hr>
 
 * Code: [https://github.com/MiczFlor/RPi-Jukebox-RFID](https://github.com/MiczFlor/RPi-Jukebox-RFID)
 * Phoniebox home page: [English](http://phoniebox.de/index.php?l=en) | [Deutsch](http://phoniebox.de/)
