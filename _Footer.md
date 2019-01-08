@@ -1,5 +1,6 @@
 <small>
-If you like Phoniebox: [buy me a coffee](https://www.buymeacoffee.com/MiczFlor) :)
+
+If you like Phoniebox, consider: [buy me a coffee](https://www.buymeacoffee.com/MiczFlor)
 
 <hr>
 
