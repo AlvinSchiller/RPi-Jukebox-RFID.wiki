@@ -88,6 +88,7 @@ This establises if a second swipe of the same RFID card either
 
 * starts the playlist from the beginning (RESTART) or 
 * toggles pause and play (PAUSE) for the current playlist or
+* skip to the next track in the playlist (SKIPNEXT) or
 * ignores to play audio at all (NOAUDIOPLAY) only executes commands (like *volume up* or *shutdown*).
 
 The behaviour can be edited in the *Settings* page of the web app.

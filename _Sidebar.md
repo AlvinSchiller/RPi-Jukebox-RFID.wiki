@@ -25,9 +25,10 @@
 * [External Non-USB Audio DAC ES9023](External-Non-USB-Audio-DAC-ES9023)
 
 ## Bluetooth
-
 * [Connecting Bluetooth device to Phoniebox](Bluetooth)
 
 ## AirPlay
-
 * [AirPlay using Shairport Sync](AirPlay_ShairportSync)
+
+## MPD tricks
+* [MPD status info command line](MPD-status-command-line)
