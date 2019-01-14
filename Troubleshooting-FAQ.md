@@ -280,6 +280,20 @@ If you change your sound card, you need to alter the configuration in two parts 
 
 Jumpt to the section which covers [changes after changing the audio card](#faqAudioChangedSoundcard) to see more.
 
+
+## Fix broken youtube-dl while staying on same RPi-Jukebox-RFID releaseversion
+
+Youtube download could fail after some time (due to site/protocol... changes). There could be no error displayed in webfrontend and the log also does not show an error. To check if the service has a problem just manually run:
+
+`youtube-dl -f bestaudio --extract-audio --audio-format mp3 https://www.youtube.com/watch?v=7GI0VdPehQI`
+
+If it says update youtube-dl and if you don't want a full phoniebox reinstall or a regular RPi-Jukebox-RFID update to the newest releaseversion here is the way to update youtube-dl only:
+
+`sudo pip install --upgrade youtube_dl`
+
+This will only upgrade this service and will leave the rest of your install untouched.
+
+
 ## daemon_rfid_reader.py only works via SSH not by RFID cards
 `daemon_rfid_reader.py` works perfectly when running through SSH manually. However, when running at reboot, it does not play the audio files when triggered by RFID tag. This can happen when cron runs them too early in the boot process.
 
