@@ -292,6 +292,7 @@ If it says update youtube-dl and if you don't want a full phoniebox reinstall or
 `sudo pip install --upgrade youtube_dl`
 
 This will only upgrade this service and will leave the rest of your install untouched.
+More details: https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/442
 
 
 ## daemon_rfid_reader.py only works via SSH not by RFID cards
