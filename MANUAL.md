@@ -41,6 +41,13 @@ cd /home/pi/RPi-Jukebox-RFID/scripts/helperscripts/; ./DeleteSampleAudiofoldersS
 
 There is a folder called `settings` which contains audio and card settings. How to change the card settings, you will find below in this document. Here is a list of the other available settings.
 
+### `settings/Lang`
+Here you can set the language of the Web UI. The content **must** be five chars long and follow 
+[this convention](http://www.lingoes.net/en/translator/langcode.htm).
+If this file does not exist, the language assumed is `en-UK`.
+If you want to switch to German, replace the content of this file with `de-DE`.
+The language settings can be changed in the Web UI under `Settings`.
+
 ### `settings/Audio_iFace_Name`
 This is a file containing a string, by default `PCM`.
 

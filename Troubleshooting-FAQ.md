@@ -345,6 +345,20 @@ You might want to have a look at this [discussion thread](https://github.com/Mic
 
 *Note:* in another thread, users of a different RFID reader without a beep were [discussing how to make a beep](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/11#issuecomment-382337194). So before you kill it alltogether, you might try muffling it.
 
+## I want to translate the Web UI to another ##
+The language settings can be changed in the Web UI under `Settings`.
+In the folder `htdocs/lang` you will find files such as:
+
+* `lang-de-DE.php`
+* `lang-en-UK.php`
+
+If you don't find your language there, you can create a translation:
+
+* Open the file `lang-en-UK` (this is the default file and will always be up to date)
+* Save the file as a new file with the name `lang-xx-XX.php` (where xx-XX follows [this convention](http://www.lingoes.net/en/translator/langcode.htm))
+* Do **NOT** edit the file you opened, before you saved it under a new name. This would the overwrite the original file!!!
+* After you have completed the translation, please share your work with the community as a pull request or post it in the issue thred on github
+
 ## Everything seems to work, but I hear nothing when swiping a card
 
 If the RFID reader works, and also the ID cards are listed in the `latestID.txt` and the WebApp plays audio correctly, but the cards don't start the audio playout, this is what could be the issue:
