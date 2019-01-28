@@ -2,11 +2,12 @@
 # Installation
 
 * OS Stretch
-  * [Install](INSTALL-stretch)
-  * [Configure](CONFIGURE-stretch)
-* [Manual](MANUAL)
- * [Spotify FAQ](Spotify-FAQ)
- * [Troubleshooting FAQ](Troubleshooting-FAQ)
+    * [Install](INSTALL-stretch)
+    * [Configure](CONFIGURE-stretch)
+* **[Manual](MANUAL)**
+    * [Spotify FAQ](Spotify-FAQ)
+
+* **[Troubleshooting FAQ](Troubleshooting-FAQ)**
 
 # Specials
 * [Hardware Pinout Overview](Hardware-Pinout-Overview)
@@ -17,6 +18,7 @@
 ## Hardware Buttons
 * [Using GPIO hardware buttons](Using-GPIO-hardware-buttons)
 * [Volume control with rotary knob](Audio-RotaryKnobVolume)
+* [Capacitive touch sensors as buttons](Capacitive-touch-sensors)]
 
 ## Hacks
 * [Playlist(s) triggered by GPIO button](Hack-Playlist-triggered-by-GPIO-Button)
