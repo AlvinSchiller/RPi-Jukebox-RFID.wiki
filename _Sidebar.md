@@ -14,6 +14,7 @@
 
 ## RFID Reader
 * [Non-USB RFID readers](RFID-Reader-Special)
+* [Wiring for RC522 card reader[(Wiring_for_RC522_card_reader)
 
 ## Hardware Buttons
 * [Using GPIO hardware buttons](Using-GPIO-hardware-buttons)
