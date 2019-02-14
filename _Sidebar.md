@@ -21,7 +21,8 @@
 * [Volume control with rotary knob](Audio-RotaryKnobVolume)
 * [Capacitive touch sensors as buttons](Capacitive-touch-sensors)]
 
-## Hacks
+## Hacks and Hardware Specials
+* [HiFiBerry with hardware (like RC-522) soldering](HiFiBerry-with-hardware-soldering)
 * [Playlist(s) triggered by GPIO button](Hack-Playlist-triggered-by-GPIO-Button)
 * [PAM8403 Amplifier Power Off](Hardware-Hack-PAM8403-Amplifier-Power-Off)
 * [TPA3118 Amplifier Power Off and EMI improvement](TPA3118-Power-Off-and-EMI-improvement)
