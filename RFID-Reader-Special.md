@@ -7,6 +7,8 @@ This document is for those who use a non-USB reader. The readers which were disc
 * [RDM6300](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/11#issuecomment-419928144)
 * Many of the discussions are [based on @keinkurt 's work](https://github.com/keinkurt/RPi-Jukebox-RFID/tree/MFRC255/scripts)
 
+**WARNING: some RFID readers (like the REINER SCT cyberJack RFID) do not work. The USB device must be detected as a HID (i.e. Keyboard). Which is not the case with Reiner SCT readers. [Read this thread for more information](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/488).**
+
 Because the "one py script fits all" resulted in many USB devices NOT to work anymore, I got careful.
 
 If you are using a non-USB card, you need to use the experimental version of `scripts/Reader.py` which is called `scripts/Reader.py.experimental`.
