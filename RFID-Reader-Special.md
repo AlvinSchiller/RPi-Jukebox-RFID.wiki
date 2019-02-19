@@ -1,6 +1,6 @@
 # Special RFID reader connections
 
-This document is for those who use a non-USB reader. The readers which were discussed in the forums are:
+The readers which were discussed in the forums are:
 
 * [RFIO-RC522](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/11#issuecomment-378751936)
 * [RC522](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/11#issuecomment-411888869)
