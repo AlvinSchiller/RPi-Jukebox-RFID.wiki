@@ -53,12 +53,12 @@ Suggested GPIOs for [playlists](https://github.com/MiczFlor/RPi-Jukebox-RFID/iss
 |------|-----|--------------|--------------------|---------------|--------------------------------------------------------------------------------------------------------------------|
 | 3    | 5   | Shutdown     | Switch from Track  |               | fixed GPIO if wake up is required can be used in conjunction with I2C devices                                      |
 | 4    | 7  |     |              |[Stop on RFID removal for USB reader](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/62)|                                                                                                                  |
-| 5    | 29  | Volume up    | Volume             |               |                                                                                                                    |
-| 6    | 31  | Volume Down  | Volume             |               |                                                                                                                    |
+| 5    | 29  | Volume up    | Volume A           |               |                                                                                                                    |
+| 6    | 31  | Volume Down  | Volume B           |               |                                                                                                                    |
 | 12   | 32  |   |     |  Status LED      |                                                                                                                    |
 | 17   | 11  | Mute         |                    |               |                                                                                                                    |
-| 22   | 15  | Previous     | Track              |               |                                                                                                                    |
-| 23   | 16  | Next         | Track              |               |                                                                                                                    |
+| 22   | 15  | Previous     | Track A             |               |                                                                                                                    |
+| 23   | 16  | Next         | Track B             |               |                                                                                                                    |
 | 26   | 37  |              |                    |  Amp Shutdown |  usable with Hifiberry MiniAmp and [PAM8403-Poweroff](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Hack-PAM8403-Poweroff) |
 | 27   | 13  | Play / Pause | Switch from Volume |               |                                                                                                                    |
 
