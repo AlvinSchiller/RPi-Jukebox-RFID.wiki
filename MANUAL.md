@@ -358,39 +358,9 @@ If you use the *Shutdown* option, unplug the RPi power supply after the machine 
 
 ## <a name="cardcontrol"></a>Phoniebox controls using RFID cards
 
-This requires you to connect to the Phoniebox over SSH, because it requires to edit a script on the machine. Find out more about how to [connect over SSH from Windows, Mac, Linux or Android on the official RPi page](https://www.raspberrypi.org/documentation/remote-access/ssh/).
+You can control the Phoniebox via RFID cards, like *pause*, *stop*, *skip to next track*, *volume up*, *switch off wifi*, *start / stop recording*, and the like. You don't need to use the arcade buttons for these controls. A complete list of things that can be controlled via RFID cards in this file: [rfid_trigger_play.conf.sample](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/settings/rfid_trigger_play.conf.sample). Take a look.
 
-If you are unsure about connecting over SSH, you can also take the Phoniebox and connect it to a monitor, keyboard and mouse and work on the machine directly.
-
-The main file controlling the Phoniebox and the audio playout is called:
-
-~~~~
-/home/pi/RPi-Jukebox-RFID/scripts/rfid_trigger_play.sh
-~~~~
-
-This script operates in two stages. Firstly, it attempts to match the card ID with a command that controls the Phoniebox. If there is no match, it will move on and look for a folder which is associated with the card that contains audio material - and play the content.
-
-If you want to assign certain control commands with RFID cards, firstly register the card to find out the unique ID (see above for details).
-
-The commands which are available in the script are:
-
-* **CMDMUTE** - will mute the Phoniebox. The file(s) continue to play, but there will be no sound coming out.
-* **CMDVOL30** to **CMDVOL100** - sets the volume to the percentage passed on, being one of: 30%, 50%, 75%, 85%, 90%, 95%, 100%.
-* **CMDVOLUP** and **CMDVOLDOWN** - increases or decreases the volume by the percentage step defined in 
-
-* **CMDSTOP** - stop the media player (without changing the volume).
-* **CMDSHUTDOWN** - shutdown the Phoniebox. While you can switch off the RPi the hard way by unplugging it from the power source, in the long run using the proper shutdown method extends the life expectation of your Phoniebox. After the shutdown, you still should detach the power supply - if only to make sure the speakers don't drain power.
-* **CMDREBOOT** - reboot the Phoniebox
-
-* **CMDNEXT** and **CMDPREV** - to skip one track forward or backward
-* **CMDPAUSE** and **CMDPLAY** - pause/toggle and resume audio playout 
-
-* **STOPAFTER5** to **STOPAFTER60** - timer to stop after x minutes
-* **SHUTDOWNAFTER5** to **SHUTDOWNAFTER60** - timer to shutdown the Phoniebox after x minutes
-
-* **DISABLEWIFI** and **ENABLEWIFI** - toggle wifi like with cellphones in airplane mode, to increase battery live and reduce radiation
-
-* **CMDSHUFFLE** - toggle shuffle mode (not only for the current playlist)
+During the installation, a copy is made of this file, named: `rfid_trigger_play.conf` which sits inside the `settings` folder.
 
 Once you have logged in to the RPi over SSH or booted with monitor and keyboard attached, open the script in the nano editor:
 
@@ -416,6 +386,8 @@ CMDSTOP="%CMDSTOP%"
 CMDSHUTDOWN="%CMDSHUTDOWN%"
 CMDREBOOT="%CMDREBOOT%"
 ~~~~
+
+Insert RFID card IDs where you need them. You can figure out the RFID ID inside the web app of Phoniebox. In the menu you can select 'RFID Cards', then swipe a card and it will show the ID on the page in the web app.
 
 Change the values of the commands you want to assign, leave the other ones unchanged. In our example, the changed list might look like this:
 
