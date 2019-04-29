@@ -162,7 +162,7 @@ The following lines will install all the required packages:
 
 ~~~
 sudo apt-get update
-sudo apt-get install apt-transport-https samba samba-common-bin python-dev python-pip gcc linux-headers-4.9 lighttpd php7.0-common php7.0-cgi php7.0 php7.0-fpm at mpd mpc mpg123 git ffmpeg python-mutagen
+sudo apt-get install apt-transport-https samba samba-common-bin python-dev python-pip gcc raspberrypi-kernel-headers lighttpd php7.0-common php7.0-cgi php7.0 php7.0-fpm at mpd mpc mpg123 git ffmpeg python-mutagen
 ~~~
 
 ### Using git to pull the code from github
@@ -259,35 +259,11 @@ sudo smbpasswd -a pi
 
 Python-evdev exposes most of the more common interfaces defined in the evdev subsystem.  In other words: in order to read the IDs from the RFID cards, we need to dig deep into the operating system. We need to have an ear at the source of the RFID reader, so to speak. And in order to listen to these events using the programming language *python*, we need to install the package *evdev*.
 
+~~~~
+sudo pip install evdev
+~~~~
+
 The above installation commands should have installed everything just fine. In case you run into problems, read the [official devdev ocumentation](http://python-evdev.readthedocs.io/en/latest/install.html)
-
-Having said this, the official way did not work for me on the RPI and I did the followng:
-
-Find out the linux kernel release you are running:
-
-~~~~
-uname -r
-~~~~
-
-In my case it returned `4.14.30-v7+`. Now I took a look at the header files available:
-~~~~
-apt-cache search linux-headers-
-~~~~
-
-The highest version number that came up in the list was `linux-headers-4.9`:
-~~~
-(...)
-linux-headers-4.9.0-6-all - All header files for Linux 4.9 (meta-package)
-linux-headers-4.9.0-6-all-armhf - All header files for Linux 4.9 (meta-package)
-linux-headers-4.9.0-6-common - Common header files for Linux 4.9.0-6
-linux-headers-4.9.0-6-common-rt - Common header files for Linux 4.9.0-6-rt
-linux-headers-4.9.0-6-rpi - Header files for Linux 4.9.0-6-rpi
-linux-headers-4.9.0-6-rpi2 - Header files for Linux 4.9.0-6-rpi2
-(...)
-~~~
-
-Which I added in the long install line above: `sudo apt-get install linux-headers-4.9`.
-
 
 ### Running the web app
 
