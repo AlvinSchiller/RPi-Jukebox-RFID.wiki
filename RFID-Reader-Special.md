@@ -6,6 +6,7 @@ The readers which were discussed in the forums are:
 * [RC522](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/11#issuecomment-411888869)
 * [RDM6300](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/11#issuecomment-419928144)
 * Many of the discussions are [based on @keinkurt 's work](https://github.com/keinkurt/RPi-Jukebox-RFID/tree/MFRC255/scripts)
+* [PCSCD](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/533) With some simple edits PCSCD-compatible Readers can be adressed too. If you have one of them: Test it out and give feedback.
 
 **WARNING: some RFID readers (like the REINER SCT cyberJack RFID) do not work. The USB device must be detected as a HID (i.e. Keyboard). Which is not the case with Reiner SCT readers. [Read this thread for more information](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/488).**
 
