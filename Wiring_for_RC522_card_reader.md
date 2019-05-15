@@ -27,6 +27,3 @@ Raspi | Raspi Relative | RC 522 Relative | RC 522
    22 |              6 |               2 |     7
    23 |              7 |               7 |     2
    24 |              8 |               8 |     1
-
-Raspi Relative is Raspi actual - 16
-RC 522 Relative is 9 - RC 522 actual.
