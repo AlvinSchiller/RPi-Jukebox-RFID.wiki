@@ -435,19 +435,23 @@ Continue with the configuration in the file [`CONFIGURE-stretch.md`](CONFIGURE-s
 
 Setting up the Phoniebox via a SSH connection saves the need for a monitor and a mouse. The following worked on Raspian stretch.
 
-* Flash your SD card with the Raspian image
+* Download the Raspbian Lite image from [here](https://downloads.raspberrypi.org/raspbian_lite_latest)
+* Flash your SD card with the Raspian image following [this guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 * Eject the card and insert it again. This should get the `boot` partition mounted.
-* In the boot partition, create a new empty file called `ssh`. This will enable the SSH server later.
+* In the boot partition, create a new empty file called `ssh` (no file extension). This will enable the SSH server later.
 * Create another file in the same place called `wpa_supplicant.conf`. Set the file content according to the following example:
 
 ```
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+country=DE   #replace DE with your 2-letter ISO code for your country
 network={
     ssid="YOUR_NETWORK_NAME"
     psk="YOUR_PASSWORD"
     key_mgmt=WPA-PSK
 }
 ```
+The mentioned ISO code is DE for Germany, US for USA... Complete list can be found [here](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2#Officially_assigned_code_elements).
 
 Note: This works for WPA-secured wifi networks, which should be the vast majority.
 
