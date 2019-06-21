@@ -1,5 +1,5 @@
 # Spotify support for Phoniebox 
-(this document is for all users of the +Spotify Edition)
+(this document is a MUST read for all users of the +Spotify Edition)
 If you have new information on using Spotify with Phoniebox, please add them here.
 
 If you want to integrate Spotify:
@@ -11,6 +11,32 @@ If you want to integrate Spotify:
   * You have to scan you library once (if you hadn't yet) and everytime you upload new local tracks to your Phoniebox.
   * You can scan local files under "Folders & Files" (Top Navigation).
   * For the future we try to integrate an automation for that.
+
+## Keep up to date with the latest versions
+
+There have been issues in the past with the +Spotify edition regarding the speed on startup and delay time when launching audio. I had feedback from an avig Phoniebox user that updating the underlying packages (mainly `mopidy`) helps a lot. Here is something you might want to try:
+
+1. Upgrade the software db and packages
+
+~~
+sudo apt-get update
+sudo apt-get upgrade
+~~
+
+This takes a longer time. Don't get confused. It updates, downloads and installs the latest packages.
+
+This will update `mopidy` to a version 2.2.x (written in June 2019)
+
+Once the Phoniebox has started and the "startup" sound was played, wait another 45-60 seconds to make sure `mopidy` is running.
+
+To make sure `mopidy` starts when booting the Phoniebox, you can also once type:
+
+~~~
+sudo systemctl enable mopidy
+~~~
+
+This should work after installation. However, it's the manual way to tell your Phoniebox that it **must** start `mopidy` when booting.
+
 
 ## Bug reports and testers
 
