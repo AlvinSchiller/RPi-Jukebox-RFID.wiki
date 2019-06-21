@@ -18,3 +18,11 @@ Because everybody is an individual - and so are their Phonieboxes - I started th
 | The mobile jukebox by [hailogugo](https://github.com/hailogugo) who also provided the first GPIO py script. (Dec 2017) | Ulli Hallerbach's cat won't feature buttons - how could it? (Nov 2017) |
 | ![Caption](img/gallery/Markus-20171218_w800-01.jpg "Caption") | ![Caption](img/gallery/Markus-20171218_w800-02.jpg "Caption") |
 | Cramped space for a RPi3 a 3 Watt amp and power bank... | ... all wrapped in Markus' portable vintage radio. (Nov 2017)  |
+
+## Thingyverse for 3D printing
+|  |  |
+| --- | --- |
+| ![Caption](img/gallery/thingyverse-frontplate-box.jpg "Caption") | ![Caption](img/gallery/thingyverse-frontplate-3dmodel.jpg "Caption") |
+| [Christoph Bunz](https://www.thingiverse.com/cbprint) provided a neat model for the front plate | [https://www.thingiverse.com/thing:3655105](https://www.thingiverse.com/thing:3655105) |
+| ![Caption](img/gallery/thingyverse-pedestal-figure.jpg "Caption") | ![Caption](img/gallery/thingyverse-pedestal-3dmodel.jpg "Caption") |
+| [esra](https://www.thingiverse.com/esra/about) created pedestalf for figures | [https://www.thingiverse.com/thing:3384990](https://www.thingiverse.com/thing:3384990) |
