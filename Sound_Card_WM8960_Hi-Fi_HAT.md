@@ -16,6 +16,7 @@ My solutions so far, I changed the following lines on “gpio-buttons.py”
 
 sudo nano /home/pi/RPi-Jukebox-RFID/scripts/gpio-buttons.py
 
+~~~
 #shut = Button(3, hold_time=2)
 #vol0 = Button(13,pull_up=True)
 #volU = Button(16,pull_up=True,hold_time=0.3,hold_repeat=True)
@@ -25,6 +26,7 @@ sudo nano /home/pi/RPi-Jukebox-RFID/scripts/gpio-buttons.py
 #halt = Button(21,pull_up=True)
 #reco = Button(6, pull_up=True) # Choose GPIO to fit your hardware
 #play = Button(12,pull_up=True) # Choose GPIO to fit your hardware
+~~~
 
 On the installation, I used AUDIOiFace="playback".
 
