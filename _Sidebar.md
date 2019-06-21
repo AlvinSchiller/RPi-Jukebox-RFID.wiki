@@ -19,7 +19,7 @@
 
 ## Sound card configurations
 * [HiFiBerry with hardware (like RC-522) soldering](HiFiBerry-with-hardware-soldering)
-* [HiFiBerry with hardware (like RC-522) soldering](Sound_Card_WM8960_Hi-Fi_HAT)
+* [WM8960 Hi-Fi HAT](Sound_Card_WM8960_Hi-Fi_HAT)
 * [PAM8403 Amplifier Power Off](Hardware-Hack-PAM8403-Amplifier-Power-Off)
 * [TPA3118 Amplifier Power Off and EMI improvement](TPA3118-Power-Off-and-EMI-improvement)
 * [External Non-USB Audio DAC ES9023](External-Non-USB-Audio-DAC-ES9023)
