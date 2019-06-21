@@ -334,13 +334,23 @@ You can control the Phoniebox with your mobile phone, smart TV or through a brow
 
 At the top of the page, you can select the volume level in a pulldown menu. Hit *Set volume* and the volume on your Phoniebox will be changed. This change will remain active even after a reboot.
 
-### Play and list audio files
+### Play, list, manage audio files
 
 All the folders and containing audio files are listed in the web app. In case there are more folders on the Phoniebox than RFID cards in use, you can also play the audio files which have no corresponding RFID card using the web app.
 
 Scroll to the folder you want to play and hit the *Play* icon left of the folder name. This will start the playout on the Phoniebox.
 
 If you want to see the files contained inside an audio folder, click on the folder name. This will list the content beneath the folder name. A second click on the folder name will hide the list of files again.
+
+### Manage playout behaviour
+
+Below the player, you see the long list of folders with files that you have on your Phoniebox. You can toggle certain behaviours on and off for each folder. These are:
+
+* Resume: the content of this folder starts from the time where it was last stopped. 
+* Shuffle: the tracks in this folder are played in a random order.
+* Single: stops after every track. For example for a guessing game with animal sounds. Also a good choice for audio books.
+
+(Note: there is also a shuffle mode in the top of the web app, where the player is. This will shuffle the playout of the currently playing playlist. It does not change the setting for the folder.)
 
 ### Stop playout
 

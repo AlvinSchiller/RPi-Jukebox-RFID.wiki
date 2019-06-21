@@ -5,6 +5,7 @@
     * [Install](INSTALL-stretch)
     * [Configure](CONFIGURE-stretch)
 * **[Manual](MANUAL)**
+    * [Read the full Manual](MANUAL)
     * [Spotify FAQ](Spotify-FAQ)
     * [Enable Google Play Music (GMusic)](Enable-Google-Play-Music-GMusic)
 
