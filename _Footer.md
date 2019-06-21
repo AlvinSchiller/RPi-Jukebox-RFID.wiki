@@ -1,6 +1,6 @@
 <small>
 
-If you like Phoniebox, consider: [buy me a coffee](https://www.buymeacoffee.com/MiczFlor)
+If you like Phoniebox, consider: [buy me a coffee or PayPal](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/428)
 
 <hr>
 
