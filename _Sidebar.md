@@ -33,6 +33,7 @@
 ## Hacks 
 * [On-board LEDs with fibre optics](Forward-Pi-onboard-LEDs-with-fibre-optics)
 * [Playlist(s) triggered by GPIO button](Hack-Playlist-triggered-by-GPIO-Button)
+* [Setting GPIOs at boot time](Using-GPIOs-at-boot-time)
 
 ## Bluetooth
 * [Connecting Bluetooth device to Phoniebox](Bluetooth)
