@@ -1,33 +1,41 @@
-
-
 [see original thread in the forum](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/549)
 
-I tried my luck with a WM8960 Hi-Fi Sound Card. Unfortunately the sound doesn't work anymore after installing RPi-Jukebox.
+![WM8960-Audio-HAT-8 1](https://user-images.githubusercontent.com/46578616/59069426-58b28d00-88b7-11e9-980a-00a1fbbf7574.jpg)
 
-When the raspi is booting up, it does work like a charm, but not when the Website is online. There is no Sound on the speaker.
+**Hardware Pinout:**
+
+![pinout](https://user-images.githubusercontent.com/46578616/61009566-57232b80-a373-11e9-8be7-21b52a0e43f8.JPG)
+
 
 * User Manual: https://www.waveshare.com/wiki/WM8960_Audio_HAT
-* Install Driver / Test Sound (working)
-* Sound not working (startup sound works, so MPD settings must be wrong?)
+* Install Driver / Test Sound (working) with this Manual: https://www.waveshare.com/w/upload/5/54/WM8960_Audio_HAT_User_Manual_EN.pdf
+* On the installation of RPi-Jukebox-RFID, use AUDIOiFace="playback".
+* you **must ** disable the service for the gpio buttons or modify the original gpio python script (sudo nano /home/pi/RPi-Jukebox-RFID/scripts/gpio-buttons.py)
 
-More: http://www.raspberrypirobotics.com/setting-up-the-seeed-studio-respeaker-2-mics-pi-hat/
 
-My solutions so far, I changed the following lines on “gpio-buttons.py”
+**Install:**
+Clone the driver and install it with commands:
+git clone https://github.com/waveshare/WM8960-Audio-HAT
+cd WM8960-Audio-HAT
+sudo ./install.sh
+sudo reboot
 
-sudo nano /home/pi/RPi-Jukebox-RFID/scripts/gpio-buttons.py
+Test Sound:
+speaker-test -c2
 
-~~~
-#shut = Button(3, hold_time=2)
-#vol0 = Button(13,pull_up=True)
-#volU = Button(16,pull_up=True,hold_time=0.3,hold_repeat=True)
-#volD = Button(19,pull_up=True,hold_time=0.3,hold_repeat=True)
-#next = Button(26,pull_up=True)
-#prev = Button(20,pull_up=True)
-#halt = Button(21,pull_up=True)
-#reco = Button(6, pull_up=True) # Choose GPIO to fit your hardware
-#play = Button(12,pull_up=True) # Choose GPIO to fit your hardware
-~~~
-
-On the installation, I used AUDIOiFace="playback".
-
-Now it is playing and hear the music as well.
+| GPIO | Pin | WM8960 Hi-Fi Sound Card |
+|------|-----|-------------------------|
+| 2    | 3   | I2C_SDA P_SDA  |
+| 3    | 5   | I2C_SCL P_SCL  |
+| 8    | 24  |   |
+| 9    | 23  |   |
+| 10   | 19  |   |
+| 11   | 21  |   |
+| 16   | 36  |   |
+| 18   | 12  | I2S_CLK P18  |
+| 19   | 35  | I2S_LRCLK P19  |
+| 20   | 38  | I2S_ADC  |
+| 21   | 40  | I2S_DAC  |
+| 24   | 18  |   |
+| 25   | 22  |   |
+| 26   | 37  |   |
