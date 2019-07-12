@@ -2,7 +2,7 @@
 
 *Written for an tested on Raspbian GNU/Linux 9.4 (stretch) Kernel version: 4.14*
 
-**IMPORTANT**: the install script works and has been tested with the following stretch distribution which you can download here: [2018-03-13-raspbian-stretch.zip](https://downloads.raspberrypi.org/raspbian/images/raspbian-2018-03-14/2018-03-13-raspbian-stretch.zip).
+**IMPORTANT (2019-07-12): the install script works and has been tested with the following stretch distribution which you can download here: [2018-03-13-raspbian-stretch.zip](https://downloads.raspberrypi.org/raspbian/images/raspbian-2018-03-14/2018-03-13-raspbian-stretch.zip).**
 
 If you want to modify the install script to run on `buster`, commit your work (under the filename: `buster-install-default.sh`) to the develop branch and create a pull request.
 
