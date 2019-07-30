@@ -39,3 +39,21 @@ speaker-test -c2
 | 24   | 18  |   |
 | 25   | 22  |   |
 | 26   | 37  |   |
+
+**Test Button:**
+| GPIO | Pin | WM8960 Hi-Fi Sound Card |
+|------|-----|-------------------------|
+|P17| 11   | Configurable  |
+  
+# set gpio17 
+echo "17" > /sys/class/gpio/export
+echo "in" > /sys/class/gpio/gpio17/direction
+
+#read gpio status
+cat /sys/class/gpio/gpio17/value
+
+"1" when not pressed
+"0" when pressed
+
+#release gpio17 (to avoid error: Device or resource busy)
+echo 17 > /sys/class/gpio/unexport
