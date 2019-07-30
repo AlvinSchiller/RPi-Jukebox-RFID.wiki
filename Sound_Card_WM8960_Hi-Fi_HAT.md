@@ -2,7 +2,7 @@
 
 ![WM8960-Audio-HAT-8 1](https://user-images.githubusercontent.com/46578616/59069426-58b28d00-88b7-11e9-980a-00a1fbbf7574.jpg)
 
-**Hardware Pinout:**
+## Hardware Pinout:
 
 ![pinout](https://user-images.githubusercontent.com/46578616/61009566-57232b80-a373-11e9-8be7-21b52a0e43f8.JPG)
 
@@ -10,18 +10,25 @@
 * User Manual: https://www.waveshare.com/wiki/WM8960_Audio_HAT
 * Install Driver / Test Sound (working) with this Manual: https://www.waveshare.com/w/upload/5/54/WM8960_Audio_HAT_User_Manual_EN.pdf
 * On the installation of RPi-Jukebox-RFID, use AUDIOiFace="playback".
-* you **must ** disable the service for the gpio buttons or modify the original gpio python script (sudo nano /home/pi/RPi-Jukebox-RFID/scripts/gpio-buttons.py)
+* you **must ** disable the service for the gpio buttons or modify the original gpio python script 
+`sudo nano /home/pi/RPi-Jukebox-RFID/scripts/gpio-buttons.py`
 
 
-**Install:**
+## Install:
+
 Clone the driver and install it with commands:
-git clone https://github.com/waveshare/WM8960-Audio-HAT
-cd WM8960-Audio-HAT
-sudo ./install.sh
-sudo reboot
 
-Test Sound:
-speaker-test -c2
+`git clone https://github.com/waveshare/WM8960-Audio-HAT`
+
+`cd WM8960-Audio-HAT`
+
+`sudo ./install.sh`
+
+`sudo reboot`
+
+## Test Sound:
+
+`speaker-test -c2`
 
 | GPIO | Pin | WM8960 Hi-Fi Sound Card |
 |------|-----|-------------------------|
@@ -40,20 +47,24 @@ speaker-test -c2
 | 25   | 22  |   |
 | 26   | 37  |   |
 
-**Test Button:**
+## Test Button:
+
 | GPIO | Pin | WM8960 Hi-Fi Sound Card |
 |------|-----|-------------------------|
-|P17| 11   | Configurable  |
+|P17| 11 | Configurable  |
   
-# set gpio17 
-echo "17" > /sys/class/gpio/export
-echo "in" > /sys/class/gpio/gpio17/direction
+set gpio17 
 
-#read gpio status
-cat /sys/class/gpio/gpio17/value
+`echo "17" > /sys/class/gpio/export`
+
+`echo "in" > /sys/class/gpio/gpio17/direction`
+
+read gpio status
+
+`cat /sys/class/gpio/gpio17/value`
 
 "1" when not pressed
 "0" when pressed
 
-#release gpio17 (to avoid error: Device or resource busy)
-echo 17 > /sys/class/gpio/unexport
+release gpio17 (to avoid error: Device or resource busy)
+`echo 17 > /sys/class/gpio/unexport`
