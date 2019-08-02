@@ -1,12 +1,35 @@
 # Special RFID reader connections
 
+There are a variety of RFID readers out there, USB and non-USB variants.
+This might create problems in recognizing the reader you are using.
+We haven't found the silver bullet yet. If you can contribute to this 
+quest, please comment in the issue thread or create pull requests. 
+There are a few links to threads where you can post suggestions and questions below.
+
+## Alternative scripts:
+
+If you encounter problems with this script Reader.py
+consider and test one of the alternatives in the same scripts folder.
+
+Replace the Reader.py file with one of the following files:
+
+* Reader.py.experimental
+  * This alternative Reader.py script was meant to cover not only USB readers but more.
+    It can be used to replace Reader.py if you have readers such as
+    MFRC522 or RDM6300
+* Reader.py.kkmoonRFIDreader
+  * KKMOON RFID Reader which appears twice in the devices list as HID 413d:2107
+    and this required to check "if" the device is a keyboard.
+
 The readers which were discussed in the forums are:
 
 * [RFIO-RC522](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/11#issuecomment-378751936)
 * [RC522](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/11#issuecomment-411888869)
 * [RDM6300](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/11#issuecomment-419928144)
+* [RDM6300 serial RFID module *non USB*](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/175)
 * Many of the discussions are [based on @keinkurt 's work](https://github.com/keinkurt/RPi-Jukebox-RFID/tree/MFRC255/scripts)
 * [PCSCD](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/533) With some simple edits PCSCD-compatible Readers can be adressed too. If you have one of them: Test it out and give feedback.
+* [KKMOON](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/551) 
 
 **WARNING: some RFID readers (like the REINER SCT cyberJack RFID) do not work. The USB device must be detected as a HID (i.e. Keyboard). Which is not the case with Reiner SCT readers. [Read this thread for more information](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/488).**
 
