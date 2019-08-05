@@ -1,4 +1,3 @@
-
 # Rotary knob for volume control (Drehknopf für Lautstärke)
 
 *Taken from the [Phoniebox@GitHub issues forum](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/267)*
@@ -21,7 +20,7 @@ Tested version: Used 3.3V Pin on Raspberry Pi. Connected everything without Capa
   |               |      |               |               |
   |           DT  |------)----o----------| GPIO 6        |
   |               |      |    |          |               |
-  |           SW  |------)----)----------| GPIO 13       |
+  |           SW  |      |    |          |               |
   |               |      |    |          |               |
   |           +   |------)----)----------| 3.3V          |
   |               |      |    |          |               |
@@ -54,27 +53,4 @@ The reboot is needed to enable the service and start it.
 
 The scripts now also provide support for a second knob to navigate through the tracks of a folder. Please not that you may use the switch also for other functionality. See the [pin out page](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview) for details.
 
-If you want to have the Button on the knop as the fuction Halt/Play (Pause) you have to do as follow:
-1. Open the folder scripts and in it the data rotary-encoder.py
-2. Change these lines
-from
-
-def switchPreessed():
-check call ......
-
-to
-
-def switchPressed():
-
-check_call("./scripts/playout_controls.sh -c=playerpause", shell=True)
-
-In the last days the rotary script was change to an option with two rotary encoders.
-So you have to add the function to one of knops / GPIOs
-
-Under 
-if __name__ == "__main__":
-
-you have to add
-SWITCHPIN = 13
-
-IMPORTANT use the same lettering like the lines before in the scrips also the spaces!
+If you want to use the button of the knob see/edit gpio-button.py e.g. replace one ordinary button with the knob-button.
