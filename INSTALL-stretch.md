@@ -1,4 +1,4 @@
-# <a name="install"></a>Installing Phoniebox on RPi Stretch
+# <a name="install"></a>Installing Phoniebox
 
 *Written for an tested on Raspbian GNU/Linux 9.4 (stretch) Kernel version: 4.14*
 
@@ -24,7 +24,7 @@ You need to decide if you want to install the *Phoniebox Classic* OR the version
 
 Phoniebox Classic (buster):
 ~~~
-cd; rm stretch-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/develop/scripts/installscripts/buster-install-default.sh; chmod +x stretch-install-default.sh; ./stretch-install-default.sh
+cd; rm buster-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/develop/scripts/installscripts/buster-install-default.sh; chmod +x buster-install-default.sh; ./buster-install-default.sh
 ~~~
 
 Phoniebox Classic (stretch):
