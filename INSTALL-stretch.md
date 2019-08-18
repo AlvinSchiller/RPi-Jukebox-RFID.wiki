@@ -2,9 +2,10 @@
 
 *Written for an tested on Raspbian GNU/Linux 9.4 (stretch) Kernel version: 4.14*
 
-**IMPORTANT (2019-07-12): the install script works and has been tested with the following stretch distribution which you can download here: [2018-03-13-raspbian-stretch.zip](https://downloads.raspberrypi.org/raspbian/images/raspbian-2018-03-14/2018-03-13-raspbian-stretch.zip).**
+**IMPORTANT (2019-08-18) Buster install script (!) We now have a working version of the "one line install script" for the new
+Raspbian version `Buster`. It's currently only on the `develop` branch. How to use this version ofthe "one line install" see below. Help needed: could somebody work on the Spotify script for buster, please? Contact me.**
 
-If you want to modify the install script to run on `buster`, commit your work (under the filename: `buster-install-default.sh`) to the develop branch and create a pull request.
+**(2019-07-12): the install script works and has been tested with the following stretch distribution which you can download here: [2018-03-13-raspbian-stretch.zip](https://downloads.raspberrypi.org/raspbian/images/raspbian-2018-03-14/2018-03-13-raspbian-stretch.zip).**
 
 The installation is the first step to get your Phoniebox up and running. Once you have done this, proceed to the [configuration](CONFIGURE-stretch).
 
@@ -21,12 +22,17 @@ For the impatient: there is the one line script. If you have your
 
 You need to decide if you want to install the *Phoniebox Classic* OR the version which supports Spotify: *Phoniebox +Spotify*. There are two different one liner scripts to pick from. Make your choice. Unsure? [More about the changes in the +Spotify edition here.](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/SPOTIFY-INTEGRATION.md)
 
-Phoniebox Classic:
+Phoniebox Classic (buster):
+~~~
+cd; rm stretch-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/develop/scripts/installscripts/buster-install-default.sh; chmod +x stretch-install-default.sh; ./stretch-install-default.sh
+~~~
+
+Phoniebox Classic (stretch):
 ~~~
 cd; rm stretch-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/master/scripts/installscripts/stretch-install-default.sh; chmod +x stretch-install-default.sh; ./stretch-install-default.sh
 ~~~
 
-Phoniebox +Spotify Edition:
+Phoniebox +Spotify Edition (stretch):
 ~~~
 cd; rm stretch-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/master/scripts/installscripts/stretch-install-spotify.sh; chmod +x stretch-install-spotify.sh; ./stretch-install-spotify.sh
 ~~~
@@ -437,10 +443,10 @@ Continue with the configuration in the file [`CONFIGURE-stretch.md`](CONFIGURE-s
 
 ## <a name="ssh-install"></a>Installation and configuration via SSH / headless installation
 
-Setting up the Phoniebox via a SSH connection saves the need for a monitor and a mouse. The following worked on Raspian stretch.
+Setting up the Phoniebox via a SSH connection saves the need for a monitor and a mouse. The following worked on Raspbian stretch.
 
 * Download the Raspbian Lite image from [here](https://downloads.raspberrypi.org/raspbian_lite_latest)
-* Flash your SD card with the Raspian image following [this guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
+* Flash your SD card with the Raspbian image following [this guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 * Eject the card and insert it again. This should get the `boot` partition mounted.
 * In the boot partition, create a new empty file called `ssh` (no file extension). This will enable the SSH server later.
 * Create another file in the same place called `wpa_supplicant.conf`. Set the file content according to the following example:
