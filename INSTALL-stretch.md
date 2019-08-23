@@ -410,10 +410,24 @@ Find these options and change to the following:
 * `user "root"`
 * `auto_update "yes"` (you have to remove the # in front of that line)
 * `auto_update_depth "10"` (remove the # and change the value to 10)
-
-Maybe you need to change the audio iFace in the config file, too. By default it uses `PCM` which should work out of the box. If it does not work, try `Master` or `Speakers`. Here you can find more information on [how to find the right audio iFace name](CONFIGURE-stretch#configAudioIFace) in the section 'Create settings for audio playout'.
-
 * `mixer_control "yourAudioIfaceNameHere"` (you need to uncomment this line and change the audio iFace shortname)
+
+**Maybe you need to change the audio iFace ("yourAudioIfaceNameHere") in the config file, too.** By default it uses `PCM` which should work out of the box. If it doesn't, type in terminal:
+
+~~~
+amixer scontrols
+~~~
+
+This should create an output similar to this:
+
+~~~
+Simple mixer control 'Speaker',0
+Simple mixer control 'Mic',0
+Simple mixer control 'Auto Gain Control',0
+~~~
+
+In which case, instead of `PCM` you need to use `Speaker`.
+
 
 Then you need to update `mpc`:
 

@@ -240,7 +240,14 @@ audio_output {
 ~~~
 Replace `%AUDIOiFace%` with the iFace name of your device. Other values might also need to be changed. Consult the `mpd` manual for details.
 
-"How do I get the right iFace name?", you might wonder. Rightly so. In short: type `amixer scontrols` - and read the following section to find out more.
+**How do I get the right iFace name?**, you might wonder. Rightly so. In short: type `amixer scontrols`. This will return something like this:
+
+~~~
+Simple mixer control 'Speaker',0
+Simple mixer control 'Mic',0
+Simple mixer control 'Auto Gain Control',0
+~~~
+In this case, instead of `PCM` you need to use `Speaker`.
 
 ### `hifiberry DAC+` soundcard details
 
