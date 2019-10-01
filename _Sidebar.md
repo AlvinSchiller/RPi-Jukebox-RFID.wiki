@@ -12,6 +12,7 @@
 * **[Troubleshooting FAQ](Troubleshooting-FAQ)**
 
 # Specials
+* [Smart Home remote control with MQTT](Smart-Home-remote-control-with-MQTT)
 * [Hardware Pinout Overview](Hardware-Pinout-Overview)
 
 ## RFID Reader
