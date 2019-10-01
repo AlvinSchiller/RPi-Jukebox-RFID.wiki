@@ -18,7 +18,7 @@ Phoniebox' MQTT client will do the following things:
    - `phoniebox/state` (online)
 2. at shutdown send state info to
    - `phoniebox/state` (offline)
-3. periodically send *all* attributes to `phoniebox/attributes/$attributeName` (interval in seconds is defined in `refreshIntervalPlaying` and `refreshIntervalIdle`)
+3. periodically send *all* attributes to `phoniebox/attributes/$attributeName` (this interval can be defined through `refreshIntervalPlaying` and `refreshIntervalIdle` in the `SETTINGS` section)
 4. listen for attribute requests on `phoniebox/get/$attribute`
 5. listen for commands on `phoniebox/cmd/$command` (if a command needs a parameter it has to be provided via payload)
 
@@ -90,16 +90,16 @@ Sending empty payload to `phoniebox/cmd/help` will be responded by a list of all
 The daemon is run by executing the **daemon_mqtt_client.py** script within `scripts` which will run in an endless loop. There's a sample service file (`misc/sampleconfigs/phoniebox-mqtt-client.service.stretch-default.sample`) that can be used to register the daemon to be run at bootup. It is currently not integrated into the one-line-install script so please run the following commands to do it manually.
 
 First copy the service config file to the correct directory:
-> sudo cp /home/pi/RPi-Jukebox-RFID/misc/sampleconfigs/phoniebox-mqtt-client.service.stretch-default.sample /etc/systemd/system/phoniebox-mqtt-client.service
+<pre>sudo cp /home/pi/RPi-Jukebox-RFID/misc/sampleconfigs/phoniebox-mqtt-client.service.stretch-default.sample /etc/systemd/system/phoniebox-mqtt-client.service</pre>
 
 Now systemd has to be notified that there's a new service file:
-> sudo systemctl daemon-reload
+<pre>sudo systemctl daemon-reload</pre>
 
 Now enable the service file, to start it on reboot:
-> sudo systemctl enable phoniebox-mqtt-client
+<pre>sudo systemctl enable phoniebox-mqtt-client</pre>
 
 And now you can reboot to have your daemon running or start it manually:
-> sudo systemctl start phoniebox-mqtt-client
+<pre>sudo systemctl start phoniebox-mqtt-client</pre>
 
 To see if the reader process is running use the following command:
-> sudo systemctl status phoniebox-mqtt-client
+<pre>sudo systemctl status phoniebox-mqtt-client</pre>
