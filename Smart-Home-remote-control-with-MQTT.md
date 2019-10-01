@@ -1,0 +1,105 @@
+# Introduction
+
+This module will integrate Phoniebox into an existing Smart Home environment and make it remotely controllable. It can be read out and controlled through a protocol called MQTT which is widely supported in Smart Home environments. Several clients can connect to a MQTT server and exchange messages there just like in a chat room. Every MQTT client will publish messages and will also listen for messages. To make your Smart Home tool of choice talk to Phoniebox and vice versa both need to connect to a MQTT server that mostly comes with the Smart Home environment (e.g. [openHAB](https://openhab.org) comes with [Mosquitto](http://mosquitto.org/)). Phoniebox will automatically publish current status information periodically and in parallel listen for command messages from any MQTT client. Please refer to your Smart Home tool's documentation on how to setup MQTT for it. It will need to be able to listen for messages and also send messages to Phoniebox' "chat room" (=topic in MQTT terms).
+
+# How it works
+Phoniebox' MQTT client connects to the MQTT server that is defined in the `SETTINGS` section of the script itself. It is able to connect by authenticating via
+
+1) user/password or 
+2) with server/client certificates
+
+Please check your MQTT server configuration regarding which authentication method it is configured to use. Once connected to the MQTT server it will publish messages to the `mqttBaseTopic` that is defined in `SETTINGS` (defaults to `phoniebox`, we will use this default topic from now on on this page). Other MQTT clients that are e.g. part of a smart home solution can listen and respond to this base topic and its sub-topics.
+
+Phoniebox' MQTT client will do the following things:
+
+1. at startup send state and version info about Phoniebox to
+   - `phoniebox/version` (e.g. 1.2-rc1)
+   - `phoniebox/edition` (e.g. classic)
+   - `phoniebox/state` (online)
+2. at shutdown send state info to
+   - `phoniebox/state` (offline)
+3. periodically send *all* attributes to `phoniebox/attributes/$attributeName` (interval in seconds is defined in `refreshIntervalPlaying` and `refreshIntervalIdle`)
+4. listen for attribute requests on `phoniebox/get/$attribute`
+5. listen for commands on `phoniebox/cmd/$command` (if a command needs a parameter it has to be provided via payload)
+
+## Topic: phoniebox/get/$attribute
+MQTT clients can (additionally to the periodic updates) request an attribute of Phoniebox. Sending an empty payload to `phoniebox/get/volume` will trigger Phoniebox' MQTT client to fetch the current volume from MPD and send the result to `phoniebox/attributes/volume`. 
+
+### Possible attributes
+- volume
+- mute
+- repeat
+- random
+- state
+- file
+- artist
+- albumartist
+- title
+- album
+- track
+- elapsed
+- duration
+- trackdate
+- last_card
+- maxvolume
+- volstep
+- idletime
+- rfid (statues of rfid service [true/false])
+- gpio (status of gpio service [true/false])
+
+### Help
+Sending empty payload to `phoniebox/get/help` will be responded by a list of all possible attributes to `phoniebox/available_attributes`
+
+## Topic: phoniebox/cmd/$command
+MQTT clients can send commands to Phoniebox. Sending an empty payload to `phoniebox/cmd/volumeup` will trigger Phoniebox' MQTT client to execute that command. If the command needs a parameter it has to be provided in the payload (e.g. for `setmaxvolume` a payload with the maximum volume is required).
+
+### Possible commands
+- volumeup
+- volumedown
+- mute
+- playerplay
+- playerpause
+- playernext
+- playerprev
+- playerstop
+- playerrewind
+- playershuffle
+- playerreplay
+- scan
+- shutdown
+- shutdownsilent
+- reboot
+- disablewifi
+
+### Possible commands (that require parameters!)
+- setvolume
+- setvolstep
+- setmaxvolume
+- setidletime [in minutes]
+- playerseek [e.g. +20 for 20sec ahead or -12 for 12sec back]
+- shutdownafter [in minutes; 0 = remove timer]
+- playerstopafter [in minutes]
+- playerrepeat [off / single / playlist]
+- rfid [start / stop]
+- gpio [start / stop]
+
+### Help
+Sending empty payload to `phoniebox/cmd/help` will be responded by a list of all possible commands to `phoniebox/available_commands` and `phoniebox/available_commands_with_params`
+
+# Auto-Starting the daemon at bootup
+The daemon is run by executing the **daemon_mqtt_client.py** script within `scripts` which will run in an endless loop. There's a sample service file (`misc/sampleconfigs/phoniebox-mqtt-client.service.stretch-default.sample`) that can be used to register the daemon to be run at bootup. It is currently not integrated into the one-line-install script so please run the following commands to do it manually.
+
+First copy the service config file to the correct directory:
+> sudo cp /home/pi/RPi-Jukebox-RFID/misc/sampleconfigs/phoniebox-mqtt-client.service.stretch-default.sample /etc/systemd/system/phoniebox-mqtt-client.service
+
+Now systemd has to be notified that there's a new service file:
+> sudo systemctl daemon-reload
+
+Now enable the service file, to start it on reboot:
+> sudo systemctl enable phoniebox-mqtt-client
+
+And now you can reboot to have your daemon running or start it manually:
+> sudo systemctl start phoniebox-mqtt-client
+
+To see if the reader process is running use the following command:
+> sudo systemctl status phoniebox-mqtt-client
