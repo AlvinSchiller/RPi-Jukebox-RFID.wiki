@@ -1,12 +1,24 @@
 # Introduction
 
-This module will integrate Phoniebox into an existing Smart Home environment and make it remotely controllable. It can be read out and controlled through a protocol called MQTT which is widely supported in Smart Home environments. Several clients can connect to a MQTT server and exchange messages there just like in a chat room. Every MQTT client will publish messages and will also listen for messages. To make your Smart Home tool of choice talk to Phoniebox and vice versa both need to connect to a MQTT server that mostly comes with the Smart Home environment (e.g. [openHAB](https://openhab.org) comes with [Mosquitto](http://mosquitto.org/)). Phoniebox will automatically publish current status information periodically and in parallel listen for command messages from any MQTT client. Please refer to your Smart Home tool's documentation on how to setup MQTT for it. It will need to be able to listen for messages and also send messages to Phoniebox' "chat room" (=topic in MQTT terms).
+This module will integrate Phoniebox into a Smart Home environment and make it remotely controllable. It can be read out and controlled through MQTT which is widely supported in Smart Home environments. Several clients can connect to a MQTT server and exchange messages there just like in a chat room. Every MQTT client will publish messages and will also listen for messages. To make your Smart Home tool of choice talk to Phoniebox and vice versa both need to connect to a MQTT server that mostly comes with the Smart Home environment (e.g. [openHAB](https://openhab.org) comes with [Mosquitto](http://mosquitto.org/)). Phoniebox will automatically publish current status information periodically and in parallel listen for command messages from any MQTT client. Please refer to your Smart Home tool's documentation on how to setup MQTT for it. It will need to be able to listen for messages and also send messages to Phoniebox' "chat room" (=topic in MQTT terms).
+
+# Use Cases
+
+* let your Smart Home control Phoniebox based on time schedules
+   * disable wifi in the evening when Phoniebox is used as a sleeping device
+   * shutdown at night when it's finally bedtime
+   * lower the volume in the mornings (to keep you asleep)
+* control Phoniebox via Voice Assistants like [Snips](https://snips.ai) (which also uses MQTT!), Google Home, Amazon Echo,...
+* let Phoniebox play an informational note to your kids that the weather outside is great and they should consider going outside (if your Smart Home has weather-based sensors)
+* run statistics on when and how your kid uses Phoniebox
+   * arrange terms with your kid how long the Phoniebox can be used (e.g. max. 2h per day)
+   * monitor if your kid complies with those terms or enforce them if need be
 
 # How it works
-Phoniebox' MQTT client connects to the MQTT server that is defined in the `SETTINGS` section of the script itself. It is able to connect by authenticating via
+Phoniebox' MQTT client connects to the MQTT server that is defined in the `SETTINGS` section of the script itself. It is able to connect by authenticating...
 
-1) user/password or 
-2) with server/client certificates
+1) with username and password
+2) with server and client certificates
 
 Please check your MQTT server configuration regarding which authentication method it is configured to use. Once connected to the MQTT server it will publish messages to the `mqttBaseTopic` that is defined in `SETTINGS` (defaults to `phoniebox`, we will use this default topic from now on on this page). Other MQTT clients that are e.g. part of a smart home solution can listen and respond to this base topic and its sub-topics.
 
