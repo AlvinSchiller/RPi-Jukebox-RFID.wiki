@@ -30,12 +30,12 @@ Phoniebox' MQTT client will do the following things:
    - `phoniebox/state` (online)
 2. at shutdown send state info to
    - `phoniebox/state` (offline)
-3. periodically send *all* attributes to `phoniebox/attributes/$attributeName` (this interval can be defined through `refreshIntervalPlaying` and `refreshIntervalIdle` in the `SETTINGS` section)
+3. periodically send *all* attributes to `phoniebox/attribute/$attributeName` (this interval can be defined through `refreshIntervalPlaying` and `refreshIntervalIdle` in the `SETTINGS` section)
 4. listen for attribute requests on `phoniebox/get/$attribute`
 5. listen for commands on `phoniebox/cmd/$command` (if a command needs a parameter it has to be provided via payload)
 
 ## Topic: phoniebox/get/$attribute
-MQTT clients can (additionally to the periodic updates) request an attribute of Phoniebox. Sending an empty payload to `phoniebox/get/volume` will trigger Phoniebox' MQTT client to fetch the current volume from MPD and send the result to `phoniebox/attributes/volume`. 
+MQTT clients can (additionally to the periodic updates) request an attribute of Phoniebox. Sending an empty payload to `phoniebox/get/volume` will trigger Phoniebox' MQTT client to fetch the current volume from MPD and send the result to `phoniebox/attribute/volume`. 
 
 ### Possible attributes
 - volume
