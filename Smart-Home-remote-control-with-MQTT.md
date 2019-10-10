@@ -28,6 +28,8 @@ Phoniebox' MQTT client will do the following things:
    - `phoniebox/version` (e.g. 1.2-rc1)
    - `phoniebox/edition` (e.g. classic)
    - `phoniebox/state` (online)
+   - `phoniebox/disk_total` (disk size in Gigabytes)
+   - `phoniebox/disk_avail` (available disk size in Gigabytes)
 2. at shutdown send state info to
    - `phoniebox/state` (offline)
 3. periodically send *all* attributes to `phoniebox/attribute/$attributeName` (this interval can be defined through `refreshIntervalPlaying` and `refreshIntervalIdle` in the `SETTINGS` section)
@@ -58,6 +60,9 @@ MQTT clients can (additionally to the periodic updates) request an attribute of 
 - idletime
 - rfid (statues of rfid service [true/false])
 - gpio (status of gpio service [true/false])
+- remaining_stopafter [minutes left until "stop" is triggered]
+- remaining_shutdownafter [minutes left until shutdown]
+- remaining_idle [minutes left for the idle shutdown timer]
 
 ### Help
 Sending empty payload to `phoniebox/get/help` will be responded by a list of all possible attributes to `phoniebox/available_attributes`
@@ -83,10 +88,10 @@ MQTT clients can send commands to Phoniebox. Sending an empty payload to `phonie
 - reboot
 - disablewifi
 
-### Possible commands (that require parameters!)
-- setvolume
-- setvolstep
-- setmaxvolume
+### Possible commands (that require a parameter!)
+- setvolume [0-100]
+- setvolstep [0-100]
+- setmaxvolume [0-100]
 - setidletime [in minutes]
 - playerseek [e.g. +20 for 20sec ahead or -12 for 12sec back]
 - shutdownafter [in minutes; 0 = remove timer]
@@ -94,6 +99,9 @@ MQTT clients can send commands to Phoniebox. Sending an empty payload to `phonie
 - playerrepeat [off / single / playlist]
 - rfid [start / stop]
 - gpio [start / stop]
+- swipecard [card ID]
+- playfolder [folder name (not path)]
+- playfolderrecursive [folder name (not path)]
 
 ### Help
 Sending empty payload to `phoniebox/cmd/help` will be responded by a list of all possible commands to `phoniebox/available_commands` and `phoniebox/available_commands_with_params`
