@@ -58,7 +58,7 @@ MQTT clients can (additionally to the periodic updates) request an attribute of 
 - maxvolume
 - volstep
 - idletime
-- rfid (statues of rfid service [true/false])
+- rfid (status of rfid service [true/false])
 - gpio (status of gpio service [true/false])
 - remaining_stopafter [minutes left until "stop" is triggered]
 - remaining_shutdownafter [minutes left until shutdown]
