@@ -251,7 +251,7 @@ In this case, instead of `PCM` you need to use `Speaker`.
 
 ### `hifiberry DAC+` soundcard details
 
-Read [Hifiberry info on volume control](https://www.hifiberry.com/build/documentation/adding-software-volume-control/) for details.
+Read [Hifiberry info on volume control](https://support.hifiberry.com/hc/en-us/articles/205377202-Adding-software-volume-control) for details.
 
 According to the upper guide you need to configure the _/etc/mpd.conf_ file. And especially the _audio_output_ section needs some updating:
 ~~~
@@ -277,6 +277,7 @@ audio_output {
 ~~~
 These four lines must not be commented out but active (in addition to the hifiberry entries).
 
+Also there is a conflict between the default GPIO button layout and an the hifiberry. Edit `RPi-Jukebox-RFID/scripts/gpio-buttons.py` and change ping 19 and 21 to e.g. 23 and 17.
 
 ## Changing the volume does not work, but the playout works
 
