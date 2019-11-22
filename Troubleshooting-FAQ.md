@@ -2,7 +2,7 @@
 
 ## The web app isn't showing up
 
-If you have the webserver `apache` running on your Pi when installing Phoniebox, the web app is not showing. Unistall `apache` to fix this. Phoniebox is using the webserver `lighttpd`.
+If you have the webserver `apache` running on your Pi when installing Phoniebox, the web app is not showing. Uninstall `apache` to fix this. Phoniebox is using the webserver `lighttpd`.
 
 ## The album covers are not displayed in the web app
 
