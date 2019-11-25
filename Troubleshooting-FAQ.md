@@ -10,7 +10,6 @@ This is the hardware used:
 
 *Das DS3231 Modul ist eine genaue I2C Echtzeituhr (RTC), mit integriertem Temperatur - Quarzoszillator ( TCXO) und Kristall. Das Modul verfügt über eine Wiederaufladbare Knopfbatterie LIR2032.*
  
-
 ## The web app isn't showing up
 
 If you have the webserver `apache` running on your Pi when installing Phoniebox, the web app is not showing. Uninstall `apache` to fix this. Phoniebox is using the webserver `lighttpd`.
