@@ -61,6 +61,8 @@ Stop the discovery mode
 `scan off`
 `exit`
 
+For Stretch (Buster below):
+
 Create a new file
 `sudo nano /etc/asound.conf`
 
@@ -94,6 +96,44 @@ Look for `audio_output` and edit some lines. In my case to this:
         type            "alsa"
         name            "My ALSA Device"
         device          "bluealsa:HCI=hci0,DEV=FC:58:FA:DD:AA:D2,PROFILE=a2dp"        # optional
+        mixer_type      "software"      # optional
+~~~
+
+For Buster:
+
+Create a new file
+`sudo nano /etc/asound.conf`
+
+This is the content of the new file (in my case, again use your MAC address). I called my device here `pcm.btspeaker`. You can change that name to e.g. pcm.sonosspeaker`
+
+~~~
+pcm.btspeaker {
+    type plug
+    slave.pcm {
+        type bluealsa
+        service "org.bluealsa"
+        device "FC:58:FA:DD:AA:D2"
+        profile "a2dp"
+        delay -20000
+    }
+    hint {
+        show on
+        description "Medion Partybox"
+    }
+}
+~~~
+
+Try if it works. If you used a different name than `pcm.btspeaker` you need to change it in the following command:
+`aplay -D btspeaker /usr/share/sounds/alsa/Front_Center.wav`
+
+Almost done, you need to edit the `mpd.conf` file:
+`sudo nano /etc/mpd.conf`
+
+Look for `audio_output` and edit some lines. In my case to this:
+~~~
+        type            "alsa"
+        name            "My ALSA Device"
+        device          "bluealsa:SRV=org.bluealsa,DEV=FC:58:FA:DD:AA:D2,PROFILE=a2dp"        # optional
         mixer_type      "software"      # optional
 ~~~
 
