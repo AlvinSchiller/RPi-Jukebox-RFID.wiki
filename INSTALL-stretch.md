@@ -493,4 +493,5 @@ Sources
 
 * [how-to-set-up-wifi-on-your-raspberry-pi-without-ethernet](https://howchoo.com/g/ndy1zte2yjn/how-to-set-up-wifi-on-your-raspberry-pi-without-ethernet)
 * [how-to-enable-ssh-on-raspbian-without-a-screen](https://howchoo.com/g/ote0ywmzywj/how-to-enable-ssh-on-raspbian-without-a-screen)
+* [Connect to WiFi in Linux using NMCLI command](https://kifarunix.com/connect-to-wifi-in-linux-using-nmcli-command/)
 
