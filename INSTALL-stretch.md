@@ -472,13 +472,14 @@ Setting up the Phoniebox via a SSH connection saves the need for a monitor and a
 ```
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 update_config=1
-country=DE   #replace DE with your 2-letter ISO code for your country
+country=DE
 network={
     ssid="YOUR_NETWORK_NAME"
     psk="YOUR_PASSWORD"
     key_mgmt=WPA-PSK
 }
 ```
+Replace `DE` with your 2-letter ISO code for your country
 The mentioned ISO code is DE for Germany, US for USA... Complete list can be found [here](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2#Officially_assigned_code_elements).
 
 Note: This works for WPA-secured wifi networks, which should be the vast majority.
