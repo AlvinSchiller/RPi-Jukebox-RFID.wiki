@@ -104,8 +104,8 @@ This can be usefull if you take your phoniebox on a trip to a friend or want to 
 $ sudo nano /etc/dhcpcd.conf
 ~~~~
 
-If you need another wifi that automatically connects via DHCP e.g. an android-hotspot just add one line
-If you need a static network configuration for home-wifi like metioned above just put the static lines below that ssid line
+If you need another wifi that automatically connects via DHCP e.g. an android-hotspot just add one line.
+If you need a static network configuration for home-wifi like metioned above, just put the static lines below that ssid line.
  
 ~~~~
 ssid androidhotspot
@@ -118,7 +118,7 @@ static domain_name_servers=192.168.178.1
 
 Save the changes with `Ctrl & O` then `Enter` then `Ctrl & X`.
 
-Then open file for ssid and password
+Then open file for ssid and password.
 
 ~~~
 $ sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
@@ -150,9 +150,9 @@ Some words to security and costs:
 Be aware your PI is using your perhaps expensive 3G data plan (e.g. in foreign country) so perhaps deactivate mobile data prior to letting PI connect.
 
 **Hotel use / Hotspot use:**
-Be aware that everyone on that wifi can connect to your Pi and could at least control mpc and upload files
+Be aware that everyone on that wifi can connect to your Pi and could at least control mpc and upload files.
 
-To always be able to connect to your phoniebox no matter what IP config the network has, be sure to know the hostname (default:raspberry) or change it to a more unique one
+To always be able to connect to your phoniebox no matter what IP config the network has, be sure to know the hostname (default:raspberry) or change it to a more unique one.
 ~~~
 $ sudo nano /etc/hostname
 ~~~
