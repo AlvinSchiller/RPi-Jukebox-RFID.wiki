@@ -17,6 +17,8 @@ For the impatient: there is the one line script. Copy and paste it into your Pi 
 * Raspberry Pi up and running on stretch and 
 * are connected to the Internet
 
+After successfully running the one line script on Buster Phoniebox is ready to go.
+
 ### Raspbian Buster
 
 The new install script asks you if you want Spotify enabled or not. There is only one script now.
