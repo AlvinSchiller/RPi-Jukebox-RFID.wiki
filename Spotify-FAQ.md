@@ -18,10 +18,10 @@ There have been issues in the past with the +Spotify edition regarding the speed
 
 1. Upgrade the software db and packages
 
-~~
+~~~
 sudo apt-get update
 sudo apt-get upgrade
-~~
+~~~
 
 This takes a longer time. Don't get confused. It updates, downloads and installs the latest packages.
 
