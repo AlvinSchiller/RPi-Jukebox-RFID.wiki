@@ -1,5 +1,8 @@
 # <a name="install"></a>Installing Phoniebox
 
+**Important:** Please use the one line install script below which says "For latest updates, try the version in the `develop` branch". Please post your results and bug fixes and feedback in this thread, so it'll be easier to manage change:
+https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/721
+
 The installation is the first step to get your Phoniebox up and running. Once you have done this, proceed to the [configuration](CONFIGURE-stretch).
 
 And Once you finished with the configuration, read the [manual](MANUAL) to add audio files and RFID cards.
