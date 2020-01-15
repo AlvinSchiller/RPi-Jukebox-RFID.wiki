@@ -79,6 +79,8 @@ At the top right of the home screen, in the top bar, you find an icon for *Wirel
 
 **Note**: Follow this link if you have [trouble with a USB Wifi card](https://www.raspberrypi.org/forums/viewtopic.php?t=44044).
 
+**Important**: [Check the country code of your WiFi.](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/703#issuecomment-572401470) 
+
 **Disable WiFi power management**
 
 Make sure the WiFi power management is disabled to avoid dropouts. Firstly, check if it is switched on, type in the terminal: 
