@@ -44,3 +44,9 @@
 
 ## MPD tricks
 * [MPD status info command line](MPD-status-command-line)
+
+## For Developers
+
+* Architecture (in progress)
+    * [Folders and Files](Architecture_FoldersFiles)
+
