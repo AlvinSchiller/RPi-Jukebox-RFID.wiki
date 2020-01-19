@@ -45,8 +45,8 @@ Re-use config, audio and RFID codes for the new install? [Y/n]
 If you type `Y` you will get the following options:
 
 ~~~
-Ok. You want to use stuff from the existing installation."
-What would you want to keep? Answer now."
+Ok. You want to use stuff from the existing installation.
+What would you want to keep? Answer now.
 
 RFID config for system control (e.g. 'volume up' etc.)? [Y/n]
 RFID shortcuts to play audio folders? [Y/n]
