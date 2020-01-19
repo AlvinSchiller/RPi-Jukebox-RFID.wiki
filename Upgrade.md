@@ -34,8 +34,9 @@ When you start the installer, early on, after the WiFi settings, this will come 
 # 
 # WARNING: an existing Phoniebox installation was found.
 # 
-IMPORTANT: you can use the existing content and configuration files for your new install."
-Whatever you chose to keep will be moved to the new install."
+IMPORTANT: you can use the existing content and configuration files 
+for your new install.
+Whatever you chose to keep will be moved to the new install.
 Everything else will remain in a folder called 'BACKUP'.
 
 Re-use config, audio and RFID codes for the new install? [Y/n]
