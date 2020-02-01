@@ -1,7 +1,9 @@
 # <a name="install"></a>Installing Phoniebox
 
-**Important:** Please use the one line install script below which says "For latest updates, try the version in the `develop` branch". Please post your results and bug fixes and feedback in this thread, so it'll be easier to manage change:
+**Important:** Please use the one line install script below which says "A. Default install script". Please post your results and bug fixes and feedback in this thread, so it'll be easier to manage change:
 https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/721
+
+**Known Issue:** Spotify integration does not work at the moment out of the box, because Mopidy used for the integration moved to Python3 and the migration of Phoniebox to Python3 is still underway.
 
 The installation is the first step to get your Phoniebox up and running. Once you have done this, proceed to the [configuration](CONFIGURE-stretch).
 
@@ -24,12 +26,12 @@ After successfully running the one line script on Buster Phoniebox is ready to g
 
 ### Raspbian Buster
 
-The new install script asks you if you want Spotify enabled or not. There is only one script now.
+A. Default install script, which asks you if you want Spotify enabled or not. There is only one script now.
 ~~~
 cd; rm buster-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/master/scripts/installscripts/buster-install-default.sh; chmod +x buster-install-default.sh; ./buster-install-default.sh
 ~~~
 
-For latest updates, try the version in the `develop` branch:
+B. Developer install script. For latest updates, try the version in the `develop` branch:
 ~~~
 cd; rm buster-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/develop/scripts/installscripts/buster-install-default.sh; chmod +x buster-install-default.sh; ./buster-install-default.sh
 ~~~
