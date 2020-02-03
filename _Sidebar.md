@@ -48,6 +48,7 @@
 
 ## For Developers
 
+* [How we work](Architecture_HowWeWork) (for contributors)
 * Architecture (in progress)
     * [Folders and Files](Architecture_FoldersFiles)
 

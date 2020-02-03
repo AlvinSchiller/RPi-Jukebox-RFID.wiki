@@ -7,6 +7,7 @@
   * RPi-Jukebox-RFID/scripts/rotary-encoder.py
   * RPi-Jukebox-RFID/scripts/ky040.py
   * RPi-Jukebox-RFID/misc/sampleconfigs/phoniebox-rotary-encoder.service.sample
+* See below in this document for info on how to change the direction of the rotary knob
 
 ## Circuit diagram
 (capacitors are optionally)
@@ -54,3 +55,22 @@ The reboot is needed to enable the service and start it.
 The scripts now also provide support for a second knob to navigate through the tracks of a folder. Please not that you may use the switch also for other functionality. See the [pin out page](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview) for details.
 
 If you want to use the button of the knob see/edit gpio-button.py e.g. replace one ordinary button with the knob-button.
+
+## Changing the rotary direction
+
+If you want to swap clockwise and counter clockwise, you can edit the code. This is the original:
+
+~~~
+def rotaryChangeCWVol(steps):
+    check_call("./scripts/playout_controls.sh -c=**volumeup** -v="+str(steps), shell=True)
+def rotaryChangeCCWVol(steps):
+    check_call("./scripts/playout_controls.sh -c=**volumedown** -v="+str(steps), shell=True)
+~~~
+
+And this is the version with the behaviour in the opposite direction:
+~~~
+def rotaryChangeCWVol(steps):
+    check_call("./scripts/playout_controls.sh -c=**volumedown** -v="+str(steps), shell=True)
+def rotaryChangeCCWVol(steps):
+    check_call("./scripts/playout_controls.sh -c=**volumeup** -v="+str(steps), shell=True)
+~~~
