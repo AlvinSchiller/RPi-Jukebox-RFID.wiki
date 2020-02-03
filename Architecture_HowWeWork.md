@@ -38,4 +38,3 @@
 7. The architecture, structure and coding convention of the code are **open to improvements** (naming conventions, folder structures, etc.).
 8. Running existing tests is a *must do*, writing new tests is *for kudos*.
 
-
