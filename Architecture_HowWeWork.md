@@ -11,7 +11,8 @@
 
 1. Phoniebox should **inspire people** to tinker with technology.
 2. **Contributors** are welcome!
-    * more than code: feature requests, filing bugs, engaging in the discussion are all contributions.
+    * more than code: feature requests, filing bugs, engaging in the discussion and testing are all contributions.
+    * testing is a selfless and noble form of contribution.
 3. The Phoniebox **code lives in one place**.
     * making the future of Phoniebox independent from individual developers.
     * contributors come and go. And that's ok.
@@ -35,5 +36,6 @@
 5. Phoniebox incorporates **many languages** (bash, php, python, js) if need be.
 6. Phoniebox **depends on APIs** which are out of our control (e.g. Spotify integration).
 7. The architecture, structure and coding convention of the code are **open to improvements** (naming conventions, folder structures, etc.).
+8. Running existing tests is a *must do*, writing new tests is *for kudos*.
 
 
