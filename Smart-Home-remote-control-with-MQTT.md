@@ -1,4 +1,5 @@
-# Introduction
+
+# Smart home integration using MQTT protocol
 
 This module will integrate Phoniebox into a Smart Home environment and make it remotely controllable. It can be read out and controlled through MQTT which is widely supported in Smart Home environments. Several clients can connect to a MQTT server and exchange messages there just like in a chat room. Every MQTT client will publish messages and will also listen for messages. To make your Smart Home tool of choice talk to Phoniebox and vice versa both need to connect to a MQTT server that mostly comes with the Smart Home environment (e.g. [openHAB](https://openhab.org) comes with [Mosquitto](http://mosquitto.org/)). Phoniebox will automatically publish current status information periodically and in parallel listen for command messages from any MQTT client. Please refer to your Smart Home tool's documentation on how to setup MQTT for it. It will need to be able to listen for messages and also send messages to Phoniebox' "chat room" (=topic in MQTT terms).
 
@@ -106,20 +107,38 @@ MQTT clients can send commands to Phoniebox. Sending an empty payload to `phonie
 ### Help
 Sending empty payload to `phoniebox/cmd/help` will be responded by a list of all possible commands to `phoniebox/available_commands` and `phoniebox/available_commands_with_params`
 
-# Auto-Starting the daemon at bootup
-The daemon is run by executing the **daemon_mqtt_client.py** script within `scripts` which will run in an endless loop. There's a sample service file (`misc/sampleconfigs/phoniebox-mqtt-client.service.stretch-default.sample`) that can be used to register the daemon to be run at bootup. It is currently not integrated into the one-line-install script so please run the following commands to do it manually.
+# Installation
 
-First copy the service config file to the correct directory:
-<pre>sudo cp /home/pi/RPi-Jukebox-RFID/misc/sampleconfigs/phoniebox-mqtt-client.service.stretch-default.sample /etc/systemd/system/phoniebox-mqtt-client.service</pre>
+All relevant files can be found in the folder:
 
-Now systemd has to be notified that there's a new service file:
-<pre>sudo systemctl daemon-reload</pre>
+~~~
+components/smart-home-automation/MQTT-protocol/
+~~~
 
-Now enable the service file, to start it on reboot:
-<pre>sudo systemctl enable phoniebox-mqtt-client</pre>
+## Auto-Starting the daemon at bootup
 
-And now you can reboot to have your daemon running or start it manually:
-<pre>sudo systemctl start phoniebox-mqtt-client</pre>
+* The daemon is run by executing the script `daemon-mqtt-client.py` which will run in an endless loop.
+* There's a sample service file (`phoniebox-mqtt-client.service.stretch-default.sample`) that can be used to register the daemon to be run at bootup. 
+* It is currently not integrated into the one-line-install script so please run the following commands to do it manually.
 
-To see if the reader process is running use the following command:
-<pre>sudo systemctl status phoniebox-mqtt-client</pre>
+First step: copy files to destination locations:
+
+~~~
+# First copy the daemon script and service config file to the correct directory:
+sudo cp /home/pi/RPi-Jukebox-RFID/components/smart-home-automation/MQTT-protocol/daemon-mqtt-client.py /home/pi/RPi-Jukebox-RFID/scripts/
+sudo cp /home/pi/RPi-Jukebox-RFID/components/smart-home-automation/MQTT-protocol/phoniebox-mqtt-client.service.stretch-default.sample /etc/systemd/system/phoniebox-mqtt-client.service
+~~~
+
+Now edit the file `pi/RPi-Jukebox-RFID/scripts/daemon-mqtt-client.py` to match your requirements.
+Now continue and activate the service.
+
+~~~
+# Now systemd has to be notified that there's a new service file:
+sudo systemctl daemon-reload
+# Now enable the service file, to start it on reboot:
+sudo systemctl enable phoniebox-mqtt-client
+# And now you can reboot to have your daemon running or start it manually:
+sudo systemctl start phoniebox-mqtt-client
+# To see if the reader process is running use the following command:
+sudo systemctl status phoniebox-mqtt-client
+~~~
