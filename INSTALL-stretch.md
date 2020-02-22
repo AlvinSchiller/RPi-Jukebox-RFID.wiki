@@ -31,7 +31,7 @@ A. Default install script, which asks you if you want Spotify enabled or not. Th
 cd; rm buster-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/master/scripts/installscripts/buster-install-default.sh; chmod +x buster-install-default.sh; ./buster-install-default.sh
 ~~~
 
-B. Developer install script. For latest updates, try the version in the `develop` branch:
+B. Developer install script. For latest updates, try the version in the `develop` branch. **Attention:** it’s likely that things on develop are broken or have to be changed by yourself.
 ~~~
 cd; rm buster-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/develop/scripts/installscripts/buster-install-default.sh; chmod +x buster-install-default.sh; GIT_BRANCH=develop bash ./buster-install-default.sh
 ~~~
@@ -53,10 +53,10 @@ Having said this, you might learn a bit more about your Raspberry Pi to walk thr
 The one line install command contains five separate commands linked up by replacing the *end of line* with `;`. The commands do the following:
 
 * `cd` - move to the home directory
-* `rm stretch-install-default-02*` - remove previously downloaded versions of the install script
+* `rm stretch-install-*` - remove previously downloaded versions of the install script
 * `wget https://raw.githubusercont...` - download the actual install script from github
-* `chmod +x stretch-install-default-02.sh` - make the script executable
-* `./stretch-install-default-02.sh` - run the script
+* `chmod +x stretch-install-default.sh` - make the script executable
+* `./stretch-install-default.sh` - run the script
 
 ## Install Raspbian on your RPi
 
