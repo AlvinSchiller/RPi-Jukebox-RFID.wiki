@@ -20,7 +20,7 @@ If you don't know how to chose this hardware below is a working combination list
 [Example cable](https://www.reichelt.de/entwicklerboards-steckbrueckenkabel-20-pole-m-m-f-f-f-m-25-debo-kabelset-p161046.html?)
 
 The following illustration shows the full connection:   
-`PGIO 12 (pin 32) => cable => resistor => led+ connector => led- connector => cable => ground pin (any free ground pin)`
+`PGIO 12 (pin 32) => cable => resistor => led+ connector => led itself => led- connector => cable => ground pin (any free ground pin)`
 
 The example cables can be connected without soldering. This connection is not bullet proof but does the job. The resistor can be soldered to the led+ connector and a cable can be plugged on the resistor and directly. (Soldering is possible but is not necessary)
 
