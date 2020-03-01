@@ -1,4 +1,4 @@
-# Configure your Phoniebox on RPi Stretch
+# Configure your Phoniebox on RPi Stretch and Buster
 
 *Written for an tested on Raspbian GNU/Linux 9.4 (stretch) Kernel version: 4.14*
 
@@ -8,7 +8,7 @@ Once you finished with the configuration, read the [manual](MANUAL) to add audio
 
 ## Identify and configure your RFID reader
 
-**MUST READ: if you encounter problems, please read this page in the wiki: [RFID Reader Special](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/RFID-Reader-Special)
+**MUST READ: if you encounter problems, please read this page in the wiki: [RFID Reader Special](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/RFID-Reader-Special)**
 
 The RFID reader is connected to your RPi via USB. As you plug it in, it should have made a 'beep'. And each time you swipe a keyring or card across the card reader, it should also make a 'beep'.
 
