@@ -37,7 +37,7 @@ To register your device, go to the directory containing all the scripts and run 
 
 ~~~
 cd /home/pi/RPi-Jukebox-RFID/scripts/
-python2 RegisterDevice.py
+python3 RegisterDevice.py
 ~~~
 
 This will bring up a list of one or more devices. Spot the device you are using as a RFID reader, type the number (in this case *2*) and hit *Enter*.
