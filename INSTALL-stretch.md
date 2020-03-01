@@ -3,7 +3,7 @@
 **Important:** Please use the one line install script below which says "A. Default install script". Please post your results and bug fixes and feedback in this thread, so it'll be easier to manage change:
 https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/721
 
-**Known Issue:** Spotify integration does not work at the moment out of the box, because Mopidy used for the integration moved to Python3 and the migration of Phoniebox to Python3 is still underway.
+**Known Issue: Spotify integration does not work at the moment out of the box**, because Mopidy used for the integration moved to Python3 and the migration of Phoniebox to Python3 is still underway.
 
 The installation is the first step to get your Phoniebox up and running. Once you have done this, proceed to the [configuration](CONFIGURE-stretch).
 
@@ -19,12 +19,12 @@ This project has been tested on Raspberry Pi model 1, 2, 3 HiFiBerry and Zero.
 
 For the impatient: there is the one line script. Copy and paste it into your Pi terminal - if you have your
 
-* Raspberry Pi up and running on stretch and 
+* Raspberry Pi up and running on buster (or stretch) and 
 * are connected to the Internet
 
 After successfully running the one line script on Buster Phoniebox is ready to go.
 
-### Raspbian Buster
+### Raspbian Buster (recommended version)
 
 A. Default install script, which asks you if you want Spotify enabled or not. There is only one script now.
 ~~~
@@ -37,6 +37,8 @@ cd; rm buster-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Juk
 ~~~
 
 ### Raspbian Stretch
+
+On Stretch it is possible that things are broken, because some third-party components don’t support stretch (anymore). For new Installation we recommend buster (see above)!
 
 Phoniebox Classic (stretch):
 ~~~
