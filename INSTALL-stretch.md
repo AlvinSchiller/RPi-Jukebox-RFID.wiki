@@ -38,7 +38,7 @@ cd; rm buster-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Juk
 
 ### Raspbian Stretch
 
-On Stretch it is possible that things are broken, because some third-party components don’t support stretch (anymore). For new Installation we recommend buster (see above)!
+On Stretch it is possible that things are broken, because some third-party components don’t support stretch (anymore). **For new installations we recommend buster (see above)!**
 
 Phoniebox Classic (stretch):
 ~~~
