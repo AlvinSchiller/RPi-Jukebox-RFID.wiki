@@ -33,6 +33,9 @@
 * [Capacitive touch sensors as buttons](Capacitive-touch-sensors)
 * [Using GPIO hardware status led (preview)](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-status-led)
 
+## Displays (LED, LCD, Matrix, etc.)
+* [LCD displays based on HD44780](LED_displays_HD44780-i2c)
+
 ## Hacks 
 * [On-board LEDs with fibre optics](Forward-Pi-onboard-LEDs-with-fibre-optics)
 * [Playlist(s) triggered by GPIO button](Hack-Playlist-triggered-by-GPIO-Button)
@@ -48,7 +51,6 @@
 * [MPD status info command line](MPD-status-command-line)
 
 ## For Developers
-
 * [How we work](Architecture_HowWeWork) (for contributors)
 * Architecture (in progress)
     * [Folders and Files](Architecture_FoldersFiles)
