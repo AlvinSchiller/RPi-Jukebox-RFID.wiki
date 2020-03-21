@@ -261,33 +261,7 @@ In this case, instead of `PCM` you need to use `Speaker`.
 
 ### `hifiberry DAC+` soundcard details
 
-Read [Hifiberry info on volume control](https://support.hifiberry.com/hc/en-us/articles/205377202-Adding-software-volume-control) for details.
-
-According to the upper guide you need to configure the _/etc/mpd.conf_ file. And especially the _audio_output_ section needs some updating:
-~~~
-audio_output {
-        enabled         "yes"
-        type            "alsa"
-        name            "HiFiBerry DAC+ Lite"
-        device          "hifiberry"
-        auto_resample   "no"
-        auto_channels   "no"
-        auto_format     "no"
-        dop             "no"
-}
-~~~
-
-What the guide does not say is, that in the audio_output section, there are several deviced preconfigured but commented out.
-Amongst others, the first default device is
-~~~
-audio_output {
-        type               "alsa"
-        name            "My ALSA Device"
-}
-~~~
-These four lines must not be commented out but active (in addition to the hifiberry entries).
-
-Also there is a conflict between the default GPIO button layout and an the hifiberry. Edit `RPi-Jukebox-RFID/scripts/gpio-buttons.py` and change PIN 19 and 21 to e.g. 23 and 17.
+Guide moved to [HiFiBerry Soundcard Details](HiFiBerry-Soundcard-Details).
 
 ## Changing the volume does not work, but the playout works
 
