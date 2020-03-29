@@ -40,7 +40,7 @@
 * [On-board LEDs with fibre optics](Forward-Pi-onboard-LEDs-with-fibre-optics)
 * [Playlist(s) triggered by GPIO button](Hack-Playlist-triggered-by-GPIO-Button)
 * [Setting GPIOs at boot time](Using-GPIOs-at-boot-time)
-* [Stop on removal USB RFID Reader](Stop on removal USB RFID Reader)
+* [Stop on removal USB RFID Reader](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Stop-on-removal---USB-RFID-Reader)
 
 ## Bluetooth
 * [Connecting Bluetooth device to Phoniebox](Bluetooth)
