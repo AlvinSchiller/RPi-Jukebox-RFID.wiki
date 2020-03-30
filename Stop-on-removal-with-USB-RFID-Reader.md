@@ -19,7 +19,7 @@ If you are using the PHATBeat from Pimoroni, BCM25 could be a convenient free pi
 The configuration of this feature is actually not considered during the one-line installation. So you have to modify gpio-buttons.py on your own. 
 Over SSH type the following command in the terminal:
 
-`sudo nano \home\RPi-Jukebox-RFID\gpio-buttons.py` 
+`sudo nano /home/RPi-Jukebox-RFID/gpio-buttons.py` 
 
 In the actual code the feature is already prepared for personal configuration, but commented out. To activate the feature look for the following 3 lines, delete the # and adapt the btn_rfidoff for your setup:
 
@@ -32,7 +32,7 @@ In the actual code the feature is already prepared for personal configuration, b
 
 Exit and save the file afterwards. To test the function over the terminal start the script manually:
 
-`sudo \home\RPi-Jukebox-RFID\gpio-buttons.py`
+`sudo /home/RPi-Jukebox-RFID/gpio-buttons.py`
 
 There should be no error just empty line. You will get a feedback if you press any buttons. If you now test a RFID chip (must not be registered, just readable with your reader) you should only get a feedback when you remove your chip. 
 
