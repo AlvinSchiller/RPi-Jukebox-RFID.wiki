@@ -17,13 +17,15 @@ audio_output {
         name            "My ALSA Device"
 #       device          "hw:1,0"        # optional
         device          "plug:plugequal"
-#       mixer_type      "hardware"      # optional
+        mixer_type      "software"      # optional
 #       mixer_device    "default"       # optional
         mixer_device    "hw:1,0"
         mixer_control   "PCM"           # optional
 #       mixer_index     "0"             # optional
 }
 ```
+
+**mixer_type** needs to be set to `software` in the mpd.conf.
 
 and added the /etc/asound.conf
 
@@ -49,7 +51,7 @@ Audio with my attempt is acutally working on Terminal, however I havent figured 
 However with my basic attempt the loudness is greyed out in the Website...
 
 Hello everyone, I've got it working! See the following Forum for information.
-[https://forum-raspberrypi.de/forum/thread/46718-equalizer-fuer-die-phoniebox/?postID=421069#post421305](url)
+[https://forum-raspberrypi.de/forum/thread/46718-equalizer-fuer-die-phoniebox/?postID=421069#post421305](https://forum-raspberrypi.de/forum/thread/46718-equalizer-fuer-die-phoniebox/?postID=421069#post421305)
 
-basically the mixertype needs to be set to software in the mpd.conf.
+
 
