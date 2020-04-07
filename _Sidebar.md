@@ -15,6 +15,7 @@
 # Specials
 * [Smart Home remote control with MQTT](Smart-Home-remote-control-with-MQTT)
 * [Hardware Pinout Overview](Hardware-Pinout-Overview)
+* [Systemwide Equalizer](Equalizer_systemwide_based_on_plugequal_for_mpd)
 
 ## RFID Reader
 * [Special RFID readers](RFID-Reader-Special)
