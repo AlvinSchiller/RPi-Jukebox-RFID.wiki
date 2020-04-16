@@ -12,9 +12,9 @@ It is assumed, that rotary encoders and buttons for the same function are not us
 | 2    | 3   |                         |                                | I2C               | I2C                       | I2C     |
 | 3    | 5   |                         |                                | I2C               | I2C                       | I2C     |
 | 8    | 24  | SDA                     |                                |                   |                           |         |
-| 9    | 23  | SCK                     |                                |                   |                           |         |
+| 9    | 21 | MISO                     |                                |                   |                           |         |
 | 10   | 19  | MOSI                    |                                |                   |                           |         |
-| 11   | 21  | MISO                    |                                |                   |                           |         |
+| 11   | 23  | SCLK                    |                                |                   |                           |         |
 | 16   | 36  |                         |                                | Mute              | free                      |         |
 | 18   | 12  |                         | BCK                            | BCK               | BCK                       |         |
 | 19   | 35  |                         | LRCK                           | LRCK              | LRCK                      |         |
