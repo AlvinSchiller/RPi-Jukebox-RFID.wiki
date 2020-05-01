@@ -7,7 +7,7 @@ You need to extend *mopidy* to work with *Gmusic*.
 You can manage *GMusic* the same way you are doing this with *Spotify*
 (using the iris-interface activate GMusic at the top right search).
 Then you need to copy the *GMusic URI* instead of the *Spotify URI*. 
-The cover won't be added automaticall, everything else seems to work.
+The cover won't be added automatically, everything else seems to work.
 
 ## How to add Gmusic
 
@@ -16,19 +16,20 @@ That way, you don't need to add your own password during the configuration - and
 
 * go to https://myaccount.google.com/
 * go to Security --> App Passwords --> (Login) --> “Generate”
-* where it says *Custon App* add your name
+* where it says *Custom App* add your name
 * use the generated password
 
-### Install `mopidy-gmusic`
+### Install and configure `mopidy-gmusic`
 
-One of these steps can require up to 15 minutes, so be patient, get a cup of tea.
+**Prerequisite:** You need to have Phoniebox Spotify edition installed.
 
-```
-sudo apt-get install libxml2-dev libxslt-dev python-dev
-sudo pip install mopidy-gmusic
-sudo pip install pyasn1==0.4.1
-sudo easy_install pyasn1==0.4.1
-```
+**ATTENTION: Currently (pre 2.0 version) this works only with Phoniebox installations from *develop* branch, because Mopidy 3 is necessary.**
+
+* Install GMusic `sudo python3 -m pip install -r requirements-gmusic.txt`
+* Configure GMusic login `mopidy gmusic login`
+
+#### Manual configuration
+
 Edit `/etc/mopidy/mopidy.conf`:
 
 `sudo nano /etc/mopidy/mopidy.conf`
@@ -46,7 +47,9 @@ all_access = true
 bitrate = 160
 ```
 
-# Mopidy fix for interrupted streams
+## Troubleshooting
+
+### Mopidy fix for interrupted streams
 
 See [Issue 161](https://github.com/mopidy/mopidy-gmusic/issues/161) for details.
 
