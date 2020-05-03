@@ -39,30 +39,75 @@ cd /home/pi/RPi-Jukebox-RFID/scripts/helperscripts/; ./DeleteSampleAudiofoldersS
 
 ## <a name="settings"></a>Changing Phoniebox settings
 
-There is a folder called `settings` which contains audio and card settings. How to change the card settings, you will find below in this document. Here is a list of the other available settings.
+Changing the behaviour or your Phoniebox can be done in the WebUI under the menu item "Settings".
+Here is a list of the other available settings.
 
-### `settings/Lang`
-Here you can set the language of the Web UI. The content **must** be five chars long and follow 
-[this convention](http://www.lingoes.net/en/translator/langcode.htm).
-If this file does not exist, the language assumed is `en-UK`.
-If you want to switch to German, replace the content of this file with `de-DE`.
-The language settings can be changed in the Web UI under `Settings`.
+### Language Settings
+Language
+
+### Volume Settings
+
+Volume is set in percentage from 0% to 100%. You can specify the following:
+
+* **Volume**: the actual volume. This can also be done on the home screen of your Phoniebox.
+* **Maximum Volume**: if you increase the volume with the + or - buttons in the WebUI, this will set the maximum limit. Useful because the maximum volume differs from soundcard to soundcard.
+* **Vol. Change %**: using the + and - buttons in the WebUI will in-/decrease the volume in steps specified here (default *3%*). If you use a rotary knob to change the volume, you might want to decrease the steps here.
+* **Startup Volume**: this will be the volume set after each reboot of your Phoniebox. *Off* means that the volume will remain on the same level as it was when shutting down. 
+
+### Auto Shutdown Settings
+
+* **Stop Playout Timer**: like a *snooze* option this will stop the player after x minutes but keep the Phoniebox switched on.
+* **Shutdown Timer**: like a *snooze* option that will also shutdown the Phoniebox.
+* **Idle Shutdown**: will shutdown the Phoniebox if idle for x minutes.
+
+### WiFi Settings
+
+Add one or more WiFi networks here.
+
+* **Priority**: Your WiFi's priority (0-100). If more than one WiFi is found the box will connect to the one with the higher priority.
+
+### Read Wlan IP
+
+Read IP address of wlan (wifi) each time after booting? (useful if you hook your Phoniebox into a new wlan networt with dynamic IP)
+
+### Web Interface
+
+Contains settings for the WebUI. Currently available:
+
+* Show covers beside the albums and playlists on the main page? (see *Show covers in web app* below for how to add covers)
+
+### External Devices & Interfaces
+
+Activate or deactivate services of the Phoniebox. Currently available:
+
+* **GPIO Buttons**: if you use buttons to control the playout (e.g. pause, record, etc.).
+* **Rotary Knob**: if you use a rotary knob to control e.g. the volume.
+* **RFID Reader**: if your RFID reader is not connected via USB.
+
+### Second Swipe
+
+When you swipe the same RFID a second time, what happens? Start the playlist again? Toggle pause/play? These are the options:
+
+* **restart the playlist** from the beginning (RESTART)  
+* **toggle pause and play** (PAUSE) for the current playlist 
+* **skip to the next track** in the playlist (SKIPNEXT)
+* **ignore** will do nothing to the playout, second swipe will only do system things like volume up (NOAUDIOPLAY)
+
+**NOTE:** in the web app you can set *Resume* for each folder, which means that the content of this folder starts from the time where it was last stopped. This can have implications when combining this behaviour with the *second swipe*:
+If you choose *Restart* for the *Second Swipe* AND *Resume* for a folder is enabled, swiping the card a second time will seem to do nothing - the playout continues. However, this is the correct behaviour: swiping the same card a second time triggers *stop* and *play*. The *play* command then checks if the folder has *Resume* enabled, if it does, it will play from the last stored *stop* position - which was the same second swipe.
+
+### Debug Log Settings
+
+If you are a developer, here you can set the logging for specific parts of the Phoniebox. 
+**Note**: the tail of the log file is also visible in the web app under *Info*. There you also find the option to empty the log file.
+
+## Other relevant files in the `settings` folder
 
 ### `settings/Audio_iFace_Name`
 This is a file containing a string, by default `PCM`.
 
 Inside `settings/Audio_iFace_Name` is the **iFace name** of the sound card. By default for the RPi this would be `PCM`. But this does not work for every setup. If you are using *phatbeat* as a DAC for example, you need to change the content of `Audio_iFace_Name` from `PCM` to `Master` or `Speaker`. Other external sound cards might use different interface names. To see if `PCM` could work for you, type `amixer sget PCM`.
 To list all available iFace names, type `amixer scontrols`.
-
-### `settings/Max_Volume_Limit`
-This is a file containing a number, by default `100`.
-If one is **using an audio amplifier** (like the pHAT BEAT) without a physical volume limiter (like a potentiometer) your Phoniebox can get very loud "accidentally". The maximal volume can be set in `settings/Max_Volume_Limit`.
-Can be edited in the *Settings* page of the web app.
-
-### `settings/Audio_Volume_Change_Step`
-This is a file containing a number, by default `3`.
-Changing this number affects the `volumeup` and `volumedown` function in the web app or triggered by RFID cards. Increasing the number will result in larger volume jumps. Decreasing the number will result in smaller changes of the volume.
-Can be edited in the *Settings* page of the web app.
 
 ### `settings/Latest_RFID`
 Contains the latest RFID used, which could start an audio playout but might also 
@@ -89,30 +134,9 @@ Contains the absolute path to the folder containing playlists.
 Default value: "/home/pi/RPi-Jukebox-RFID/playlists" 
 Used in `rfid_trigger_play.sh`. 
 
-### `settings/Second_Swipe`
-Contains RESTART or PAUSE or NOAUDIOPLAY. 
-This establises if a second swipe of the same RFID card either 
+## <a name="connect"></a>Connecting to the Phoniebox over SSH
 
-* starts the playlist from the beginning (RESTART) or 
-* toggles pause and play (PAUSE) for the current playlist or
-* skip to the next track in the playlist (SKIPNEXT) or
-* ignores to play audio at all (NOAUDIOPLAY) only executes commands (like *volume up* or *shutdown*).
-
-The behaviour can be edited in the *Settings* page of the web app.
-
-**NOTE:** in the web app you can set *Resume* for each folder, which means that the content of this folder starts from the time where it was last stopped. This can have implications when combining this behaviour with the *second swipe*:
-If you choose *Restart* for the *Second Swipe* AND *Resume* for a folder is enabled, swiping the card a second time will seem to do nothing - the playout continues. However, this is the correct behaviour: swiping the same card a second time triggers *stop* and *play*. The *play* command then checks if the folder has *Resume* enabled, if it does, it will play from the last stored *stop* position - which was the same second swipe.
-
-### `settings/Idle_Time_Before_Shutdown`
-This feature is helpful for powerbank users who want to save battery power. It shuts down the idle Phoniebox after a specified number of minutes.
-If you want to use the *idle shutdown* feature, you can specify the number of minutes in this file, after which the Phoniebox will shut down when either the audio player is not playing and/or the sound has been muted.
-Can be edited in the *Settings* page of the web app.
-
-**IMPORTANT: if you do not want to use auto shutdown, the number in the file must be 0**
-
-## <a name="connect"></a>Connecting to the Phoniebox to add files
-
-You need to connect to the Phoniebox in order to manage audio files and register new RFID cards. There are two ways to connect to the Phoniebox.
+Many things can be done via the web app. For some things, you might want to connect to the Phoniebox to upload a bunch of files at once or add RFID cards to change the Phoniebox system behaviour. There are two ways to connect to the Phoniebox.
 
 1. Using SSH to log into the Phoniebox
 2. Connect over the home network
@@ -150,6 +174,7 @@ Registering a card means: linking the card ID to an action (like: volume up) or 
 The easiest way to add and edit cards is done using the web app. Let's start with an empty Phoniebox. This assumes that you might already have audio files on the Phoniebox. How that's done you can see below.
 
 #### Link a new card to a folder or stream
+
 * Go to the web app (i.e. open the Phoniebox's IP address in the browser of a connected device/PC).
 * Near the top of the page you will find a button saying "Register new card ID". Click it. 
 
