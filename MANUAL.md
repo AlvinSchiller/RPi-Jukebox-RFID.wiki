@@ -39,13 +39,16 @@ cd /home/pi/RPi-Jukebox-RFID/scripts/helperscripts/; ./DeleteSampleAudiofoldersS
 
 ## <a name="settings"></a>Changing Phoniebox settings
 
-Changing the behaviour or your Phoniebox can be done in the WebUI under the menu item "Settings".
-Here is a list of the other available settings.
+![](img/settings-page-01.jpg)
+
+Changing the behaviour or your Phoniebox can be done in the WebUI under the menu item "Settings". Here is a list of the other available settings.
 
 ### Language Settings
 Language
 
 ### Volume Settings
+
+![](img/settings-page-volume.jpg)
 
 Volume is set in percentage from 0% to 100%. You can specify the following:
 
@@ -56,6 +59,8 @@ Volume is set in percentage from 0% to 100%. You can specify the following:
 
 ### Auto Shutdown Settings
 
+![](img/settings-page-shutdown.jpg)
+
 * **Stop Playout Timer**: like a *snooze* option this will stop the player after x minutes but keep the Phoniebox switched on.
 * **Shutdown Timer**: like a *snooze* option that will also shutdown the Phoniebox.
 * **Idle Shutdown**: will shutdown the Phoniebox if idle for x minutes.
@@ -64,9 +69,13 @@ Volume is set in percentage from 0% to 100%. You can specify the following:
 
 Add one or more WiFi networks here.
 
+![](img/settings-page-wifisettings.jpg)
+
 * **Priority**: Your WiFi's priority (0-100). If more than one WiFi is found the box will connect to the one with the higher priority.
 
 ### Read Wlan IP
+
+![](img/settings-page-wifiread.jpg)
 
 Read IP address of wlan (wifi) each time after booting? (useful if you hook your Phoniebox into a new wlan networt with dynamic IP)
 
@@ -77,6 +86,8 @@ Contains settings for the WebUI. Currently available:
 * Show covers beside the albums and playlists on the main page? (see *Show covers in web app* below for how to add covers)
 
 ### External Devices & Interfaces
+
+![](img/settings-page-externaldevices.jpg)
 
 Activate or deactivate services of the Phoniebox. Currently available:
 
@@ -181,8 +192,11 @@ The easiest way to add and edit cards is done using the web app. Let's start wit
 ![Add new card ID form](img/Phoniebox-RegisterNew_Button.png "Add new card ID form")
 
 * This will bring up a form looking like this:
+
 ![Add new card ID form](img/Phoniebox-Manual-AddNewCardID.png "Add new card ID form")
+
 The card ID will be updated as you swipe a new card over the Phoniebox. Do not try to edit the card ID manually, it will revert to the last swiped ID.
+
 * Either select an audio folder in the drop down menu near the top OR
 * Add the URL of a webradio, podcast, live stream, select the type of stream and give this new stream a name.
 * Press 'submit' and you are set.
