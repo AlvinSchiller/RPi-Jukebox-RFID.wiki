@@ -4,7 +4,7 @@
 
 **Known Issue: Spotify integration does not work at the moment out of the box**, because Mopidy used for the integration moved to Python3 and the migration of Phoniebox to Python3 is still underway. Please see also [issue 852 for details](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/852).
 
-The installation script gets your Phoniebox up and running and configures all necessary parts. For manual details on configuration, please check [configuration](CONFIGURE-stretch).
+The installation script gets your Phoniebox up and running and **automatically** configures all necessary parts. For manual details on configuration, please check [configuration](CONFIGURE-stretch).
 
 Once you finished with the configuration, read the [manual](MANUAL) to add audio files and RFID cards.
 
@@ -37,7 +37,7 @@ For latest updates, try the version in the `develop` branch. **Attention:** itâ€
 cd; rm buster-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/develop/scripts/installscripts/buster-install-default.sh; chmod +x buster-install-default.sh; GIT_BRANCH=develop bash ./buster-install-default.sh
 ~~~
 
-### Raspbian Stretch
+### Raspbian Stretch (NOT recommended anymore)
 
 On Stretch it is possible that things are broken, because some third-party components donâ€™t support stretch (anymore). **For new installations we recommend buster (see above)!**
 
@@ -67,7 +67,7 @@ There are a number of operating systems to chose from on the [official RPi downl
 
 Install and configure via SSH: if you need to install and configure the Phoniebox via SSH, you might want to jump to the [headless installation](#ssh-install) towards the end of this document.
 
-IMPORTANT: if you want to be sure that you have the same system running that this documentation was written for, you need to use the stretch distribution which you can download here: [2018-03-13-raspbian-stretch.zip](https://downloads.raspberrypi.org/raspbian/images/raspbian-2018-03-14/2018-03-13-raspbian-stretch.zip).
+Currently we recommend to use the latest **Buster** image.
 
 After you downloaded the `zip` file, follow the instructions on the official [INSTALLING OPERATING SYSTEM IMAGES](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) page. I have used [etcher](https://etcher.io/) to make the SD card as described.
 
@@ -181,40 +181,6 @@ static routers=192.168.178.1
 static domain_name_servers=192.168.178.1
 ~~~~
 Save the changes with `Ctrl & O` then `Enter` then `Ctrl & X`.
-
-## Install required packages and the Phoniebox code
-
-The following lines will install all the required packages:
-
-for stretch:
-~~~
-sudo apt-get update
-sudo apt-get install apt-transport-https samba samba-common-bin python-dev python-pip gcc raspberrypi-kernel-headers lighttpd php7.0-common php7.0-cgi php7.0 php7.0-fpm at mpd mpc mpg123 git ffmpeg python-mutagen
-~~~
-for buster:
-~~~
-sudo apt-get update
-sudo apt-get install apt-transport-https samba samba-common-bin python-dev python-pip gcc raspberrypi-kernel-headers lighttpd php7.3-common php7.3-cgi php7.3 php7.3-fpm at mpd mpc mpg123 git ffmpeg python-mutagen
-~~~
-
-### Using git to pull the code from github
-
-[*git* is a version control system](https://git-scm.com/) which makes it easy to pull software from GitHub - which is where the Phoniebox software is located.
-
-~~~~
-cd /home/pi/
-git clone https://github.com/MiczFlor/RPi-Jukebox-RFID.git
-~~~~
-
-### Install python requirements
-
-~~~~
-cd /home/pi/RPi-Jukebox-RFID/
-pip install -r requirements.txt
-~~~~
-
-
-Now you have the code repo of the Phoniebox in the directory `/home/pi/RPi-Jukebox-RFID`.
 
 ## Configure your system
 
