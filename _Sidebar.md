@@ -2,9 +2,9 @@
 # Installation
 
 * Setup / Upgrades
-    * [Upgrade](Upgrade)
     * [Install](INSTALL-stretch)
-    * [Configure](CONFIGURE-stretch)
+    * [(Manual) Configure](CONFIGURE-stretch)
+    * [Upgrade](Upgrade)
 * **[Manual](MANUAL)**
     * [Read the full Manual](MANUAL)
     * [Spotify FAQ](Spotify-FAQ)
