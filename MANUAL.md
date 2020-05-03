@@ -39,18 +39,18 @@ cd /home/pi/RPi-Jukebox-RFID/scripts/helperscripts/; ./DeleteSampleAudiofoldersS
 
 ## <a name="settings"></a>Changing Phoniebox settings
 
-![](img/settings-page-01.jpg)
-
 Changing the behaviour or your Phoniebox can be done in the WebUI under the menu item "Settings". Here is a list of the other available settings.
+
+![](img/settings-page-01.jpg)
 
 ### Language Settings
 Language
 
 ### Volume Settings
 
-![](img/settings-page-volume.jpg)
-
 Volume is set in percentage from 0% to 100%. You can specify the following:
+
+![](img/settings-page-volume.jpg)
 
 * **Volume**: the actual volume. This can also be done on the home screen of your Phoniebox.
 * **Maximum Volume**: if you increase the volume with the + or - buttons in the WebUI, this will set the maximum limit. Useful because the maximum volume differs from soundcard to soundcard.
@@ -87,9 +87,9 @@ Contains settings for the WebUI. Currently available:
 
 ### External Devices & Interfaces
 
-![](img/settings-page-externaldevices.jpg)
-
 Activate or deactivate services of the Phoniebox. Currently available:
+
+![](img/settings-page-externaldevices.jpg)
 
 * **GPIO Buttons**: if you use buttons to control the playout (e.g. pause, record, etc.).
 * **Rotary Knob**: if you use a rotary knob to control e.g. the volume.
