@@ -1,14 +1,12 @@
 # <a name="install"></a>Installing Phoniebox
 
-**Important:** Please use the one line install script below which says "A. Default install script". 
-
-**Known Issue: Spotify integration does not work at the moment out of the box**, because Mopidy used for the integration moved to Python3 and the migration of Phoniebox to Python3 is still underway. Please see also [issue 852 for details](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/852).
+**Important:** Please use the [One line install command](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL-stretch#a-default-install-script-for-buster-recommended) below which says "A. Default install script".**
 
 The installation script gets your Phoniebox up and running and **automatically** configures all necessary parts. For manual details on configuration, please check [configuration](CONFIGURE-stretch).
 
 Once you finished with the configuration, read the [manual](MANUAL) to add audio files and RFID cards.
 
-This project has been tested on Raspberry Pi model 1, 2, 3 HiFiBerry and Zero.
+This project has been tested on Raspberry Pi model 1, 2, 3, 4, and Zero.
 
 ## <a name="oneLineInstall"></a>One line install command
 
@@ -29,6 +27,16 @@ The script asks you, if you want Spotify enabled or not. There is only one scrip
 cd; rm buster-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/master/scripts/installscripts/buster-install-default.sh; chmod +x buster-install-default.sh; ./buster-install-default.sh
 ~~~
 
+Having said this, you might learn a bit more about your Raspberry Pi to walk through the installation process step by step, like this:
+
+The one line install command contains five separate commands linked up by replacing the *end of line* with `;`. The commands do the following:
+
+* `cd` - move to the home directory
+* `rm buster-install-*` - remove previously downloaded versions of the install script
+* `wget https://raw.githubusercont...` - download the actual install script from github
+* `chmod +x Buster-install-default.sh` - make the script executable
+* `./buster-install-default.sh` - run the script
+
 #### B. Developer install script for Buster
 
 For latest updates, try the version in the `develop` branch. **Attention:** it’s likely that things on develop are broken or have to be changed by yourself.
@@ -40,9 +48,6 @@ cd; rm buster-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Juk
 ### Raspbian Stretch (NOT recommended anymore)
 
 On Stretch it is possible that things are broken, because some third-party components don’t support stretch (anymore). **For new installations we recommend buster (see above)!**
-
-The install script works and has been tested with the following stretch distribution which you can download here: [2018-03-13-raspbian-stretch.zip](https://downloads.raspberrypi.org/raspbian/images/raspbian-2018-03-14/2018-03-13-raspbian-stretch.zip).
-
 #### Install script for Stretch (NOT recommended anymore)
 
 The script asks you, if you want Spotify enabled or not. There is only one script now.
@@ -50,17 +55,6 @@ The script asks you, if you want Spotify enabled or not. There is only one scrip
 ~~~
 cd; rm stretch-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/master/scripts/installscripts/stretch-install-default.sh; chmod +x stretch-install-default.sh; ./stretch-install-default.sh
 ~~~
-
-Having said this, you might learn a bit more about your Raspberry Pi to walk through the installation process step by step, like this:
-
-The one line install command contains five separate commands linked up by replacing the *end of line* with `;`. The commands do the following:
-
-* `cd` - move to the home directory
-* `rm stretch-install-*` - remove previously downloaded versions of the install script
-* `wget https://raw.githubusercont...` - download the actual install script from github
-* `chmod +x stretch-install-default.sh` - make the script executable
-* `./stretch-install-default.sh` - run the script
-
 ## Install Raspbian on your RPi
 
 There are a number of operating systems to chose from on the [official RPi download page](https://www.raspberrypi.org/downloads/) on [www.raspberrypi.org](http://www.raspberrypi.org). We want to work with the official distribution *Raspbian*. 
