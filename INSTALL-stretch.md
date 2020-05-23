@@ -1,6 +1,6 @@
 # <a name="install"></a>Installing Phoniebox
 
-**Important:** Please use the [One line install command](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL-stretch#a-default-install-script-for-buster-recommended) below which says "A. Default install script".**
+**Important: Please use the [One line install command](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL-stretch#a-default-install-script-for-buster-recommended) below which says "A. Default install script".**
 
 The installation script gets your Phoniebox up and running and **automatically** configures all necessary parts. For manual details on configuration, please check [configuration](CONFIGURE-stretch).
 
@@ -246,86 +246,9 @@ Type the following to add the new user:
 ~~~~
 sudo smbpasswd -a pi
 ~~~~
-
-### evdev: expose common interfaces
-
-Python-evdev exposes most of the more common interfaces defined in the evdev subsystem.  In other words: in order to read the IDs from the RFID cards, we need to dig deep into the operating system. We need to have an ear at the source of the RFID reader, so to speak. And in order to listen to these events using the programming language *python*, we need to install the package *evdev*.
-
-~~~~
-sudo pip install evdev
-~~~~
-
-The above installation commands should have installed everything just fine. In case you run into problems, read the [official devdev ocumentation](http://python-evdev.readthedocs.io/en/latest/install.html)
-
 ### Running the web app
 
 There is a second way to control the RFID Phoniebox: through the browser. You can open a browser on your phone or computer and type in the static IP address that we assigned to the RPi earlier. As long as your phone or PC are connected to the same WiFi network that the RPi is connected to, you will see the web app in your browser.
-
-### lighttpd: web server for web app
-
-On Raspbian OS Stretch, some configuration still seems to be based on PHP5. We are using PHP7 and therefore need to make some changes to the configuration.
-
-Open the configuration file:
-
-~~~~
-sudo nano /etc/lighttpd/lighttpd.conf
-~~~~
-
-Change the document root, meaning the folder where the webserver will look for things to display or do when somebody types in the static IP address. To point it to the Phoniebox web app, change the line in the configuration to:
-
-~~~~
-server.document-root = "/home/pi/RPi-Jukebox-RFID/htdocs"
-~~~~
-Save the changes with `Ctrl & O` then `Enter` then `Ctrl & X`.
-
-The webserver is usually not very powerful when it comes to access to the system it is running on. From a security point of view, this is a very good concept: you don't want a website to potentially change parts of the operating system which should be locked away from any public access.
-
-We do need to give the webserver more access in order to run a web app that can start and stop processes on the RPi. To make this happen, we need to add the webserver to the list of users/groups allowed to run commands as superuser. To do so, open the list of sudo users in the nano editor:
-
-~~~~
-sudo nano /etc/sudoers
-~~~~
-
-And at the bottom of the file, add the following line:
-
-~~~~
-www-data ALL=(ALL) NOPASSWD: ALL
-~~~~
-Save the changes with `Ctrl & O` then `Enter` then `Ctrl & X`.
-
-The final step to make the RPi web app ready is to tell the webserver how to execute PHP. To enable the lighttpd server to execute php scripts, the fastcgi-php module must be enabled. Type:
-~~~
-sudo lighttpd-enable-mod fastcgi
-sudo lighttpd-enable-mod fastcgi-php
-~~~
-
-The configuration might still be set to use PHP5, we want PHP7. Open the config file:
-
-~~~~
-sudo nano /etc/lighttpd/conf-available/15-fastcgi-php.conf
-~~~~
-
-Edit the content to look like this:
-~~~~
-# -*- depends: fastcgi -*-
-# /usr/share/doc/lighttpd/fastcgi.txt.gz
-# http://redmine.lighttpd.net/projects/lighttpd/wiki/Docs:ConfigurationOptions#mod_fastcgi-fastcgi
-
-## Start an FastCGI server for php (needs the php5-cgi package)
-fastcgi.server += ( ".php" =>
-        ((
-                "socket" => "/var/run/php/php7.0-fpm.sock",
-                "broken-scriptfilename" => "enable"
-        ))
-)
-~~~~
-Save the changes with `Ctrl & O` then `Enter` then `Ctrl & X`.
-
-Now load the new configs into the web server by typing:
-~~~
-sudo service lighttpd force-reload
-~~~
-
 ### File upload via web app: changes in php.ini
 
 The Phoniebox web app allows to upload files through the web app. To do so, php needs to understand that it is allowed to ignore files sizes and maximum size per file and the like. Such restrictions are set in the file `/etc/php/7.0/fpm/php.ini`. What you need to change (or use the sample script in the following step) are these variables - they need to be changed to read like the following:
