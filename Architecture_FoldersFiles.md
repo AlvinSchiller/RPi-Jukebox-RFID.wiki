@@ -11,7 +11,8 @@ All following paths will be in reference to that `root`
 First let's explain the folder structure. Individual files are explained below.
 
 * **`/`** (root directory, here is everything to get started and install the project)
-* **`/display`** (code for connecting and controlling a display attached to the respberry pi. See folder's README for details)
+* **`/ci`** (docker images, which can be used for testing and are used for continous integration with GitHub Actions. See folder's README for details)
+* **`/components`** (code and descriptions for optional componentes, e.g. displays, RFID readers etc. See folder's README for details)
 * **`/docs`** (documentation and howtos for the project besides the README)
 * **`/htdocs`** (PHP web interface)
 * **`/logs`** (log file. Logging can be switched on an off in the web app under *Settings*)
@@ -21,8 +22,7 @@ First let's explain the folder structure. Individual files are explained below.
 * **`/scripts`** (Phoniebox functions = scripts which are called by RFID swipes or through the web interface)
     * **`/helperscripts`** (help to configure and manage your phoniebox)
     * **`/installscripts`** (installation scripts which modify the system to work with/as a phoniebox)
-    * **`/pirc522`** (python driver for SPI RFID module "RC522" - not global!)
-    * **`/python-phoniebox`** (a first community attempt to migrate all functionality in python not used in production)
+    * **`/python-phoniebox`** (a first community attempt to migrate all functionality in python - **not used in production**)
     * **`/userscripts`** (in the web app under `/userScripts.php` an interface comes up that allows execution of shell scripts in this folder. Made for hacks to good to not have, but too mysterious to include...)
 * **`/settings`** (See [wiki for details](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/MANUAL#changing-phoniebox-settings) global settings for Phoniebox behaviour. Individual settings for audio folders - e.g. *resume* - are in the audio folder under `shared/audiofolders`)
 * **`/shared`** (links from RFID to audio files and folders)
