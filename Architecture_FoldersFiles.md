@@ -18,7 +18,7 @@ First let's explain the folder structure. Individual files are explained below.
 * **`/logs`** (log file. Logging can be switched on an off in the web app under *Settings*)
 * **`/misc`** (sample configuration files, mp3 testfiles)
     * **`/sampleconfigs`** (system configuration files and services used by the install script)
-* **`/playlists`** (the flat files playlists used by `mpd`)
+* <del>**`/playlists`** (the flat files playlists used by `mpd`)</del>
 * **`/scripts`** (Phoniebox functions = scripts which are called by RFID swipes or through the web interface)
     * **`/helperscripts`** (help to configure and manage your phoniebox)
     * **`/installscripts`** (installation scripts which modify the system to work with/as a phoniebox)
