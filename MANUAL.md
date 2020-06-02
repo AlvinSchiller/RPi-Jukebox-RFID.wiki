@@ -232,6 +232,8 @@ The third line is giving us information about a *human readable* shortcut given 
 
 ### Making a 'human readable' shortcut for a card
 
+_Note: Having folders that are named according to card IDs (example `0594672283`) rather than having "human readable" folder names helps to keep the audio to folder links active when reinstalling the Phoniebox and copying (restoring) the audiofolders to the new install. See [issue](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/541#issue-445694751) for further details._
+
 Imagine you have a card with a sticker of birds on it. Every time somebody swipes the bird card across the Phoniebox, you want it to play a lot of bird sounds. And when you add or delete birds from the playlist, you don't want to need to know the card ID. You just want to drop the files into a folder called `birds`.
 
 This is why you can assign *human readable* names for card IDs. This is how you do it:
