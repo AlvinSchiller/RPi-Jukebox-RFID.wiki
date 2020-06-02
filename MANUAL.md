@@ -270,6 +270,8 @@ If your audio folder contains a file called `cover.jpg` (lowercase!) it will be 
 
 ### Playing audio files from a USB stick
 
+#### ... using symbolic link
+
 If you have your audio files on an external USB stick, you need to point the folder `audiofolders` to the external USB device. The USB-stick is automatically mounted to `/media/usb0`.
 
 You can do this by creating a symbolic link to the USB stick with the following command:
@@ -280,7 +282,7 @@ ln -s /media/usb0/* /home/pi/RPi-Jukebox-RFID/shared/audiofolders/
 
 To make the USB stick fully accessible to the web app, too, here is what you need to do:
 
-#### Read and write to USB via web app
+##### Read and write to USB via web app
 
 Assuming your USB stick has been formatted to FAT32 (which is the common format allowing easy access in Windows and OSX), you need to install `usbmount` to mount the stick automatically.
 ~~~
@@ -305,6 +307,21 @@ The problem are the access rights for the user `pi` and `www-data` (the webserve
 *  `www-data` has the `uid=33`
 
 This is work in progress, please share more insights in the [issue section](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues).
+
+#### ... using bind mount
+
+It is also possible to use [bind mount](https://unix.stackexchange.com/questions/198590/what-is-a-bind-mount) to link the USB `audiofolders` to the RPi-Jukebox-RFID `audiofolders`. No extra software is needed for this solution and the web interface should work without problem.
+
+For this to work an entry in the file `/etc/fstab` is needed. You can append the following template into your fstab:   
+_Replace "[...]" with your setup. The example uses an ext4 USB stick patition. Perhaps that has to be adopted (See [field types of fstab](https://wiki.debian.org/fstab) for details)_
+```
+# Phoniebox: Mount USB Stick fixed into a folder:
+/dev/[your USB stick partition] /media/pi/[your mount folder name]/ ext4 defaults 0 0
+# Bind mount audiofolders of USB stick into Phoniebox folder
+/media/pi/[your mount folder name]/audiofolders/ /home/pi/RPi-Jukebox-RFID/shared/audiofolders/ none bind 0 0
+```
+
+See [issue](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/181) for more details.
 
 ### <a name="webstreams"></a>Adding webradio station and other online streams
 
