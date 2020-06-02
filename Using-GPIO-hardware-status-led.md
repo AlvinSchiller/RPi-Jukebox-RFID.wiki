@@ -2,7 +2,7 @@
 _Note Before we start_: Let's remember a Phoniebox rule: Just plug and play using USB, no soldering iron needed.
 One might to take soldering or GPIO work into account when it is then possible to see the power status of the Phoniebox be an led.
 
-**The status LED is supported out of the box _soon_.** It is currently available for test in the [develop branch](https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/develop). That means it only has to be connected to the Raspberry Pi. The connection is explained [below](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/_new#connecting-the-status-led).
+**The status LED is supported out of the box.** That means it only has to be connected to the Raspberry Pi. The connection is explained [below](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/_new#connecting-the-status-led).
 
 # Status led features and behavior
 * Lighting up when the Phoniebox is fully bootet and ready to respond to card requests
