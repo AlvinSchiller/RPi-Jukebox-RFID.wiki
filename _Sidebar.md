@@ -32,10 +32,10 @@
 * [Using GPIO hardware buttons](Using-GPIO-hardware-buttons)
 * [Volume control with rotary knob](Audio-RotaryKnobVolume)
 * [Capacitive touch sensors as buttons](Capacitive-touch-sensors)
-* [Using GPIO hardware status led (preview)](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-status-led)
 
 ## Displays (LED, LCD, Matrix, etc.)
 * [LCD displays based on HD44780](LED_displays_HD44780-i2c)
+* [Using GPIO hardware status led](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-status-led)
 
 ## Hacks 
 * [On-board LEDs with fibre optics](Forward-Pi-onboard-LEDs-with-fibre-optics)
