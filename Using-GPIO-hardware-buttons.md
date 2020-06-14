@@ -54,7 +54,7 @@ Here is how to connect the buttons using the [classic pinout](https://github.com
 
 **!!! IMPORTANT Only when using the above listed pins for wiring your shutdown pin you will be able to power-up the Raspberry PI from firmware halt. !!!**
 
-Please not that the classic pin out blocks some special GPIO functions and you may want to use the [new layout](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview#flexible-pin-out).
+Please note that the classic pin out blocks some special GPIO functions and you may want to use the [new layout](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview#flexible-pin-out).
 
 ### Circuit example(s) for the button wiring
 
