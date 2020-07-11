@@ -182,7 +182,7 @@ Before you file a ticket on github, please read this section and when you file i
 
 This might occur if you are using external sound cards like *pHat BEAT* or the like. I split this into two parts: a) sound did never work and b) sound worked once, now, with a new soundcard, it doesn't.
 
-**a) Audio never worked**
+### a) Audio never worked
 
 This could happen if you are using an external soundcard. Generally, if you have audio troubles, try searching the web, because it might get complicated. But try this first:
 
@@ -229,7 +229,7 @@ Now the audio card for the system is set to 1. Reboot the RPi:
 $ sudo reboot
 ~~~
 
-**b) <a name="faqAudioChangedSoundcard"></a>Audio worked, then you changed the sound card and it stopped working**
+### <a name="faqAudioChangedSoundcard"></a>Audio worked, then you changed the sound card and it stopped working
 
 If you change your sound card, you need to alter the configuration in two parts by adding the iFace name:
 
@@ -262,6 +262,28 @@ In this case, instead of `PCM` you need to use `Speaker`.
 ### `hifiberry DAC+` soundcard details
 
 Guide moved to [HiFiBerry Soundcard Details](HiFiBerry-Soundcard-Details).
+
+### Raspberry Pi Update May 2020 broke my audio
+
+In May 2020 the audio behavior of Raspberry Pi was changed, HDMI and headphone output became two different configurations in the Raspberry OS.
+
+Please see
+https://retropie.org.uk/forum/topic/26434/usb-audio-broke-after-latest-updates/2
+https://www.raspberrypi.org/blog/latest-raspberry-pi-os-update-may-2020/
+
+If you experience issues please check with
+`alsamixer`
+`amixer scontrols`
+or
+`aplay -l`
+
+how your audio devices are now called and which number they may have.
+
+Changed names (e.g. Headphone) need to be updated in `/etc/mpd.conf`, `settings/global.conf` and `settings/Audio_iFace_Name`.
+
+If you made changes in `/etc/asound.conf` (see https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Troubleshooting-FAQ#audio-is-not-working) you maybe need to update the numbers for the device as seen in `aplay -l`.
+
+See also issue https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/973
 
 ## Changing the volume does not work, but the playout works
 
