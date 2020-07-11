@@ -272,9 +272,11 @@ https://retropie.org.uk/forum/topic/26434/usb-audio-broke-after-latest-updates/2
 https://www.raspberrypi.org/blog/latest-raspberry-pi-os-update-may-2020/
 
 If you experience issues please check with
+
 `alsamixer`
+
 `amixer scontrols`
-or
+
 `aplay -l`
 
 how your audio devices are now called and which number they may have.
