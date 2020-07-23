@@ -281,7 +281,7 @@ If you experience issues please check with
 
 how your audio devices are now called and which number they may have.
 
-Changed names (e.g. Headphone) need to be updated in `/etc/mpd.conf`, `settings/global.conf` and `settings/Audio_iFace_Name`.
+Changed names (e.g. "Headphone" instead of "PCM") need to be updated in `/etc/mpd.conf`, `settings/global.conf` and `settings/Audio_iFace_Name`.
 
 If you made changes in `/etc/asound.conf` (see https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Troubleshooting-FAQ#audio-is-not-working) you maybe need to update the numbers for the device as seen in `aplay -l`.
 
