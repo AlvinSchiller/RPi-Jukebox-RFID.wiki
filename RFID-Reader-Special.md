@@ -21,6 +21,8 @@ Replace the Reader.py file with one of the following files:
   * KKMOON RFID Reader which appears twice in the devices list as HID 413d:2107
     and this required to check "if" the device is a keyboard.
 
+For configuration of the KKMOON RFID reader itself, see [this article for details](RFID_Reader_KKMOON_Info). 
+
 The readers which were discussed in the forums are:
 
 * [RFIO-RC522](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/11#issuecomment-378751936)
