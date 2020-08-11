@@ -119,7 +119,7 @@ components/smart-home-automation/MQTT-protocol/
 
 ## Auto-Starting the daemon at bootup
 
-* The daemon is run by executing the script `daemon-mqtt-client.py` which will run in an endless loop.
+* The daemon is run by executing the script `daemon_mqtt_client.py` which will run in an endless loop.
 * There's a sample service file (`phoniebox-mqtt-client.service.stretch-default.sample`) that can be used to register the daemon to be run at bootup. 
 * It is currently not integrated into the one-line-install script so please run the following commands to do it manually.
 
@@ -127,11 +127,11 @@ First step: copy files to destination locations:
 
 ~~~
 # First copy the daemon script and service config file to the correct directory:
-sudo cp /home/pi/RPi-Jukebox-RFID/components/smart-home-automation/MQTT-protocol/daemon-mqtt-client.py /home/pi/RPi-Jukebox-RFID/scripts/
+sudo cp /home/pi/RPi-Jukebox-RFID/components/smart-home-automation/MQTT-protocol/daemon_mqtt_client.py /home/pi/RPi-Jukebox-RFID/scripts/
 sudo cp /home/pi/RPi-Jukebox-RFID/components/smart-home-automation/MQTT-protocol/phoniebox-mqtt-client.service.stretch-default.sample /etc/systemd/system/phoniebox-mqtt-client.service
 ~~~
 
-Now edit the file `/home/pi/RPi-Jukebox-RFID/scripts/daemon-mqtt-client.py` to match your requirements.
+Now edit the file `/home/pi/RPi-Jukebox-RFID/scripts/daemon_mqtt_client.py` to match your requirements.
 Now continue and activate the service.
 
 ~~~
