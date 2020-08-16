@@ -117,6 +117,8 @@ All relevant files can be found in the folder:
 components/smart-home-automation/MQTT-protocol/
 ~~~
 
+See also here for details: https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/develop/components/smart-home-automation/MQTT-protocol#installation
+
 ## Auto-Starting the daemon at bootup
 
 * The daemon is run by executing the script `daemon_mqtt_client.py` which will run in an endless loop.
