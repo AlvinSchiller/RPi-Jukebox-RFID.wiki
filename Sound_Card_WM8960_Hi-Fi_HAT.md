@@ -68,3 +68,14 @@ read gpio status
 
 release gpio17 (to avoid error: Device or resource busy)
 `echo 17 > /sys/class/gpio/unexport`
+
+## Example mpd.conf ALSA output
+
+```
+audio_output {
+  type "alsa"
+  name "Alsa Device"
+  mixer_type "Software"
+  mixer_device "bcm2835-i2s-wm8960-hifi"
+  mixer_control "Playback"
+}
