@@ -16,15 +16,9 @@ add the following line
 part of the mpd configuration (relevant snip only)  
 
 	audio_output {  
-			enabled         "yes"
-			type            "alsa"
-			name            "HiFiBerry DAC"
-			device          "sndrpihifiberry"
-          		mixer_control	"Master"
-			auto_resample   "no"
-			auto_channels   "no"
-			auto_format     "no"
-			dop             "no"
+		type		"alsa"
+		name		"My ALSA Device"
+		mixer_control	"Master"
 	}  
 
 ### /etc/asound.conf
