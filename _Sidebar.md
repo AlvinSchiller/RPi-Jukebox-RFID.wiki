@@ -26,7 +26,7 @@
 * [WM8960 Hi-Fi HAT](Sound_Card_WM8960_Hi-Fi_HAT)
 * [PAM8403 Amplifier Power Off](Hardware-Hack-PAM8403-Amplifier-Power-Off)
 * [TPA3118 Amplifier Power Off and EMI improvement](TPA3118-Power-Off-and-EMI-improvement)
-* [External Non-USB Audio DAC ES9023](External-Non-USB-Audio-DAC-ES9023)
+* [External Non USB Audio DAC ES9023, PCM5102, etc.](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/External-Non-USB-Audio-DAC-ES9023,-PCM5102,-etc.)
 
 ## Hardware Buttons
 * [Using GPIO hardware buttons](Using-GPIO-hardware-buttons)
