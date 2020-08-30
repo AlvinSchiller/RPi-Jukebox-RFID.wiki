@@ -4,7 +4,7 @@ Popular plug and play solutions like those from justboom, Hifiberry, etc use the
 
 ## Hardware Connections
 Please follow the [hardware with fixed pin assignment](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview#hardware-with-fixed-pin-assignment)  
-If your board has a crystal oscillator, do not connect the MCLK signal to the pi anywhere. It is best to even remove the wire and do not leave it open, because it carries a high frequency signal that might cause trouble elsewhere. 
+If your board has a crystal oscillator or other internal clock source, do not connect the MCLK signal to the pi anywhere. It is best to even remove the wire and do not leave it open, because it carries a high frequency signal that might cause trouble elsewhere. 
 
 ## Software setup
 ### /boot/config.txt
