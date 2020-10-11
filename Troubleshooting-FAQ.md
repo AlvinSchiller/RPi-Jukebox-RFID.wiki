@@ -473,4 +473,31 @@ To use Pimoroni's pHAT BEAT DAC one has to disable the GPIO service:
 sudo systemctl disable phoniebox-gpio-buttons
 ~~~
 The GPIO service can also be disable via the settings tab on the Phoniebox web interface.
+
+## Use the Phoniebox in Mono not in Stereo
+
+If you want to use your phonebox just with one loudspeaker you just need to edit the `mpd.conf` file. It is usually stored in `/etc/`. Edit the file via
+~~~
+sudo nano mpd.conf
+~~~
+Scroll down until you find the `audio_output` section
+~~~
+# An example of an ALSA output:
+#
+audio_output {
+        type            "alsa"
+        name            "My ALSA Device"
+#       device          "hw:0,0"        # optional
+#       mixer_type      "hardware"      # optional
+#       mixer_device    "default"       # optional
+        mixer_control   "Headphone"             # optional
+#       mixer_index     "0"             # optional
+}
+~~~
+add another line (within the curly brackets)
+~~~
+format		„*:*:1“
+~~~
+This sets the audio output format to just one channel (i.e. mono).
+
    
