@@ -9,7 +9,7 @@ Open the file `/home/pi/RPi-Jukebox-RFID/settings/gpio_settings.ini` and find th
 
 ~~~
 [VolumeUp]
-enabled: False
+enabled: True
 Type:  Button
 Pin: 16
 pull_up: True
@@ -17,7 +17,7 @@ hold_time: 0.3
 functionCall: functionCallVolU
 
 [VolumeDown]
-enabled: False
+enabled: True
 Type:  Button
 Pin: 19
 pull_up: True
