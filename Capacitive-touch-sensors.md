@@ -5,14 +5,22 @@ Instead of arcade push buttons, you can install [capacitive touch sensors type t
 
 While these work like other buttons, there is one edit you need to do when [using the `gpio-button.py` script to change the volume with touch sensors](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/456). If you use the script out of the box: after a touch, the volume decreases continuously to 0. If you set the volume to 100 in the web app, this process repeats itself. An ordinary push button makes everything right on the same pin.
 
-The original lines:
-~~~
-volU = Button(5,pull_up=True,hold_time=0.3,hold_repeat=True)
-volD = Button(6,pull_up=True,hold_time=0.3,hold_repeat=True)
-~~~
+Open the file `/home/pi/RPi-Jukebox-RFID/settings/gpio_settings.ini` and find the `[VolumeUp]` and `[VolumeDown]` section. Remove the line with `hold_repeat: True` from both sections. The final result may look like this:
 
-Need to be edited to read:
 ~~~
-volU = Button(5,pull_up=True,hold_time=0.3)
-volD = Button(6,pull_up=True,hold_time=0.3)
+[VolumeUp]
+enabled: False
+Type:  Button
+Pin: 16
+pull_up: True
+hold_time: 0.3
+functionCall: functionCallVolU
+
+[VolumeDown]
+enabled: False
+Type:  Button
+Pin: 19
+pull_up: True
+hold_time: 0.3
+functionCall: functionCallVolD
 ~~~
