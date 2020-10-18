@@ -3,10 +3,8 @@
 *Taken from the [Phoniebox@GitHub issues forum](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/267)*
 
 * Tested with this [rotary know hardware](https://amzn.to/2J34guF)
-* Three files in the repo are dedicated to this feature:
-  * RPi-Jukebox-RFID/scripts/rotary-encoder.py
-  * RPi-Jukebox-RFID/scripts/ky040.py
-  * RPi-Jukebox-RFID/misc/sampleconfigs/phoniebox-rotary-encoder.service.sample
+* One file in the repo is dedicated to this feature:
+  * RPi-Jukebox-RFID/components/gpio_control/GPIODevices/rotary_encoder.py
 * See below in this document for info on how to change the direction of the rotary knob
 
 ## Circuit diagram
@@ -38,23 +36,18 @@ Tested version: Used 3.3V Pin on Raspberry Pi. Connected everything without Capa
                         ===  ===
                         GND  GND
 ```
-Once you've got the hardware done, install the scripts the following way:
-~~~
-sudo cp /home/pi/RPi-Jukebox-RFID/misc/sampleconfigs/phoniebox-rotary-encoder.service.stretch-default.sample /etc/systemd/system/phoniebox-rotary-encoder.service 
-sudo chown root:root /etc/systemd/system/phoniebox-rotary-encoder.service
-sudo chmod 644 /etc/systemd/system/phoniebox-rotary-encoder.service
-# enable the services needed
-sudo systemctl enable phoniebox-rotary-encoder
-sudo reboot
+Once you've got the hardware done, start the configuration:
 
-sudo chmod +x /home/pi/RPi-Jukebox-RFID/scripts/rotary-encoder.py
-sudo reboot 
-~~~
-The reboot is needed to enable the service and start it.
+You need to edit `settings/gpio_buttons.ini`.
+
+Example configurations for rotary encoder can be found at:
+*  https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/develop/components/gpio_control/example_configs/gpio_setting_rotary_vol_prevnext.ini
+* https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/develop/components/gpio_control/example_configs/gpio_settings_rotary_and_led.ini
+
+After editing the config file, restart the service:
+`sudo systemctl restart phoniebox-gpio-control`
 
 The scripts now also provide support for a second knob to navigate through the tracks of a folder. Please not that you may use the switch also for other functionality. See the [pin out page](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview) for details.
-
-If you want to use the button of the knob see/edit gpio-button.py e.g. replace one ordinary button with the knob-button.
 
 ## Changing the rotary direction
 
