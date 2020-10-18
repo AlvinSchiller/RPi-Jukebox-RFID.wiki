@@ -65,26 +65,11 @@ There are a number of different ways to connect a button. The easiest one is wel
 * [Connecting a Push Switch, O'Reilly](http://razzpisampler.oreilly.com/ch07.html)
 * Watch the [Connecting a Push Switch with Raspberry Pi video on YouTube](https://youtu.be/3TDJ4FmtGgk)
 
-## Install GPIO software
+## Use GPIO in Phoniebox
 
-We need to run [GPIO Zero](https://gpiozero.readthedocs.io/en/stable/), a simple interface to GPIO devices with Raspberry Pi. GPIO Zero is installed by default in Raspbian Jessie. To install see the [installing](https://gpiozero.readthedocs.io/en/stable/installing.html) chapter on their site. Better safe than sorry, so lets install the packages on our machine:
+Since 2.1 we have packed all GPIO stuff into [GPIO control](https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/master/components/gpio_control).
 
-~~~
-$ sudo apt-get install python3-gpiozero python-gpiozero
-~~~
+Please follow the instructions there to configure your GPIO devices.
 
-**Note**: No harm done to install both, python3 and python2. This needs trimming later on.
-
-Make a copy of the [python script for the GPIO buttons](../misc/sampleconfigs/gpio-buttons.py.sample) into the scripts folder. This way you are free to make changes to the script without changing your github repo.
-
-~~~
-$ sudo cp /home/pi/RPi-Jukebox-RFID/misc/sampleconfigs/gpio-buttons.py.sample /home/pi/RPi-Jukebox-RFID/scripts/gpio-buttons.py
-~~~
-
-And change the copy to be executable
-
-~~~
-$ sudo chmod +x /home/pi/RPi-Jukebox-RFID/scripts/gpio-buttons.py
-~~~
 ## Automatic start on system start
 To have this started automatically at boot. Please read the section on [autostart the phoniebox](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/CONFIGURE-stretch#auto-start-the-phoniebox)
