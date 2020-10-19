@@ -32,6 +32,7 @@
 * [Using GPIO hardware buttons](Using-GPIO-hardware-buttons)
 * [Volume control with rotary knob](Audio-RotaryKnobVolume)
 * [Capacitive touch sensors as buttons](Capacitive-touch-sensors)
+* [Using GPIO hardware Status LED](Using-GPIO-hardware-status-led)
 
 ## Displays (LED, LCD, Matrix, etc.)
 * [LCD displays based on HD44780](LED_displays_HD44780-i2c)
