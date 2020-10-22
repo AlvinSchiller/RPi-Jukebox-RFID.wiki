@@ -71,5 +71,15 @@ Since 2.1 we have packed all GPIO stuff into [GPIO control](https://github.com/M
 
 Please follow the instructions there to configure your GPIO devices.
 
+### Quick Start
+
+Update the pins here:
+`~/RPi-Jukebox-RFID/settings/gpio_settings.ini`
+
+You can find more examples here:
+https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/develop/components/gpio_control/example_configs
+
+Then restarting the service with `sudo systemctl restart phoniebox-gpio-control` will activate the new settings.
+
 ## Automatic start on system start
 To have this started automatically at boot. Please read the section on [autostart the phoniebox](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/CONFIGURE-stretch#auto-start-the-phoniebox)
