@@ -29,28 +29,19 @@ Ok, you asked for it, roll up your sleeves and read these before you start:
 * [Getting started with soldering on raspberrypi.org](https://www.raspberrypi.org/blog/getting-started-soldering/)
 * [Switch and buttons basics on sparkfun.com](https://learn.sparkfun.com/tutorials/switch-basics)
 
-In this example we will work with build in pullup resistors of the Raspberry Pi. Normally most people says that you should use external resistors because it is not depending on software. But in your case we have a fixed solution where nobody is playing with the cables so you don't need to build this next additional step.
-The [script for the GPIO buttons](../misc/sampleconfigs/gpio-buttons.py.sample) we are using originally been provided by Andreas aka [hailogugo](https://github.com/hailogugo). It's been modified since then and now provides `pull_up=True` for all pins (not needed for shutdown pin see [bcm2835 Datasheet](https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2835/BCM2835-ARM-Peripherals.pdf) table 6-31 on page 102)
-***
-## (Optional Step): Wire hardware pullup resistor
-You will be running wires from the RPi board to another board where the buttons will be connected. The following image is what this looks like in a successful project.
+[GPIO control](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/components/gpio_control/README.md) provides `pull_up=True` for all pins (not needed for shutdown pin see [bcm2835 Datasheet](https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2835/BCM2835-ARM-Peripherals.pdf) table 6-31 on page 102)
 
-![The extra board to connect the RPi with the buttons using resistors on the extra board.](img/buttons-board.jpg
- "The extra board to connect the RPi with the buttons using resistors on the extra board.")
-
-**ATTENTION this example doesn't fit exactly to the code and wiring in [How to connect the buttons](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/_new#how-to-connect-the-buttons).**
-On the above image you can also see the pin numbering, in this case containing both: the RPi board numbering on the RPi3 and the Broadcom (BCM) pin numbering used for the code.
 
 ***
 ## How to connect the buttons
-Here is how to connect the buttons using the [classic pinout](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview#classic-pinout):
+Here is how to connect the buttons using the [fexible pinout](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview#flexible-pinout):
 
-* **Volume Down** GPIO19 (PIN35) and GND (PIN39)
-* **Volume Up** GPIO16 (PIN36) and GND (PIN34)
-* **Play/Pause/Halt (or how you call it)** GPIO21 (PIN40) and GND (PIN25)
-* **Next** GPIO26 (PIN37) and GND (PIN30)
-* **Previous** GPIO20 (PIN38) and GND (PIN20)
-* **Shutdown (you need to hold button for 2 secs for shutdown)** GPIO3 (PIN5) and GND (PIN6)
+* **Volume Down** GPIO19 (PIN35) and GND 
+* **Volume Up** GPIO5 (PIN29) and GND 
+* **Play/Pause/Halt (or how you call it)** GPIO27 (PIN13) and GND
+* **Next** GPIO23 (PIN16) and GND
+* **Previous** GPIO22 (PIN15) and GND
+* **Shutdown (you need to hold button for 2 secs for shutdown)** GPIO3 (PIN5) and GND
 
 **!!! IMPORTANT Only when using the above listed pins for wiring your shutdown pin you will be able to power-up the Raspberry PI from firmware halt. !!!**
 
@@ -58,7 +49,7 @@ Please note that the classic pin out blocks some special GPIO functions and you 
 
 ### Circuit example(s) for the button wiring
 
-You will be using push buttons, which are essentially the same as arcade buttons, meaning: when you press them down, they are ON, when you let go, the are OFF. So skipping a track is tapping a button once, changing the volume, each tap changes it a bit. The updated GPIO from pullrequest #306 added the option to hold down the volume buttons and change every 0.3 seconds the volume according to the configured volume steps.
+You will be using push buttons, which are essentially the same as arcade buttons, meaning: when you press them down, they are ON, when you let go, the are OFF. So skipping a track is tapping a button once, changing the volume, each tap changes it a bit. GPIO control has the option to hold down the volume buttons and change every 0.3 seconds the volume according to the configured volume steps.
 
 There are a number of different ways to connect a button. The easiest one is well explained on O'Reilly's RPi site:
 
@@ -83,3 +74,13 @@ Then restarting the service with `sudo systemctl restart phoniebox-gpio-control`
 
 ## Automatic start on system start
 To have this started automatically at boot. Please read the section on [autostart the phoniebox](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/CONFIGURE-stretch#auto-start-the-phoniebox)
+
+***
+## (Optional Step): Wire hardware pullup resistor - not needed anymore
+You will be running wires from the RPi board to another board where the buttons will be connected. The following image is what this looks like in a successful project.
+
+![The extra board to connect the RPi with the buttons using resistors on the extra board.](img/buttons-board.jpg
+ "The extra board to connect the RPi with the buttons using resistors on the extra board.")
+
+**ATTENTION this example doesn't fit exactly to the code and wiring in [How to connect the buttons](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/_new#how-to-connect-the-buttons).**
+On the above image you can also see the pin numbering, in this case containing both: the RPi board numbering on the RPi3 and the Broadcom (BCM) pin numbering used for the code.
