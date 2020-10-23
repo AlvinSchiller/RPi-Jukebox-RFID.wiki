@@ -1,5 +1,17 @@
 # <a name="faq"></a>Troubleshooting / FAQ
 
+## Spotify won’t play, but after scan of library it works
+
+You may experience that after booting Spotify doesn’t work, but if you scan the library it suddenly works.
+
+Probably the internet connection wasn’t available when Spotify login was done, so the login failed.
+
+When you scanned the library Mopidy was restarted and therefore a login was done. Please see also issue #893.
+
+If it’s OK for you that Phoniebox only works with an internet connection, you could configure RPi to wait until internet connection is available, see https://raspberrypi.stackexchange.com/questions/45769/how-to-wait-for-networking-on-login-after-reboot
+
+More details also here: https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/893#issuecomment-613952753
+
 ## Spotify does not connect or is really slow to connect
 
 Spotiy can create problems when the Phoniebox tries to connect because of the time and date set on the Pi. It has been shown in two cases that installing a (low price) hardware RTC solves this issue. You can read more in this thread, [starting here](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/406#issuecomment-530441026).
