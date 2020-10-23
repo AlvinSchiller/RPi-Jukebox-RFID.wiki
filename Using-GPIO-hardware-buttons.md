@@ -34,7 +34,7 @@ Ok, you asked for it, roll up your sleeves and read these before you start:
 
 ***
 ## How to connect the buttons
-Here is how to connect the buttons using the [fexible pinout](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview#flexible-pinout):
+Here is how to connect the buttons using the [flexible pinout](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview#flexible-pinout):
 
 * **Volume Down** GPIO19 (PIN35) and GND 
 * **Volume Up** GPIO5 (PIN29) and GND 
@@ -44,8 +44,6 @@ Here is how to connect the buttons using the [fexible pinout](https://github.com
 * **Shutdown (you need to hold button for 2 secs for shutdown)** GPIO3 (PIN5) and GND
 
 **!!! IMPORTANT Only when using the above listed pins for wiring your shutdown pin you will be able to power-up the Raspberry PI from firmware halt. !!!**
-
-Please note that the classic pin out blocks some special GPIO functions and you may want to use the [new layout](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview#flexible-pin-out).
 
 ### Circuit example(s) for the button wiring
 
