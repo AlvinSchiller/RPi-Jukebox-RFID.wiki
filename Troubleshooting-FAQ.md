@@ -14,14 +14,28 @@ More details also here: https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/893#
 
 ## Spotify does not connect or is really slow to connect
 
-Spotiy can create problems when the Phoniebox tries to connect because of the time and date set on the Pi. It has been shown in two cases that installing a (low price) hardware RTC solves this issue. You can read more in this thread, [starting here](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/406#issuecomment-530441026).
+Spotify can create problems when the Phoniebox tries to connect because of the time and date set on the Pi. It has been shown in two cases that installing a (low price) hardware RTC solves this issue. You can read more in this thread, [starting here](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/406#issuecomment-530441026).
 
 This is the hardware used:
 
 *RTC DS3231 AT24C32 Memory Real Time Clock I2C Modul für Arduino AVR UNO ARM PIC*
 
 *Das DS3231 Modul ist eine genaue I2C Echtzeituhr (RTC), mit integriertem Temperatur - Quarzoszillator ( TCXO) und Kristall. Das Modul verfügt über eine Wiederaufladbare Knopfbatterie LIR2032.*
- 
+
+## Spotify causes slow startup time
+
+If you would like to cut down some of your Phoniebox startup time, there is the option to disable an initial refresh within `mopidy-spotify`, which goes through all of your account's custom and favourited Spotify playlists.
+
+`sudo nano /etc/mopidy/mopidy.conf`
+
+Navigate down to the `[spotify]` configuration group
+
+Uncomment and set `allow_playlists = false`
+
+Ctrl + O, Enter, Ctrl + X
+
+`sudo reboot; exit` to test the faster startup
+
 ## The web app isn't showing up
 
 If you have the webserver `apache` running on your Pi when installing Phoniebox, the web app is not showing. Uninstall `apache` to fix this. Phoniebox is using the webserver `lighttpd`.
