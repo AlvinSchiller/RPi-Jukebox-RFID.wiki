@@ -145,6 +145,10 @@ Contains the absolute path to the folder containing playlists.
 Default value: "/home/pi/RPi-Jukebox-RFID/playlists" 
 Used in `rfid_trigger_play.sh`. 
 
+### `settings/Poweroff_Command`
+Contains the poweroff command executed when triggering a shutdown (manually via interface or via auto shutdown), by default `sudo poweroff`.
+If you are powering your RPi via the extension board *MoPi2*, you can change the content of `Poweroff_Command` to `sudo mopicli -wsd 1`. This will trigger the *MoPi2* to power off the RPi in the prefered way which finally also turns off the extension board. In general, this option provides a hook for whatever stuff you likes to add before the actual power off, e.g. some LED illumination or daytime dependend shutdown sound.
+
 ## <a name="connect"></a>Connecting to the Phoniebox over SSH
 
 Many things can be done via the web app. For some things, you might want to connect to the Phoniebox to upload a bunch of files at once or add RFID cards to change the Phoniebox system behaviour. There are two ways to connect to the Phoniebox.
