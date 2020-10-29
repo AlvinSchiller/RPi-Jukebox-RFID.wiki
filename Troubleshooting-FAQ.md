@@ -535,5 +535,5 @@ Taken from [https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/1015](https://gi
 Problem: Everything works fine for me except the shutdown button. If i press the button for 2 or more secondes nothing happens. If the system is turned off and i press the button, it starts fine. A linked RFID Tag with the shutdown command works fine. Only the Button for shutdown doesnt work.
 
 Answer: I had the same problem with my box (RPi Zero, software version 2.0). All buttons worked fine, but the shutdown button didn't work.
-The buttons have a 1k resistor in series to GND. Measuring the voltage while pressing a button showed nearly 0V at the GPIO-pins except for the shutdown. The voltage remained above 1V when pressing the button. So i removed the resistor and connected direct to GND. Now the shutdown-button woks fine.
+The buttons have a 1k resistor in series to GND. Measuring the voltage while pressing a button showed nearly 0V at the GPIO-pins except for the shutdown. The voltage remained above 1V when pressing the button. So i removed the resistor and connected direct to GND. Now the shutdown-button works fine.
    
