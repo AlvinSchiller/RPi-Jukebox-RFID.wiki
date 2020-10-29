@@ -1,5 +1,7 @@
 # How to use GPIO at boot time
+
 ## e.g. for blinking LEDs or status LED
+
 Usually it takes the Raspberry some 10 seconds to boot up and execute some customisation scripts to run.
 But there is an easy way to set GPIOs early in the loading process.
 e.g. to enable GPIO12 in `/boot/config.txt` add the line

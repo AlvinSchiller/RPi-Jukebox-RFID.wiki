@@ -7,7 +7,7 @@ One of the plus points about this projects, at least in my mind,
 was the fact that you don't need a soldering iron to build it.
 Everything is USB, plug and play, thank you, boot and go.
 
-Many, many fellow jukebox tweakers have contacted me to push
+Many, many fellow Phonieboxers have contacted me to push
 the envelope a bit further and add buttons to the jukebox.
 Buttons to change the volume and skip between tracks in a playlist.
 

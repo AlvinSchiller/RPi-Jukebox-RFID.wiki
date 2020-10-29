@@ -480,6 +480,7 @@ keycode 114 = F106
 and add it to the end of the /etc/rc.local to autostart it and make sure that the pi user is loged in so that the key inputs work with raspi-config->Boot Options->Autologin Text Console
 
 ## Recorder functionality
+
 If you are using a external sound card with micro line in, phoniebox is able to record the audio.
 The recordings can be controlled with the commands STARTRECORD600 (starts recording for max 10 minutes) and STOPRECORD. A RFID card can be assigned in rfid_trigger_play.conf
 
@@ -492,6 +493,7 @@ If a recording is already is runnig, no other recording will be started.
 The recordings will be stored in the $audiofiles/Recordings, the filename contains date and time of the record start.
 
 ## Using pHAT BEAT DAC from Pimoroni
+
 By default the installer script activates GPIO buttons.
 This breaks the pHAT BEAT DAC because the DAC uses some GPIO pins which are also used by the default GPIO config.
 To use Pimoroni's pHAT BEAT DAC one has to disable the GPIO service:
@@ -526,4 +528,12 @@ format		„*:*:1“
 ~~~
 This sets the audio output format to just one channel (i.e. mono).
 
+## Shutdown button GPIO doesn't work
+
+Taken from [https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/1015](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/1015)
+
+Problem: Everything works fine for me except the shutdown button. If i press the button for 2 or more secondes nothing happens. If the system is turned off and i press the button, it starts fine. A linked RFID Tag with the shutdown command works fine. Only the Button for shutdown doesnt work.
+
+Answer: I had the same problem with my box (RPi Zero, software version 2.0). All buttons worked fine, but the shutdown button didn't work.
+The buttons have a 1k resistor in series to GND. Measuring the voltage while pressing a button showed nearly 0V at the GPIO-pins except for the shutdown. The voltage remained above 1V when pressing the button. So i removed the resistor and connected direct to GND. Now the shutdown-button woks fine.
    
