@@ -1,7 +1,7 @@
 
 # Upgrade your Phoniebox to a newer version
 
-Version: **19 Jan 2020** (the date is important, because I am not sure how ofter this file will be updated compared to the code base)
+Version: **19 Jan 2020** (the date is important, because I am not sure how often this file will be updated compared to the code base)
 
 The latest code base requires the Pi OS `buster`.
 
