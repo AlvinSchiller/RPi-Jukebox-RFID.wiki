@@ -62,7 +62,7 @@ Please follow the instructions there to configure your GPIO devices.
 
 ### Quick Start
 
-Update the pins here:
+Update the pins **(use the GPIO numbers!)** here:
 `~/RPi-Jukebox-RFID/settings/gpio_settings.ini`
 
 You can find more examples here:
