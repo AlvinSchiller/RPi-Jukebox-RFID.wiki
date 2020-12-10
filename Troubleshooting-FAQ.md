@@ -201,7 +201,7 @@ $ sudo reboot
 
 Before you file a ticket on github, please read this section and when you file it, please answer these questions:
 
-* what version are you on? Type in terminal `cat /home/pi/settings/version`
+* what version are you on? Type in terminal `cat /home/pi/RPi-Jukebox-RFID/settings/version`
 * what soundcard are you using?
 * does your Raspberry Pi play any sound?
 * did the audio work and then you connected a sound card and now it doesn't?
