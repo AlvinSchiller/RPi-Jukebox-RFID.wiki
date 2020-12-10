@@ -13,6 +13,7 @@
 * **[Troubleshooting FAQ](Troubleshooting-FAQ)**
 
 # Specials
+* [Sychnronising Phonieboxes in a local network](Sychnronising-Phonieboxes-in-a-local-network)
 * [Smart Home remote control with MQTT](Smart-Home-remote-control-with-MQTT)
 * [Hardware Pinout Overview](Hardware-Pinout-Overview)
 * [Systemwide Equalizer](Equalizer_systemwide_based_on_plugequal_for_mpd)
