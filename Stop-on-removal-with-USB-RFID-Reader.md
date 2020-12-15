@@ -22,13 +22,14 @@ Over SSH type the following command in the terminal:
 `sudo nano /home/RPi-Jukebox-RFID/settings/gpio_control.ini` 
 
 Append
-
-`[RFIDDevice]`
-`enable: True`
-`Type: Button`
-`Pin: 21`
-`pull_up: True`
-`functionCall: functionCallPlayerStop`
+```
+[RFIDDevice]
+enable: True
+Type: Button
+Pin: 21
+pull_up: True
+functionCall: functionCallPlayerStop
+```
 
 Update the Pin depending which GPIO you use.
 
