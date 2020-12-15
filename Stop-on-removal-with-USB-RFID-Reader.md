@@ -16,30 +16,32 @@ At next, you have to attach a 5k Ohm to point B (thanks to the manufacturer for 
 If you are using the PHATBeat from Pimoroni, BCM25 could be a convenient free pin for your setup. Please check this on your own.
 
 ### Script Modification:
-The configuration of this feature is actually not considered during the one-line installation. So you have to modify gpio-buttons.py on your own. 
+The configuration of this feature is actually not considered during the one-line installation. Please update gpio_control.ini on your own. 
 Over SSH type the following command in the terminal:
 
-`sudo nano /home/RPi-Jukebox-RFID/gpio-buttons.py` 
+`sudo nano /home/RPi-Jukebox-RFID/settings/gpio_control.ini` 
 
-In the actual code the feature is already prepared for personal configuration, but commented out. To activate the feature look for the following 3 lines, delete the # and adapt the btn_rfidoff for your setup:
+Append
 
-`#btn_rfidoff =` 
+`[RFIDDevice]`
+`enable: True`
+`Type: Button`
+`Pin: 21`
+`pull_up: True`
+`functionCall: functionCallPlayerStop`
 
-`#GPIO.setup(btn_rfidoff    , GPIO.IN, pull_up_down=GPIO.PUD_DOWN)`
--> The pin has to be pulled down, as the voltage is applied from the reader.
+Update the Pin depending which GPIO you use.
 
-`#GPIO.add_event_detect(btn_rfidoff, GPIO.FALLING, callback=rfidoff_action, bouncetime=bouncetime)`
 
-Exit and save the file afterwards. To test the function over the terminal start the script manually:
 
-`sudo /home/RPi-Jukebox-RFID/gpio-buttons.py`
+Exit and save the file afterwards.
 
-There should be no error just empty line. You will get a feedback if you press any buttons. If you now test a RFID chip (must not be registered, just readable with your reader) you should only get a feedback when you remove your chip. 
+ If you now test a RFID chip (must not be registered, just readable with your reader) you should only get a feedback when you remove your chip. 
 
-Of course you have to activate GPIO over the Web-App to use this feature. Pay attention that you don´t have any double assignment for BCM pins with the rotary-encoder.py or just deactivate it if you don´t use it. 
+Of course you have to activate GPIO over the Web-App to use this feature. Pay attention that you don´t have any double assignment for BCM pins in the gpio_settings.ini. 
 
 ### For further explanation: 
-"LED voltage GPIO button" is pressed and stays in that state until the card is removed. Then the "released" event is triggered by the gpio-buttons.py.
-In gpio-buttons.py the rfidoff_action is defined to trigger "playerpauseforce" from the playout controls. This means the audio is paused by removal. 
+"LED voltage GPIO button" is pressed and stays in that state until the card is removed. Then the "released" event is triggered by the gpio-control.
+In gpio-cntrol the removal is defined to trigger "functionCallPlayerStop" from the playout controls. This means the audio is stopped  by removal. 
 
-Thanks to: zxa , dertobes
+Thanks to: zxa , dertobes, see also https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/1049
