@@ -9,9 +9,8 @@
 
 * User Manual: https://www.waveshare.com/wiki/WM8960_Audio_HAT
 * Install Driver / Test Sound (working) with this Manual: https://www.waveshare.com/w/upload/5/54/WM8960_Audio_HAT_User_Manual_EN.pdf
-* On the installation of RPi-Jukebox-RFID, use AUDIOiFace="playback".
-* you **must ** disable the service for the gpio buttons or modify the original gpio python script 
-`sudo nano /home/pi/RPi-Jukebox-RFID/scripts/gpio-buttons.py`
+* On the installation of RPi-Jukebox-RFID, use AUDIOiFace="Master".
+* you **must** disable phoniebox-gpio-control service for the GPIO buttons or adapt `./settings/gpio_settings.ini` so that none of the pins of the WM8960-Audio-HAT are used.
 
 
 ## Install:
@@ -77,5 +76,5 @@ audio_output {
   name "Alsa Device"
   mixer_type "Software"
   mixer_device "bcm2835-i2s-wm8960-hifi"
-  mixer_control "Playback"
+  mixer_control "Master"
 }
