@@ -1,6 +1,6 @@
 Read [Hifiberry info on volume control](https://support.hifiberry.com/hc/en-us/articles/205377202-Adding-software-volume-control) for details.
 
-According to the upper guide you need to configure the _/etc/mpd.conf_ file. And especially the _audio_output_ section needs some updating:
+According to the upper guide you need to configure the `/etc/mpd.conf` file. And especially the _audio_output_ section needs some updating:
 ~~~
 audio_output {
         enabled         "yes"
