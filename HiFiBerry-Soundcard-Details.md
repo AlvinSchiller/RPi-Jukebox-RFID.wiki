@@ -24,7 +24,7 @@ audio_output {
 ~~~
 These four lines must not be commented out but active (in addition to the hifiberry entries).
 
-**Also there is a conflict between the default GPIO button layout and an the hifiberry. Edit `RPi-Jukebox-RFID/scripts/gpio-buttons.py` and change PIN 19 and 21 to e.g. 23 and 17.**
+**Also there is a conflict between the default GPIO button layout and an the hifiberry.** Edit `RPi-Jukebox-RFID/settings/gpio_settings.ini` and change PIN 19 and 21 to e.g. 23 and 17.**
 
 ## HiFiBerry with hardware soldering
 
