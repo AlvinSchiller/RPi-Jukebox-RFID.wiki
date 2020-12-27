@@ -25,7 +25,7 @@ sudo apt-get upgrade
 
 This takes a longer time. Don't get confused. It updates, downloads and installs the latest packages.
 
-This will update `mopidy` to a version 2.2.x (written in June 2019)
+This will update `mopidy` to a version 3.x 
 
 Once the Phoniebox has started and the "startup" sound was played, wait another 45-60 seconds to make sure `mopidy` is running.
 
