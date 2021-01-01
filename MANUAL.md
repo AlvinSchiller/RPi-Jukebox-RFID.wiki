@@ -180,6 +180,13 @@ Find out more about how to [connect over SSH from Windows, Mac, Linux or Android
 * If you chose **File** > **Connect to server...**, type `smb://` followed by the IP address of your Phoniebox. In my case this would be: `smb://192.168.178.199`
 * In both cases, you will be exposed to the login screen eventually.
 
+### Connecting with Windows
+
+1. Open the Windows Explorer
+2. Enter '\\' directly followed by the IP address of your Phoniebox, e.g. \\192.168.1.1
+3. Press enter, and when asked enter and confirm username and password
+4. Manage audio files in the 'phoniebox_audiofile' subfolder
+
 ## <a name="registercards"></a>Registering a new RFID card or key fob
 
 Registering a card means: linking the card ID to an action (like: volume up) or a folder (containing audio files or a link to a podcast or live stream). Then, when swiping the card, the audio folder is being played or the action performed. 
