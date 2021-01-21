@@ -183,7 +183,7 @@ Find out more about how to [connect over SSH from Windows, Mac, Linux or Android
 ### Connecting with Windows
 
 1. Open the Windows Explorer
-2. Enter `\\` directly followed by the IP address of your Phoniebox, e.g. \\192.168.1.1
+2. Enter `\\` directly followed by the IP address of your Phoniebox, e.g. `\\192.168.1.1`
 3. Press enter, and when asked enter and confirm username and password
 4. Manage audio files in the 'phoniebox_audiofile' subfolder
 
