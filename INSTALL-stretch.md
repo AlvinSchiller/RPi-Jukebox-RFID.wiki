@@ -17,7 +17,7 @@ There is the one line script. Copy and paste it into your Pi terminal - if you h
 
 After successfully running the one line script on Buster Phoniebox is ready to go.
 
-### Raspbian Buster (recommended version)
+### Raspberry Pi OS (previously Raspbian) Buster (recommended version)
 
 #### A. Default install script for Buster (recommended)
 
@@ -45,7 +45,7 @@ For latest updates, try the version in the `develop` branch. **Attention:** itâ€
 cd; rm buster-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/develop/scripts/installscripts/buster-install-default.sh; chmod +x buster-install-default.sh; GIT_BRANCH=develop bash ./buster-install-default.sh
 ~~~
 
-### Raspbian Stretch (NOT recommended anymore)
+### Raspberry Pi OS (previously Raspbian) Stretch (NOT recommended anymore)
 
 On Stretch it is possible that things are broken, because some third-party components donâ€™t support stretch (anymore). **For new installations we recommend buster (see above)!**
 #### Install script for Stretch (NOT recommended anymore)
@@ -55,9 +55,9 @@ The script asks you, if you want Spotify enabled or not. There is only one scrip
 ~~~
 cd; rm stretch-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/master/scripts/installscripts/stretch-install-default.sh; chmod +x stretch-install-default.sh; ./stretch-install-default.sh
 ~~~
-## Install Raspbian on your RPi
+## Install Raspberry Pi OS (previously Raspbian) on your RPi
 
-There are a number of operating systems to chose from on the [official RPi download page](https://www.raspberrypi.org/downloads/) on [www.raspberrypi.org](http://www.raspberrypi.org). We want to work with the official distribution *Raspbian*. 
+There are a number of operating systems to chose from on the [official RPi download page](https://www.raspberrypi.org/downloads/) on [www.raspberrypi.org](http://www.raspberrypi.org). We want to work with the official distribution *Raspberry Pi OS* (previously Raspbian). 
 
 Install and configure via SSH: if you need to install and configure the Phoniebox via SSH, you might want to jump to the [headless installation](#ssh-install) towards the end of this document.
 
@@ -362,10 +362,10 @@ Continue with the configuration in the file [`CONFIGURE-stretch.md`](CONFIGURE-s
 
 ## <a name="ssh-install"></a>Installation and configuration via SSH / headless installation
 
-Setting up the Phoniebox via a SSH connection saves the need for a monitor and a mouse. The following worked on Raspbian stretch.
+Setting up the Phoniebox via a SSH connection saves the need for a monitor and a mouse. The following worked on Raspberry Pi OS (previously Raspbian) Stretch and Buster.
 
-* Download the Raspbian Lite image from [here](https://downloads.raspberrypi.org/raspbian_lite_latest)
-* Flash your SD card with the Raspbian image following [this guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
+* Download the Raspberry Pi OS Lite image from [here](https://downloads.raspberrypi.org/raspbian_lite_latest)
+* Flash your SD card with the Raspberry Pi OS image following [this guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 * Eject the card and insert it again. This should get the `boot` partition mounted.
 * In the boot partition, create a new empty file called `ssh` (no file extension). This will enable the SSH server later.
 * Create another file in the same place called `wpa_supplicant.conf`. Set the file content according to the following example:
