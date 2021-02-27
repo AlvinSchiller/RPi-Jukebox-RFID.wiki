@@ -17,7 +17,7 @@ There is the one line script. Copy and paste it into your Pi terminal - if you h
 
 After successfully running the one line script on Buster Phoniebox is ready to go.
 
-### Raspberry Pi OS (previously Raspbian) Buster (recommended version)
+### Raspberry Pi OS (previously Raspbian) Buster
 
 #### A. Default install script for Buster (recommended)
 
@@ -45,16 +45,6 @@ For latest updates, try the version in the `develop` branch. **Attention:** itâ€
 cd; rm buster-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/develop/scripts/installscripts/buster-install-default.sh; chmod +x buster-install-default.sh; GIT_BRANCH=develop bash ./buster-install-default.sh
 ~~~
 
-### Raspberry Pi OS (previously Raspbian) Stretch (NOT recommended anymore)
-
-On Stretch it is possible that things are broken, because some third-party components donâ€™t support stretch (anymore). **For new installations we recommend buster (see above)!**
-#### Install script for Stretch (NOT recommended anymore)
-
-The script asks you, if you want Spotify enabled or not. There is only one script now.
-
-~~~
-cd; rm stretch-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/master/scripts/installscripts/stretch-install-default.sh; chmod +x stretch-install-default.sh; ./stretch-install-default.sh
-~~~
 ## Install Raspberry Pi OS (previously Raspbian) on your RPi
 
 There are a number of operating systems to chose from on the [official RPi download page](https://www.raspberrypi.org/downloads/) on [www.raspberrypi.org](http://www.raspberrypi.org). We want to work with the official distribution *Raspberry Pi OS* (previously Raspbian). 
