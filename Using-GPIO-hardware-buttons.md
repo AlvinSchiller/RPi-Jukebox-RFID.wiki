@@ -36,7 +36,7 @@ Ok, you asked for it, roll up your sleeves and read these before you start:
 ## How to connect the buttons
 Here is how to connect the buttons using the [flexible pinout](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview#flexible-pinout):
 
-* **Volume Down** GPIO19 (PIN35) and GND 
+* **Volume Down** GPIO6 (PIN31) and GND 
 * **Volume Up** GPIO5 (PIN29) and GND 
 * **Play/Pause/Halt (or how you call it)** GPIO27 (PIN13) and GND
 * **Next** GPIO23 (PIN16) and GND
