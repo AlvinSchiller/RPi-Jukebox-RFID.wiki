@@ -10,7 +10,7 @@
 * User Manual: https://www.waveshare.com/wiki/WM8960_Audio_HAT
 * Install Driver / Test Sound (working) with this Manual: https://www.waveshare.com/w/upload/5/54/WM8960_Audio_HAT_User_Manual_EN.pdf
 * On the installation of RPi-Jukebox-RFID, use AUDIOiFace="Master".
-* you **must** disable phoniebox-gpio-control service for the GPIO buttons or adapt `./settings/gpio_settings.ini` so that none of the pins of the WM8960-Audio-HAT are used.
+* To use GPIO buttons you may use a [flexible pinout](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview#flexible-pinout). However you **must not** apply the [classic pinout](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview#classic-pinout). Thus adapt `./settings/gpio_settings.ini` so that you don't interfere with the pins of the WM8960-Audio-HAT [GPIO 2,3,18-21](https://www.waveshare.com/w/upload/5/54/WM8960_Audio_HAT_User_Manual_EN.pdf#page=4).
 
 
 ## Install:
