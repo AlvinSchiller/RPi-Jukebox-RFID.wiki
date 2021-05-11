@@ -33,6 +33,27 @@ functionCall: functionCallPlayerStop
 
 Update the Pin depending which GPIO you use.
 
+#### New PCB Layout **FP9291_2V0**
+
+On the PCB bareboard of the reader you can find the actual revision of the layout.
+While above example is for the most common pcb layout **FP9291_1V5** there is a second layout called **FP9291_2V0**.
+In above example the 3.2V on Point B can be measured if the green LED is on and a card is present. With PCB layout **FP9291_2V0** it is exactly opposite behaviour:  
+If no RFID is detected by the reader 3.2V is on, while there is only minimal output if no RFID tag is present.   
+To achieve the stop on removal behaviour the gpio_control.ini must be slightly different:  
+
+`sudo nano /home/RPi-Jukebox-RFID/settings/gpio_control.ini` 
+
+Append
+```
+[RFIDDevice]
+enable: True
+Type: Button
+Pin: 21
+edge: raising
+pull_up: True
+functionCall: functionCallPlayerStop
+```
+
 
 
 Exit and save the file afterwards.
