@@ -133,7 +133,7 @@ Look for `audio_output` and edit some lines. In my case to this:
 ~~~
         type            "alsa"
         name            "My ALSA Device"
-        device          "bluealsa:SRV=org.bluealsa,DEV=FC:58:FA:DD:AA:D2,PROFILE=a2dp"        # optional
+        device          "btspeaker"    # see https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/284#issuecomment-443497319
         mixer_type      "software"      # optional
 ~~~
 
