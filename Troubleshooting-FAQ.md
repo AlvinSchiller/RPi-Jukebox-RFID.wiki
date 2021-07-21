@@ -322,7 +322,14 @@ If you change your sound card, you need to alter the configuration in two parts 
 * Inside `settings/Audio_iFace_Name` of your Phoniebox installation
 * Inside `/etc/mpd.conf`
 
-Jumpt to the section which covers [changes after changing the audio card](#faqAudioChangedSoundcard) to see more.
+Jump to the section which covers [changes after changing the audio card](#faqAudioChangedSoundcard) to see more.
+
+## Volume is generally too loud
+Issue found with Raspberry Pi 4 and HiFiBerry MiniAmp: Audio output is very loud despite low volumes (1..5%) set in Phoniebox can be solved on command line:
+1. Run `$ alsamixer`
+2. Set volume to maybe 40% using arrow keys (up and down)
+3. Close using CTRL+C
+4. Store setting permanently using `$ sudo alsactl store`
 
 
 ## Fix broken youtube-dl while staying on same RPi-Jukebox-RFID releaseversion
