@@ -29,12 +29,15 @@ Ok, you asked for it, roll up your sleeves and read these before you start:
 * [Getting started with soldering on raspberrypi.org](https://www.raspberrypi.org/blog/getting-started-soldering/)
 * [Switch and buttons basics on sparkfun.com](https://learn.sparkfun.com/tutorials/switch-basics)
 
-[GPIO control](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/components/gpio_control/README.md) provides `pull_up=True` for all pins (not needed for shutdown pin see [bcm2835 Datasheet](https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2835/BCM2835-ARM-Peripherals.pdf) table 6-31 on page 102)
+[GPIO control](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/components/gpio_control/README.md) provides `pull_up_down=pull_up` for all pins (not needed for shutdown pin see [bcm2835 Datasheet](https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2835/BCM2835-ARM-Peripherals.pdf) table 6-31 on page 102)
 
 
 ***
 ## How to connect the buttons
-Here is how to connect the buttons using the [flexible pinout](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview#flexible-pinout):
+In general you can choose freely which GPIOs you want to use for which (type of) button.
+Some best-practice GPIO usage examples are [listed here](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview), you can use these a reference / starting point.
+
+For example, this is how to connect the buttons using the [flexible pinout](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview#flexible-pinout):
 
 * **Volume Down** GPIO6 (PIN31) and GND 
 * **Volume Up** GPIO5 (PIN29) and GND 
@@ -43,7 +46,21 @@ Here is how to connect the buttons using the [flexible pinout](https://github.co
 * **Previous** GPIO22 (PIN15) and GND
 * **Shutdown (you need to hold button for 2 secs for shutdown)** GPIO3 (PIN5) and GND
 
-**!!! IMPORTANT Only when using the above listed pins for wiring your shutdown pin you will be able to power-up the Raspberry PI from firmware halt. !!!**
+**!!! IMPORTANT Only when using the above listed pins for wiring your **shutdown pin** you will be able to power-up the Raspberry PI from firmware halt. !!!**
+
+After you completed your wiring, you only have to activate the respective button(s) in the GPIO config file (`settings/gpio_settings.ini`).
+Since the sample file already contains many standard buttons, you can probably use one of the existing entries and only need to activate it by changing the parameter `enabled` from `False` (default) to `True`:
+
+```
+[PlayPause]
+enabled: True
+Type: Button
+Pin: 27
+pull_up_down: pull_up
+functionCall: functionCallPlayerPause
+```
+
+If you chose different GPIO ports you can also edit this directly.
 
 ### Circuit example(s) for the button wiring
 
