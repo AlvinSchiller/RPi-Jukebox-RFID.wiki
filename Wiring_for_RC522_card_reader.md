@@ -29,14 +29,16 @@ Raspi | Raspi Relative | RC 522 Relative | RC 522
    24 |              8 |               8 |     1
 
 ## Alternative Pinout for irq / reset
-If you need to change the GPIO Pins for irq or reset you only need to change one Parameter.
-Edit the Reader.py (original name is Reader.py.experimental)
+If you need to change the GPIO Pins for irq or reset you only need to change one Parameter. Edit the Reader.py (original name is Reader.py.experimental)
 `nano /home/pi/RPi-Jukebox-RFID/scripts/Reader.py`
-Edit Line 55
+
+Edit Line 55:
+
 original:
-'self.device = pirc522.RFID()'
+`self.device = pirc522.RFID()`
+
 New (Reset = Pin 16 / IRQ = Pin 15)
-'self.device = pirc522.RFID(pin_rst=16, pin_irq=15)'
+`self.device = pirc522.RFID(pin_rst=16, pin_irq=15)`
 
 Pin means the physical Pinnumber and **not** the GPIO Number.
 To see all Pinnumbers use the command `gpio readall`
