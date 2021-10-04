@@ -19,15 +19,15 @@ If you are using the PHATBeat from Pimoroni, BCM25 could be a convenient free pi
 The configuration of this feature is actually not considered during the one-line installation. Please update gpio_control.ini on your own. 
 Over SSH type the following command in the terminal:
 
-`sudo nano /home/RPi-Jukebox-RFID/settings/gpio_control.ini` 
+`sudo nano /home/RPi-Jukebox-RFID/settings/gpio_settings.ini` 
 
 Append
 ```
 [RFIDDevice]
-enable: True
-Type: Button
-Pin: 21
-pull_up: True
+enabled: True
+type: Button
+pin: 21
+pull_up_down: pull_up
 functionCall: functionCallPlayerStop
 ```
 
@@ -41,16 +41,16 @@ In above example the 3.2V on Point B can be measured if the green LED is on and 
 If no RFID is detected by the reader 3.2V is on, while there is only minimal output if no RFID tag is present.   
 To achieve the stop on removal behaviour the gpio_control.ini must be slightly different:  
 
-`sudo nano /home/RPi-Jukebox-RFID/settings/gpio_control.ini` 
+`sudo nano /home/RPi-Jukebox-RFID/settings/gpio_settings.ini` 
 
 Append
 ```
 [RFIDDevice]
-enable: True
-Type: Button
-Pin: 21
-edge: raising
-pull_up: True
+enabled: True
+type: Button
+pin: 21
+edge: rising
+pull_up_down: pull_up
 functionCall: functionCallPlayerStop
 ```
 
