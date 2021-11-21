@@ -34,7 +34,7 @@ The one line install command contains five separate commands linked up by replac
 * `cd` - move to the home directory
 * `rm buster-install-*` - remove previously downloaded versions of the install script
 * `wget https://raw.githubusercont...` - download the actual install script from github
-* `chmod +x Buster-install-default.sh` - make the script executable
+* `chmod +x buster-install-default.sh` - make the script executable
 * `./buster-install-default.sh` - run the script
 
 #### B. Developer install script for Buster
