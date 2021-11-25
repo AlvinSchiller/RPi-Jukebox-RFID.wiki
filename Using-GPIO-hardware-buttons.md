@@ -27,7 +27,7 @@ Any pin marked “GPIO” in the diagram above can be used as a pin number. A bu
 Ok, you asked for it, roll up your sleeves and read these before you start:
 
 * [Getting started with soldering on raspberrypi.org](https://www.raspberrypi.org/blog/getting-started-soldering/)
-* [Switch and buttons basics on sparkfun.com](https://learn.sparkfun.com/tutorials/switch-basics)
+* [Switch and buttons basics on sparkfun.com](https://learn.sparkfun.com/tutorials/button-and-switch-basics)
 
 [GPIO control](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/components/gpio_control/README.md) provides `pull_up_down=pull_up` for all pins (not needed for shutdown pin see [bcm2835 Datasheet](https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2835/BCM2835-ARM-Peripherals.pdf) table 6-31 on page 102)
 
