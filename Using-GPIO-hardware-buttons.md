@@ -44,9 +44,8 @@ For example, this is how to connect the buttons using the [flexible pinout](http
 * **Play/Pause/Halt (or how you call it)** GPIO27 (PIN13) and GND
 * **Next** GPIO23 (PIN16) and GND
 * **Previous** GPIO22 (PIN15) and GND
-* **Shutdown (you need to hold button for 2 secs for shutdown)** GPIO3 (PIN5) and GND
-
-**!!! IMPORTANT Only when using the above listed pins for wiring your **shutdown pin** you will be able to power-up the Raspberry PI from firmware halt. !!!**
+* **Shutdown (you need to hold button for 2 secs)** GPIO3 (PIN5) and GND (PIN6)
+    * Using these exact pins allows you to also wake the Raspberry Pi up again
 
 After you completed your wiring, you only have to activate the respective button(s) in the GPIO config file (`settings/gpio_settings.ini`).
 Since the sample file already contains many standard buttons, you can probably use one of the existing entries and only need to activate it by changing the parameter `enabled` from `False` (default) to `True`:
