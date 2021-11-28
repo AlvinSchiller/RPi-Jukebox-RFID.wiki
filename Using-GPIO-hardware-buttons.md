@@ -11,7 +11,8 @@ Many, many fellow Phonieboxers have contacted me to push
 the envelope a bit further and add buttons to the jukebox.
 Buttons to change the volume and skip between tracks in a playlist.
 
-Enough said, here we go.
+Enough said, here we go:
+You will be using push buttons, which are essentially the same as arcade buttons, meaning: when you press them down, they are ON, when you let go, the are OFF. So skipping a track is tapping a button once, changing the volume, each tap changes it a bit. GPIO control has the option to hold down the volume buttons and change every 0.3 seconds the volume according to the configured volume steps.
 
 ---
 
@@ -31,9 +32,32 @@ Ok, you asked for it, roll up your sleeves and read these before you start:
 
 [GPIO control](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/components/gpio_control/README.md) provides `pull_up_down=pull_up` for all pins (not needed for shutdown pin see [bcm2835 Datasheet](https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2835/BCM2835-ARM-Peripherals.pdf) table 6-31 on page 102)
 
+### Circuit example(s) for the button wiring
 
-***
-## How to connect the buttons
+There are a number of different ways to connect a button. The easiest one is well explained on O'Reilly's RPi site:
+
+* [Connecting a Push Switch, O'Reilly](http://razzpisampler.oreilly.com/ch07.html)
+* Watch the [Connecting a Push Switch with Raspberry Pi video on YouTube](https://youtu.be/3TDJ4FmtGgk)
+
+---
+
+## Use GPIO in Phoniebox
+
+Since 2.1 we have packed all GPIO stuff into [GPIO control](https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/master/components/gpio_control).
+
+Please follow the instructions there to configure your GPIO devices.
+
+### Quick Start
+
+1. Connect buttons to a GPIO pin (see below) and a Ground (GND) pin.
+2. Update the pins **(use the GPIO number!)** here: `~/RPi-Jukebox-RFID/settings/gpio_settings.ini`. Don’t add the Ground pins to the settings file!
+3. Then restarting the service with `sudo systemctl restart phoniebox-gpio-control` will activate the new settings.
+
+You can find more examples here:
+https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/develop/components/gpio_control/example_configs
+
+### Which pins to use
+
 In general you can choose freely which GPIOs you want to use for which (type of) button.
 Some best-practice GPIO usage examples are [listed here](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview), you can use these a reference / starting point.
 
@@ -46,6 +70,8 @@ For example, this is how to connect the buttons using the [flexible pinout](http
 * **Previous** GPIO22 (PIN15) and GND
 * **Shutdown (you need to hold button for 2 secs)** GPIO3 (PIN5) and GND (PIN6)
     * Using these exact pins allows you to also wake the Raspberry Pi up again
+
+### Activate a button
 
 After you completed your wiring, you only have to activate the respective button(s) in the GPIO config file (`settings/gpio_settings.ini`).
 Since the sample file already contains many standard buttons, you can probably use one of the existing entries and only need to activate it by changing the parameter `enabled` from `False` (default) to `True`:
@@ -61,31 +87,8 @@ functionCall: functionCallPlayerPause
 
 If you chose different GPIO ports you can also edit this directly.
 
-### Circuit example(s) for the button wiring
+---
 
-You will be using push buttons, which are essentially the same as arcade buttons, meaning: when you press them down, they are ON, when you let go, the are OFF. So skipping a track is tapping a button once, changing the volume, each tap changes it a bit. GPIO control has the option to hold down the volume buttons and change every 0.3 seconds the volume according to the configured volume steps.
-
-There are a number of different ways to connect a button. The easiest one is well explained on O'Reilly's RPi site:
-
-* [Connecting a Push Switch, O'Reilly](http://razzpisampler.oreilly.com/ch07.html)
-* Watch the [Connecting a Push Switch with Raspberry Pi video on YouTube](https://youtu.be/3TDJ4FmtGgk)
-
-## Use GPIO in Phoniebox
-
-Since 2.1 we have packed all GPIO stuff into [GPIO control](https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/master/components/gpio_control).
-
-Please follow the instructions there to configure your GPIO devices.
-
-### Quick Start
-
-1. Connect buttons to a GPIO pin (see above) and a Ground (GND) pin.
-2. Update the pins **(use the GPIO number!)** here: `~/RPi-Jukebox-RFID/settings/gpio_settings.ini`. Don’t add the Ground pins to the settings file!
-3. Then restarting the service with `sudo systemctl restart phoniebox-gpio-control` will activate the new settings.
-
-You can find more examples here:
-https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/develop/components/gpio_control/example_configs
-
-***
 ## (Optional Step): Wire hardware pullup resistor - not needed anymore
 You will be running wires from the RPi board to another board where the buttons will be connected. The following image is what this looks like in a successful project.
 
