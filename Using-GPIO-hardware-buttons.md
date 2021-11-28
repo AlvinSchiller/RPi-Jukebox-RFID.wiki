@@ -86,14 +86,3 @@ functionCall: functionCallPlayerPause
 ```
 
 If you chose different GPIO ports you can also edit this directly.
-
----
-
-## (Optional Step): Wire hardware pullup resistor - not needed anymore
-You will be running wires from the RPi board to another board where the buttons will be connected. The following image is what this looks like in a successful project.
-
-![The extra board to connect the RPi with the buttons using resistors on the extra board.](img/buttons-board.jpg
- "The extra board to connect the RPi with the buttons using resistors on the extra board.")
-
-**ATTENTION this example doesn't fit exactly to the code and wiring in [How to connect the buttons](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/_new#how-to-connect-the-buttons).**
-On the above image you can also see the pin numbering, in this case containing both: the RPi board numbering on the RPi3 and the Broadcom (BCM) pin numbering used for the code.
