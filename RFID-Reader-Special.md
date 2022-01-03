@@ -25,7 +25,7 @@ For configuration of the KKMOON RFID reader itself, see [this article for detail
 
 The readers which were discussed in the forums are:
 
-* [RFIO-RC522](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/11#issuecomment-378751936)
+* [RFID-RC522](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/11#issuecomment-378751936)
 * [RC522](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/11#issuecomment-411888869)
 * [RDM6300](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/11#issuecomment-419928144)
 * [RDM6300 serial RFID module *non USB*](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/175)
