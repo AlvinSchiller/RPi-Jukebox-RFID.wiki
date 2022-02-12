@@ -12,6 +12,7 @@ If you want to integrate Spotify:
   * You have to scan your library once (if you hadn't yet) and every time you upload new local tracks to your Phoniebox.
   * You can scan local files under "Folders & Files" (Top Navigation).
   * For the future we try to integrate automation for that.
+* Some users have reported a bug where Spotify wouldn't start playing the very first time. When this occurs to you, check out this post [#1758](https://github.com/MiczFlor/RPi-Jukebox-RFID/discussions/1758) to approach the problem.
 
 ## Installation
 
