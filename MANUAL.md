@@ -196,18 +196,50 @@ Registering a card means: linking the card ID to an action (like: volume up) or 
 
 ### Registering cards using the web app
 
-The easiest way to add and edit cards is done using the web app. Let's start with an empty Phoniebox. This assumes that you might already have audio files on the Phoniebox. How that's done you can see below.
+The easiest way to add and edit cards is done using the web app. Let's start with an empty Phoniebox. 
 
-#### Link a new card to a folder or stream
+#### Upload files and creating folders in the web app
 
-* Go to the web app (i.e. open the Phoniebox's IP address in the browser of a connected device/PC).
-* Near the top of the page you will find a button saying "Register new card ID". Click it. 
+You can do this through a tablet or phone, but it might be easier managing files and folders through your PC.
+Go to the Phoniebox web app by typing the IP address into a browser. 
+Select the section *Folders and files* in the navigation:
 
-![Add new card ID form](img/Phoniebox-RegisterNew_Button.png "Add new card ID form")
+![Navigate to the section where you can upload files and create folders](img/Files-And-Folder-Nav-01-Folders-2022-03-06.jpg)
+
+In this section, you can do one of these:
+
+* Upload files into an existing folder
+* Create a new folder (or subfolder)
+* Create a new folder and upload files into this folder
+
+The form at the top allows you to upload files and optionally create a new folder to upload in.
+The bottom form is specifically for creating folders only.
+
+![Folders and files allows you to create folders and upload files into specific folders](img/Files-And-Folder-Manual-01-Overview-2022-03-06.jpg)
+
+If you want to upload files into an existing folder:
+
+1. Select the files you want to upload using "Browser" in the first line of the form.
+2. Select a folder to upload the files into with the pulldown element in the second line of the form.
+
+If you want to create a new folder and upload files at the same time:
+
+1. Select the files you want to upload using "Browser" in the first line of the form.
+2. Type the name of the new folder into the third line of the form.
+3. Placing the new folder:
+    * If you don't select any folder in the pulldown menu (second line in the form), the folder will be a top level folder
+    * If you want to create the folder in an existing folder (i.e. make a subfolder), select the folder where you want to create the new one.
+
+#### Link a new card to a folder or stream in the web app
+
+Go to the web app (i.e. open the Phoniebox's IP address in the browser of a connected device/PC).
+Near the top of the page you will find a button saying "Register new card ID". Click it. 
+
+![Add new card ID form](img/Files-And-Folder-Nav-02-RFID-2022-03-06.jpg "Add new card ID form")
 
 * This will bring up a form looking like this:
 
-![Add new card ID form](img/Phoniebox-Manual-AddNewCardID.png "Add new card ID form")
+![Add new card ID form](img/Files-And-Folder-Manual-02-RFID-2022-03-06.jpg "Add new card ID form")
 
 The card ID will be updated as you swipe a new card over the Phoniebox. Do not try to edit the card ID manually, it will revert to the last swiped ID.
 
