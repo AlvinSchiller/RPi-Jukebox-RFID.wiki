@@ -6,7 +6,8 @@ Make sure to go through the [installation](INSTALL-stretch) and [configuration](
 In this manual you will learn:
 
 * [How to connect to the Phoniebox from any computer to add and edit audio files.](#connect)
-* [How to register new RFID cards, assign them a *human readable* shortcut and add audio files for each card.](#registercards)
+* [How to register RFID cards using the web app](#registercardswebapp)
+* [Registering cards manually (through samba without the web app)](#registercardssamba)
 * [How to add webradio stations and other web streams to the playout files](#webstreams) - [and even mix web based and local files.](#mixwebstreams)
 * [How to control the Phoniebox through the web app.](#webapp)
 * [How to assign cards specific tasks such as changing the volume level or shutting down the Phoniebox.](#cardcontrol)
@@ -190,15 +191,12 @@ Find out more about how to [connect over SSH from Windows, Mac, Linux or Android
 3. Press enter, and when asked enter and confirm username and password
 4. Manage audio files in the 'phoniebox_audiofile' subfolder
 
-## <a name="registercards"></a>Registering a new RFID card or key fob
+## <a name="registercardswebapp">Registering RFID cards using the web app
 
 Registering a card means: linking the card ID to an action (like: volume up) or a folder (containing audio files or a link to a podcast or live stream). Then, when swiping the card, the audio folder is being played or the action performed. 
-
-### Registering cards using the web app
-
 The easiest way to add and edit cards is done using the web app. Let's start with an empty Phoniebox. 
 
-#### Upload files and creating folders in the web app
+### Upload files and creating folders in the web app
 
 You can do this through a tablet or phone, but it might be easier managing files and folders through your PC.
 Go to the Phoniebox web app by typing the IP address into a browser. 
@@ -230,7 +228,7 @@ If you want to create a new folder and upload files at the same time:
     * If you don't select any folder in the pulldown menu (second line in the form), the folder will be a top level folder
     * If you want to create the folder in an existing folder (i.e. make a subfolder), select the folder where you want to create the new one.
 
-#### Link a new card to a folder or stream in the web app
+### Link a new card to a folder or stream in the web app
 
 Go to the web app (i.e. open the Phoniebox's IP address in the browser of a connected device/PC).
 Near the top of the page you will find a button saying "Register new card ID". Click it. 
@@ -253,7 +251,7 @@ On the home page you will find a link in the list of audio folders to the card t
 
 ![Add new card ID form](img/Phoniebox_Manual_HomeEditCardLink.png "Add new card ID form")
 
-### Registering cards manually (through samba without the web app)
+## <a name="registercardssamba">Registering cards manually (through samba without the web app)
 
 This is how you figure out the ID of a RFID card:
 
