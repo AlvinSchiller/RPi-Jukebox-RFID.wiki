@@ -18,6 +18,11 @@ This makes your Phoniebox available over bluetooth without authentication. This 
 
 Use the installer from the separate repository [Raspberry Pi Audio Receiver](https://github.com/nicokaiser/rpi-audio-receiver) and install the bluetooth receiver only.
 
+# Setup instructions
+
+1. Follow the [installation instructions](https://github.com/nicokaiser/rpi-audio-receiver/tree/debian-10#installation) of the [debian-10 branch](https://github.com/nicokaiser/rpi-audio-receiver/tree/debian-10) of [Raspberry Pi Audio Receiver](https://github.com/nicokaiser/rpi-audio-receiver)
+2. (optional) reboot
+
 # Issues using [Raspberry Pi Audio Receiver](https://github.com/nicokaiser/rpi-audio-receiver) together with Phoniebox
 
 *Generally pose your issues at [the used repository](https://github.com/nicokaiser/rpi-audio-receiver/issues) if they are not related to Phoniebox together with [Raspberry Pi Audio Receiver](https://github.com/nicokaiser/rpi-audio-receiver).*
@@ -25,12 +30,13 @@ Use the installer from the separate repository [Raspberry Pi Audio Receiver](htt
 ## Package upgrade
 
 **Attention:** The installer of the Raspberry Pi Audio Receiver will upgrade all packages. One might to remove that line from the installer.
+This can be done after downloading and extracting the installation scripts on your Phoniebox and before starting the scripts.
 
 ## OS version (Buster, not yet Bullseye)
 
 The Phoniebox *currently* uses Raspberry Pi OS (Legacy). *(Double check that and perhaps create an issue to update this page)*
 
-The bluetooth part of [Raspberry Pi Audio Receiver](https://github.com/nicokaiser/rpi-audio-receiver) works with the Phoniebox current master branch, when the [debian-10](https://github.com/nicokaiser/rpi-audio-receiver/tree/debian-10) branch of the Raspberry Pi Audio Receiver is used.
+The bluetooth part of [Raspberry Pi Audio Receiver](https://github.com/nicokaiser/rpi-audio-receiver) works with the Phoniebox current master branch, when the [debian-10 branch](https://github.com/nicokaiser/rpi-audio-receiver/tree/debian-10) of the Raspberry Pi Audio Receiver is used.
 
 ## GPG error during installation
 
