@@ -46,6 +46,8 @@
 
 ## Bluetooth
 * [Connecting Bluetooth device to Phoniebox](Connecting_Bluetooth_device_to_Phoniebox)
+* [
+Making Phoniebox a Bluetooth Receiver](Making_Phoniebox_a_Bluetooth_Receiver)
 
 ## AirPlay
 * [AirPlay using Shairport Sync](AirPlay_ShairportSync)
