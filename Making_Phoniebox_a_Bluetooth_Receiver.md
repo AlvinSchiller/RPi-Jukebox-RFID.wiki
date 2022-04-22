@@ -14,13 +14,21 @@ The Phoniebox will play the audio or music from the smartphone and the volume ca
 
 Use the installer from the separate repository [Raspberry Pi Audio Receiver](https://github.com/nicokaiser/rpi-audio-receiver) and install the bluetooth receiver only.
 
+# Security
+
+This makes your Phoniebox available over bluetooth without authentication. This can be something you don't want, because it can lead to misuse.
+
 # Issues using [Raspberry Pi Audio Receiver](https://github.com/nicokaiser/rpi-audio-receiver) together with Phoniebox
 
 *Generally pose your issues at [the used repository](https://github.com/nicokaiser/rpi-audio-receiver/issues) if they are not related to Phoniebox together with [Raspberry Pi Audio Receiver](https://github.com/nicokaiser/rpi-audio-receiver).*
 
-## Security
+## Package upgrade
 
-This makes your Phoniebox available over bluetooth without authentication. This can be something you don't want, because it can lead to misuse.
+**Attention:** The installer of the Raspberry Pi Audio Receiver will upgrade all packages. One might to remove that line from the installer.
+
+## OS version (Buster, not yet Bullseye)
+
+
 
 ## GPG error during installation
 
