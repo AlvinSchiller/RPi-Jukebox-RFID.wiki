@@ -28,7 +28,9 @@ Use the installer from the separate repository [Raspberry Pi Audio Receiver](htt
 
 ## OS version (Buster, not yet Bullseye)
 
+The Phoniebox *currently* uses Raspberry Pi OS (Legacy). *(Double check that and perhaps create an issue to update this page)*
 
+The bluetooth part of [Raspberry Pi Audio Receiver](https://github.com/nicokaiser/rpi-audio-receiver) works with the Phoniebox current master branch, when the [debian-10](https://github.com/nicokaiser/rpi-audio-receiver/tree/debian-10) branch of the Raspberry Pi Audio Receiver is used.
 
 ## GPG error during installation
 
