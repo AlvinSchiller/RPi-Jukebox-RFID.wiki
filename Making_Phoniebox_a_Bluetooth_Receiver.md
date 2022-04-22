@@ -10,13 +10,13 @@ This setup adds the functionality to your Phoniebox to play audio or music from 
 
 The Phoniebox will play the audio or music from the smartphone and the volume can be controlled from the smartphone.   
 
-# Setup overview
-
-Use the installer from the separate repository [Raspberry Pi Audio Receiver](https://github.com/nicokaiser/rpi-audio-receiver) and install the bluetooth receiver only.
-
 # Security
 
 This makes your Phoniebox available over bluetooth without authentication. This can be something you don't want, because it can lead to misuse.
+
+# Setup overview
+
+Use the installer from the separate repository [Raspberry Pi Audio Receiver](https://github.com/nicokaiser/rpi-audio-receiver) and install the bluetooth receiver only.
 
 # Issues using [Raspberry Pi Audio Receiver](https://github.com/nicokaiser/rpi-audio-receiver) together with Phoniebox
 
