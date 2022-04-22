@@ -1,5 +1,5 @@
 
-# Bluetooth 
+# Connecting Bluetooth device to Phoniebox 
 
 *Taken from the [Phoniebox@GitHub issues forum](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/284)*
 
