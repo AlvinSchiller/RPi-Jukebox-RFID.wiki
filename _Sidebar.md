@@ -45,7 +45,7 @@
 * [Stop on removal with USB RFID Reader](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Stop-on-removal-with-USB-RFID-Reader)
 
 ## Bluetooth
-* [Connecting Bluetooth device to Phoniebox](Bluetooth)
+* [Connecting Bluetooth device to Phoniebox](Connecting_Bluetooth_device_to_Phoniebox)
 
 ## AirPlay
 * [AirPlay using Shairport Sync](AirPlay_ShairportSync)
