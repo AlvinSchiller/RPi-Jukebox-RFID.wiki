@@ -24,6 +24,14 @@ This makes your Phoniebox available over bluetooth without authentication. This 
 
 ## GPG error during installation
 
+In case there is an error for a missing GPG key like this during installation:
+```
+W: GPG error: https://apt.mopidy.com buster InRelease: The following signatures couldn't be verified because the public key is not available: NO_PUBKEY 78FD980E271D2943
+E: The repository 'https://apt.mopidy.com buster InRelease' is not signed.
+N: Updating from such a repository can't be done securely, and is therefore disabled by default.
+N: See apt-secure(8) manpage for repository creation and user configuration details.
+```
+one can install the missing GPG key as mentioned in the [install description of that repo](https://docs.mopidy.com/en/latest/installation/debian/#install-from-apt-mopidy-com).
 
 *Note: [This is already fixed in newer Phoniebox versions](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/179#issuecomment-1106786363)*
 
