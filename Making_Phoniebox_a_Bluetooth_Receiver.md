@@ -25,7 +25,7 @@ This makes your Phoniebox available over bluetooth without authentication. This 
 ## GPG error during installation
 
 
-*Note: [This is already fixed in newer Phoniebox versions](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/179#issuecomment-1106786363)
+*Note: [This is already fixed in newer Phoniebox versions](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/179#issuecomment-1106786363)*
 
 ## Volume control
 
