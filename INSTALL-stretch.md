@@ -1,6 +1,6 @@
 # <a name="install"></a>Installing Phoniebox
 
-🟠 Attention: The Phoniebox software V2.x does only work properly with the Raspberry Pi OS **Buster**. A newer version of the operating system has been released in Fall 2021 called **Bullseye** and it automatically ships with the Raspberry Pi Imager 1.6.2. This never version has caused different issues for users which have not been resolved. We strongly recommend using **Buster** which can be [downloaded from their website](https://downloads.raspberrypi.org/raspios_oldstable_lite_armhf/images/raspios_oldstable_lite_armhf-2021-12-02/). To use it with RPi Imager, choose the option `Use custom` and install it the normal way.
+:warning: Attention: The Phoniebox software V2.x does only work properly with the Raspberry Pi OS **Buster**. A newer version of the operating system has been released in Fall 2021 called **Bullseye** and it automatically ships with the Raspberry Pi Imager 1.6.2. This never version has caused different issues for users which have not been resolved. We strongly recommend using **Buster** which can be [downloaded from their website](https://downloads.raspberrypi.org/raspios_oldstable_lite_armhf/images/raspios_oldstable_lite_armhf-2021-12-02/). To use it with RPi Imager, choose the option `Use custom` and install it the normal way.
 
 **Important: Please use the [One line install command](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL-stretch#a-default-install-script-for-buster-recommended) below which says "A. Default install script".**
 
@@ -23,7 +23,11 @@ After successfully running the one line script on Buster Phoniebox is ready to g
 
 #### A. Default install script for Buster (recommended)
 
-The script asks you, if you want Spotify enabled or not. There is only one script now.
+:warning: 
+Spotify has [disabled access to libspotify on May 16, 2022](https://developer.spotify.com/community/news/2022/04/12/libspotify-sunset/).
+This means currently Phoniebox and many other services can not communicate with Spotify via libspotify (and mopidy-spotify) anymore.
+The problem is not our code but the cut off by Spotify. 
+For more information, read the [Spotify-FAQ](Spotify-FAQ).
 
 ~~~
 cd; rm buster-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/master/scripts/installscripts/buster-install-default.sh; chmod +x buster-install-default.sh; ./buster-install-default.sh
