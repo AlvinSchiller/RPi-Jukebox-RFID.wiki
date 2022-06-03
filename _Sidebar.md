@@ -8,6 +8,7 @@
 * **[Manual](MANUAL)**
     * [Read the full Manual](MANUAL)
     * [Spotify FAQ](Spotify-FAQ)
+    * [Enable TIDAL (music streaming platform)](Integrate-Service-TIDAL)
     * [Enable Google Play Music (GMusic)](Enable-Google-Play-Music-GMusic)
 
 * **[Troubleshooting FAQ](Troubleshooting-FAQ)**
