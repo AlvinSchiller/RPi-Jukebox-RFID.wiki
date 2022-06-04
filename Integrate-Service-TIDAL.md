@@ -1,7 +1,7 @@
 
 ## How to integrate the music streaming platform TIDAL 
 
-(This HOWTO was copied from [a comment](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/1815#issuecomment-1145297487) by [usre rmk-ch](https://github.com/rmk-ch).)
+(This HOWTO was copied from [a comment](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/1815#issuecomment-1145297487) by [user rmk-ch](https://github.com/rmk-ch).)
 
 Create a premium account with [TIDAL](https://tidal.com). The look and feel is almost the same as with spotify and works for all of my setups (Sonos integration, android cell phone incl. offline mode and locally on a Windows PC). Moreover, I was able to move my playlists and favorites from Spotify over to Tidal using [this service](https://tidal.com/import-playlist). On the Phoniebox you need to do the following steps:
 
