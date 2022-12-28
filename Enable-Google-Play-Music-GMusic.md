@@ -1,3 +1,6 @@
+**GMusic is no longer available (see https://play.google.com/music). This howto won’t work anymore.**
+
+
 See this thread for details: [https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/522](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/522)
 
 You can connect your Phoniebox to *Google Play Music*.
