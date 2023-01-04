@@ -14,7 +14,7 @@
 * **[Troubleshooting FAQ](Troubleshooting-FAQ)**
 
 # Specials
-* [Sychnronising Phonieboxes in a local network](Sychnronising-Phonieboxes-in-a-local-network)
+* [Synchronising Phonieboxes in a local network](Sychnronising-Phonieboxes-in-a-local-network)
 * [Smart Home remote control with MQTT](Smart-Home-remote-control-with-MQTT)
 * [Hardware Pinout Overview](Hardware-Pinout-Overview)
 * [Systemwide Equalizer](Equalizer_systemwide_based_on_plugequal_for_mpd)
@@ -28,7 +28,7 @@
 * [WM8960 Hi-Fi HAT](Sound_Card_WM8960_Hi-Fi_HAT)
 * [PAM8403 Amplifier Power Off](Hardware-Hack-PAM8403-Amplifier-Power-Off)
 * [TPA3118 Amplifier Power Off and EMI improvement](TPA3118-Power-Off-and-EMI-improvement)
-* [External Non USB Audio DAC ES9023, PCM5102, etc.](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/External-Non-USB-Audio-DAC-ES9023,-PCM5102,-etc.)
+* [External Non USB Audio DAC ES9023, PCM5102, etc.](External-Non-USB-Audio-DAC-ES9023,-PCM5102,-etc.)
 
 ## Hardware Buttons
 * [Using GPIO hardware buttons](Using-GPIO-hardware-buttons)
@@ -37,18 +37,18 @@
 
 ## Displays (LED, LCD, Matrix, etc.)
 * [LCD displays based on HD44780](LED_displays_HD44780-i2c)
-* [Using GPIO hardware status led](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-status-led)
+* [Using GPIO hardware status led](Using-GPIO-hardware-status-led)
 
 ## Hacks 
 * [On-board LEDs with fibre optics](Forward-Pi-onboard-LEDs-with-fibre-optics)
 * [Playlist(s) triggered by GPIO button](Hack-Playlist-triggered-by-GPIO-Button)
 * [Setting GPIOs at boot time](Using-GPIOs-at-boot-time)
-* [Stop on removal with USB RFID Reader](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Stop-on-removal-with-USB-RFID-Reader)
+* [Stop on removal with USB RFID Reader](Stop-on-removal-with-USB-RFID-Reader)
+* [Access Phoniebox without Router](Access-Phoniebox-without-Router)
 
 ## Bluetooth
 * [Connecting Bluetooth device to Phoniebox](Connecting_Bluetooth_device_to_Phoniebox)
-* [
-Making Phoniebox a Bluetooth Receiver](Making_Phoniebox_a_Bluetooth_Receiver)
+* [Making Phoniebox a Bluetooth Receiver](Making_Phoniebox_a_Bluetooth_Receiver)
 
 ## AirPlay
 * [AirPlay using Shairport Sync](AirPlay_ShairportSync)
