@@ -7,7 +7,6 @@ Before starting, please read the functionality that this LED will provide:
 
 # Status led features and behavior
 * Lighting up when the Phoniebox is fully bootet and ready to respond to card requests
-* Reacting on pushed [GPIO hardware shutdown button](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-buttons) by blinking when shutdown command is accepted
 * Going off when the Phoniebox is ready (system has shut down) to be switched off by the main switch (RPi can be disconnected from power supply) so it can be turned off more gracefully.
 
 # Configuring status LED
