@@ -1,4 +1,4 @@
-# Seeing the Phoniebox status (on, off or shutting down) by an led
+# Seeing the Phoniebox status (on or off) by an led
 _Note Before we start_: Let's remember a Phoniebox rule: Just plug and play using USB, no soldering iron needed.
 One might to take soldering or GPIO work into account when it is then possible to see the power status of the Phoniebox be an led.
 
