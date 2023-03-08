@@ -7,7 +7,7 @@ Before starting, please read the functionality that this LED will provide:
 
 # Status led features and behavior
 * Lighting up when the Phoniebox is fully bootet and ready to respond to card requests
-* LED switches off after complete shutdown which was initiated by GPIO shutdown. The Phoniebox is then ready to be switched off be switched off by the main switch or can be disconnected from power supply which turns it off more gracefully.
+* LED switches off after complete shutdown when the shutdown is initiated by GPIO shutdown. The Phoniebox is then ready to be switched off be switched off by the main switch or can be disconnected from power supply which turns it off more gracefully.
 
 # Configuring status LED
 
