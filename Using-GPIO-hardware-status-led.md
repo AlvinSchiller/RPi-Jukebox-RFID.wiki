@@ -1,3 +1,5 @@
+**IMPORTANT NOTE: This section needs rework. Documentation is inconsistent with [gpio_control](https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/develop/components/gpio_control).**
+
 # Phoniebox status (on or off) is indicated by an led
 _Note Before we start_: Let's remember a Phoniebox rule: Just plug and play using USB, no soldering iron needed.
 One might take soldering or GPIO work into account to have the power status of the Phoniebox shown by an led.
