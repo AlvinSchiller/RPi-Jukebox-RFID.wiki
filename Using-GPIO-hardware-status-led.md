@@ -25,3 +25,7 @@ The following illustration shows the full connection:
 The example cables can be connected without soldering. This connection is not bullet proof but does the job. The resistor can be soldered to the led+ connector and a cable can be plugged on the resistor and directly. (Soldering is possible but is not necessary)
 
 Status led development (pull request): https://github.com/MiczFlor/RPi-Jukebox-RFID/pull/387
+
+# Configuring status LED (optional)
+
+_Todo: Add notes about [gpio control through ini files](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-buttons#use-gpio-in-phoniebox)_
