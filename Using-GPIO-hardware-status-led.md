@@ -2,12 +2,17 @@
 _Note Before we start_: Let's remember a Phoniebox rule: Just plug and play using USB, no soldering iron needed.
 One might take soldering or GPIO work into account to have the power status of the Phoniebox shown by an led.
 
-**The status LED is supported out of the box.** That means it is [configured](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-status-led#configuring-status-led-optional) to work and it only has to be connected to the Raspberry Pi. The connection is explained [below](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-status-led#connecting-the-status-led).
+The status LED is supported out of the box, but it has to be configured and connected to the Raspberry Pi in order to work. The configuration and connection is explained below.
+Before starting, please read the functionality that this LED will provide:
 
 # Status led features and behavior
 * Lighting up when the Phoniebox is fully bootet and ready to respond to card requests
 * Reacting on pushed [GPIO hardware shutdown button](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-buttons) by blinking when shutdown command is accepted
 * Going off when the Phoniebox is ready (system has shut down) to be switched off by the main switch (RPi can be disconnected from power supply) so it can be turned off more gracefully.
+
+# Configuring status LED
+
+_Todo: Add notes about [gpio control through ini files](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-buttons#use-gpio-in-phoniebox)_
 
 # Connecting the Status led
 As mentioned in the [flexible hardware layout](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview#flexible-pinout) the status LED has to be connected to GPIO 12 (which is pin 32). Pin numbering and positions on the Raspberry Pi can be found in the [description of the GPIO hardware buttons](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-buttons#pin-numbering-on-the-rpi).
@@ -25,7 +30,3 @@ The following illustration shows the full connection:
 The example cables can be connected without soldering. This connection is not bullet proof but does the job. The resistor can be soldered to the led+ connector and a cable can be plugged on the resistor and directly. (Soldering is possible but is not necessary)
 
 Status led development (pull request): https://github.com/MiczFlor/RPi-Jukebox-RFID/pull/387
-
-# Configuring status LED (optional)
-
-_Todo: Add notes about [gpio control through ini files](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-buttons#use-gpio-in-phoniebox)_
