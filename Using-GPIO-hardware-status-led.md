@@ -17,7 +17,7 @@ Change the GPIO number if needed.
 # Connecting the Status led
 As mentioned in the [flexible hardware layout](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview#flexible-pinout) the status LED has to be connected to GPIO 12 (which is pin 32). Pin numbering and positions on the Raspberry Pi can be found in the [description of the GPIO hardware buttons](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-buttons#pin-numbering-on-the-rpi).
 
-This pin is already configured as output in the Phoniebox software. As documented at the [Raspberry Pi GPIO documentation](https://www.raspberrypi.org/documentation/usage/gpio/) this pin outputs 3.3 Volt. So you should pick an  led based on that together with a matching resistor and cables.
+This pin is already configured as output by the configuration of the status LED. As documented at the [Raspberry Pi GPIO documentation](https://www.raspberrypi.org/documentation/usage/gpio/) this pin outputs 3.3 Volt. So you should pick an  led based on that together with a matching resistor and cables.
 
 If you don't know how to chose this hardware below is a working combination listed:   
 [Example led and power button combination](https://www.reichelt.de/drucktaster-0-2a-60vdc-1x-ein-beleuchtet-gn-t-9146-gn-p44434.html?)   
