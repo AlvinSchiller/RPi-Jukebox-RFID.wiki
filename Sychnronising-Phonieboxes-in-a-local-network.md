@@ -11,17 +11,17 @@ Please check [sync-shared README](https://github.com/MiczFlor/RPi-Jukebox-RFID/b
 
 ## Accessing the host from the Phoniebox
 ### Mounted Share
-Add a mounted folder of the network share to access files to sync.
+Add a mounted folder to access files on the host.
 
-Replace _SHARENAME_, _IP_OR_HOSTNAME_, _FILESYSTEM_PATH_ON_HOST_, _USER_ and _PASSWORD_
+Replace _SHARENAME_, _IP_OR_FQDN_OF_HOST_, _FILESYSTEM_PATH_ON_HOST_, _USER_ and _PASSWORD_
 
 ```
 sudo mkdir /mnt/<SHARENAME>
 sudo nano /etc/fstab
-//<IP_OR_FQDN>/<FILESYSTEM_PATH_ON_HOST> /mnt/<SHARENAME< cifs username=<USER>,password=<PASSWORD>,iocharset=utf8,uid=pi,gid=pi,file_mode=0770,dir_mode=0770,vers=3.1.1,nofail,noauto,x-systemd.automount
+//<IP_OR_FQDN_OF_HOST>/<FILESYSTEM_PATH_ON_HOST> /mnt/<SHARENAME> cifs username=<USER>,password=<PASSWORD>,iocharset=utf8,uid=pi,gid=pi,file_mode=0770,dir_mode=0770,vers=3.1.1,nofail,noauto,x-systemd.automount
 ```
 
-Make sure the files on remote are accessable for _USER_!
+Make sure the files on the host are accessable for _USER_!
 
 ### SSH (key-based authentication)
 Create a ssh keypair (confirm prompts if not other settings wanted)
@@ -29,7 +29,7 @@ Create a ssh keypair (confirm prompts if not other settings wanted)
 ssh-keygen -t rsa
 ```
 
-Copy the file '~/.ssh/id_rsa.pub' to the host and connect to the host via ssh as _USER_.
+Copy the file '~/.ssh/id_rsa.pub' to the host and connect to it via ssh as _USER_.
 Navigate to the file location and add the key
 ```
 cat id_rsa.pub >>~/.ssh/authorized_keys
@@ -41,5 +41,5 @@ Now try to connect from the Phoniebox to the host as _USER_ without password (:P
 ssh <USER>@<IP_OR_FQDN>:<PORT>
 ```
 
-Make sure the files on remote are accessable for _USER_!
+Make sure the files on the host are accessable for _USER_!
 
