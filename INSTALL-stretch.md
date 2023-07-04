@@ -14,7 +14,8 @@ This project has been tested on Raspberry Pi model 1, 2, 3, 4, and Zero.
 
 There is the one line script. Copy and paste it into your Pi terminal - if you have your
 
-* Raspberry Pi up and running on Buster and 
+* Raspberry Pi up and running on Buster and
+* use the default user "pi" with its corresponding group "pi" and home "/home/pi"
 * are connected to the Internet
 
 After successfully running the one line script on Buster Phoniebox is ready to go.
