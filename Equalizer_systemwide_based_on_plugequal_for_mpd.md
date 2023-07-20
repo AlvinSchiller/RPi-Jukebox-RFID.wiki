@@ -13,7 +13,7 @@ Based on
 Install the required package
 `sudo apt-get install -y libasound2-plugin-equal`
 
-Create the Equalizer as ASLA device in /etc/asound.conf
+Create the Equalizer as ALSA device in /etc/asound.conf
 In the example below, change "plughw:1,0" according to your hardware setup. You can check available sound cards with `aplay -l`. If you have disabled the default Rasberry sound output in /boot/config.txt, because you are using a PiHAT audio card, it will most likely be  "plughw:0,0".
 
 ```
