@@ -82,6 +82,19 @@ The Pi onboard audio quality is not the best. If you don't intend to go with an 
 * **Settings for PMW driver**: Available in newer Raspbian as of Feb 2016  is a PWM audio driver that significantly increases the audio quality available from the 3.5mm TRRS jack. In `/boot/config.txt` add the following line: `audio_pwm_mode=2`
 * **Firmware update**:  If you want to update the RPI firmware, this is the right point to do so. This manual was written for the default firmware. Read more about how to update and why you might want to give it a try in a separate [Firmware Update document](FIRMWARE_UPDATE).
 
+## I am traveling, how can i still configure my phoniebox without a network?<a name="hotspot"></a>
+
+You can make use of the "autohotspot" feature, which can be configured during installation (since version 2.5). This will automatically set up a WiFi hotspot if no known network is found.
+The default values during installation will be: 
+- SSID: "phoniebox"
+- Password: "PlayItLoud"
+- WiFi Country Code: "DE"
+- IP adress: "10.0.0.5"
+
+It can also later be configured manually with the [setup script](https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/develop/scripts/helperscripts#setup_autohotspotsh).
+
+If the hotspot is active you can connect to the WiFi with any device and access Phoniebox. The detection if a known network is around is timed to every 5 minutes via a cron job. If you need to adjust this value, login to your Phoniebox via ssh and run `crontab -e` and change it accordingly.
+
 ## <a name="changewifisettings"></a>I am moving, how do I get the Phoniebox into my new WiFi network?
 
 You will need to open the Phoniebox and connect it to a monitor. The next question would be: do you need the graphical interface or are you good to go with the command line in the terminal window?
