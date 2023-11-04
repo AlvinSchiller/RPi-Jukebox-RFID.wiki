@@ -44,7 +44,6 @@
 * [Playlist(s) triggered by GPIO button](Hack-Playlist-triggered-by-GPIO-Button)
 * [Setting GPIOs at boot time](Using-GPIOs-at-boot-time)
 * [Stop on removal with USB RFID Reader](Stop-on-removal-with-USB-RFID-Reader)
-* [Access Phoniebox without Router](Access-Phoniebox-without-Router)
 * [Firmware update improves audio out](Firmware-update-improves-audio-out)
 
 ## Bluetooth
