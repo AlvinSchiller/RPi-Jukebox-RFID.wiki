@@ -37,8 +37,36 @@ Edit Line 55:
 original:
 `self.device = pirc522.RFID()`
 
-New (Reset = Pin 16 / IRQ = Pin 15)
+New (Reset = Pin 16 / IRQ = Pin 15):
 `self.device = pirc522.RFID(pin_rst=16, pin_irq=15)`
 
 Pin means the physical Pinnumber and **not** the GPIO Number.
 To see all Pinnumbers use the command `gpio readall`
+
+## Increasing the RFID reader sensitivity
+If your RFID tags are not being read, it is possible to increase the sensitivity of the RFID reader and thus achieve a slightly higher range.
+
+Only one parameter needs to be changed. This is also done in Reader.py (original: Reader.py.experimental).
+`nano /home/pi/RPi-Jukebox-RFID/scripts/Reader.py`
+
+Edit Line 55:
+
+original:
+`self.device = pirc522.RFID()`
+
+New:
+`self.device = pirc522.RFID(antenna_gain=0x07)`
+
+### Possible values for 'antenna_gain':
+Value | Antena Gain | Default
+------|-------------|--------
+0x04  | 33 dB       | Yes
+0x05  | 38 dB       |
+0x06  | 43 dB       |
+0x07  | 48 dB       |
+
+## Multiple Changes
+It is also possible to select an alternative pinout and increase the RFID reader sensitivity.
+
+To do this, enter both parameter changes in line 55:
+`self.device = pirc522.RFID(pin_rst=16, pin_irq=15, antenna_gain=0x07)`
