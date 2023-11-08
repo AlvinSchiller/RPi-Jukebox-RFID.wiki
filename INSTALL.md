@@ -13,7 +13,7 @@ This project has been tested on Raspberry Pi model 1, 2, 3, 4, and Zero.
 
 There is a one line script. Copy and paste it into your Pi terminal - if you have your
 
-* [Raspberry Pi OS up and running]((#install-raspberry-pi-os-previously-raspbian-on-your-rpi)) and 
+* [Raspberry Pi OS up and running](#install-raspberry-pi-os-previously-raspbian-on-your-rpi) and 
 * are connected to the Internet
 
 This script gets your Phoniebox up and running and automatically configures all necessary parts.
