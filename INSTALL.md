@@ -14,7 +14,7 @@ This project has been tested on Raspberry Pi model 1, 2, 3, 4, and Zero.
 
 ## One line install command<a name="oneLineInstall"></a>
 
-There is a one line script. Copy and paste it into your Pi terminal - if you have your
+There is a one line script for Raspberry Pi OS. Copy and paste it into your Pi terminal - if you have your
 
 * [Raspberry Pi OS up and running](#install-raspberry-pi-os-previously-raspbian-on-your-rpi) and 
 * are connected to the Internet
