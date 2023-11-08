@@ -18,9 +18,9 @@ There is a one line script. Copy and paste it into your Pi terminal - if you hav
 
 This script gets your Phoniebox up and running and automatically configures all necessary parts.
 
-### Raspberry Pi OS (previously Raspbian) Buster/Bullseye
+### A. Default install script (recommended)
 
-#### A. Default install script (recommended)
+Uses the latest release from the `master` branch.
 
 :warning: 
 Spotify has [disabled access to libspotify on May 16, 2022](https://developer.spotify.com/community/news/2022/04/12/libspotify-sunset/).
@@ -42,7 +42,7 @@ The one line install command contains five separate commands linked up by replac
 * `chmod +x buster-install-default.sh` - make the script executable
 * `./buster-install-default.sh` - run the script
 
-#### B. Developer install script
+### B. Developer install script
 
 For latest updates, try the version in the `develop` branch. **Attention:** it’s likely that things on develop are broken or have to be changed by yourself.
 
@@ -54,7 +54,7 @@ cd; rm buster-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Juk
 
 There are a number of operating systems to chose from on the [official RPi download page](https://www.raspberrypi.org/software/operating-systems/).
 
-Currently we recommend to use the latest [**Buster**](https://www.raspberrypi.org/software/operating-systems/#raspberry-pi-os-legacy) release image.
+Currently we recommend to use the latest [**legacy**](https://www.raspberrypi.org/software/operating-systems/#raspberry-pi-os-legacy) release image.
 - The **32-bit** Version is essential. 64-bit is not supported.
 - Use the 'lite'-Version if you want to have a headless installation and configuration via ssh.
 

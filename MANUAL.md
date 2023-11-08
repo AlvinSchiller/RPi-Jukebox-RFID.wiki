@@ -332,7 +332,7 @@ Assuming your USB stick has been formatted to FAT32 (which is the common format 
 ~~~
 sudo apt-get install usbmount
 ~~~
-In Rasbian `stretch` change the config file:
+Change the config file:
 ~~~
 sudo nano /lib/systemd/system/systemd-udevd.service
 ~~~

@@ -1,5 +1,5 @@
 
-> **Important: Please prefer to use the [One line install command](INSTALL#a-default-install-script-for-buster-recommended) for installation, which will configure Phoniebox automatically**
+> **Important: Please prefer to use the [One line install command](INSTALL#one-line-install-command) for installation, which will configure Phoniebox automatically**
 
 This is only for manual configuration. Make sure to go through the [installation](INSTALL) first.
 
@@ -404,7 +404,7 @@ sudo chmod -R 775 /path/to/your/audiofiles
 
 ## Auto-start the Phoniebox<a name="systemdautostart"></a>
 
-This is the final tweak to the configuration: automatically start our Phoniebox software after the RPi has booted and have it listen to RFID cards. The Raspbian OS 9 (stretch) uses systemd to start the components.
+This is the final tweak to the configuration: automatically start our Phoniebox software after the RPi has booted and have it listen to RFID cards. The Raspberry Pi OS uses systemd to start the components.
 
 **Systemd will launch the required services after booting AND take care of restarting the script in case they die**. 
 
