@@ -19,7 +19,7 @@ If you plan to upgrade...
 
 1. Make a backup first. Ideally, backup the entire folder
     * `/home/pi/RPi-Jukebox-RFID`
-2. Then [install a fresh `buster` system on a SD-Card](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
+2. Then [install a fresh system on a SD-Card](INSTALL#install-raspberry-pi-os-previously-raspbian-on-your-rpi)
 3. Copy your backup to the new SD-Card, so that you have the same location as before:
     * `/home/pi/RPi-Jukebox-RFID`
 4. Run the [one-line-install script](INSTALL#one-line-install-command)

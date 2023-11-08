@@ -1,10 +1,157 @@
-# Configure your Phoniebox on RPi OS
 
 > **Important: Please prefer to use the [One line install command](INSTALL#a-default-install-script-for-buster-recommended) for installation, which will configure Phoniebox automatically**
 
-This is the second step. Make sure to go through the [installation](INSTALL) first.
+This is only for manual configuration. Make sure to go through the [installation](INSTALL) first.
 
-Once you finished with the configuration, read the [manual](MANUAL) to add audio files and RFID cards.
+- [Configure RPi OS](#configure-rpi-os)
+- [Configure your Phoniebox on RPi OS](#configure-your-phoniebox-on-rpi-os)
+- [Connecting the hardware](#connecting-the-hardware)
+- [Phoniebox manual](#phoniebox-manual)
+
+# Configure RPi OS
+
+## Configure your keyboard
+**Only needed if not set in the Raspberry Pi Imager settings!**
+
+In the dropdown menu at the top of the home screen, select:
+
+'Berry' > Preferences > Mouse and Keyboard Settings
+
+Now select the tab *Keyboard* and then click *Keyboard Layout...* at the bottom right of the window. From the list, select your language layout.
+
+
+## Access over SSH
+**Only needed if not set in the Raspberry Pi Imager settings!**
+
+SSH will allow you to log into the RPi from any machine in the network. This is useful because once the Phoniebox is up and running, it won't have a keyboard, mouse or monitor attached to it. Via SSH you can still configure the system and make changes - if you must.
+
+Open a terminal to start the RPi configuration tool.
+
+~~~~
+sudo raspi-config
+~~~~
+Select `Interface Options` and then `SSH Enable/Disable remote command line...` to enable the remote access.
+
+You should also change your password at this stage in `raspi-config`. The default password after a fresh install is `raspberry`. 
+
+Find out more about how to [connect over SSH from Windows, Mac, Linux or Android on the official RPi page](https://www.raspberrypi.org/documentation/remote-access/ssh/).
+
+## Configure the WiFi
+**Only needed if not set in the Raspberry Pi Imager settings!**
+
+At the top right of the home screen, in the top bar, you find an icon for *Wireless & Wired Network Settings*. Clicking on this icon will bring up a list of available WiFi networks. Select the one you want to connect with and set the password.
+
+**Note**: Follow this link if you have [trouble with a USB Wifi card](https://www.raspberrypi.org/forums/viewtopic.php?t=44044).
+
+**Important**: [Check the country code of your WiFi.](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/703#issuecomment-572401470) 
+
+## Disable WiFi power management
+**This is already included in the one-line-install script!**
+
+Make sure the WiFi power management is disabled to avoid dropouts. Firstly, check if it is switched on, type in the terminal: 
+~~~
+iwconfig
+~~~
+This should return something like the following:
+~~~
+lo        no wireless extensions.
+
+eth0      no wireless extensions.
+
+wlan0     IEEE 802.11  ESSID:
+          Mode:Managed  Frequency:2.437 GHz  Access Point: 34:31:C4:0A:8F:83   
+          Bit Rate=72.2 Mb/s   Tx-Power=31 dBm
+          Retry short limit:7   RTS thr:off   Fragment thr:off
+          Power Management:on
+          Link Quality=63/70  Signal level=-47 dBm  
+          Rx invalid nwid:0  Rx invalid crypt:0  Rx invalid frag:0
+          Tx excessive retries:2  Invalid misc:0   Missed beacon:0
+~~~
+The line `Power Management:on` is important: out of the box, it seems to be switched on, so let's switch it off, type:
+~~~
+sudo iwconfig wlan0 power off
+~~~
+And then check again with `iwconfig` that the line now says: `Power Management:off`.
+
+## Set a static IP address for your RPi
+**This is already included in the one-line-install script!**
+
+To be able to log into your RPi over SSH from any machine in the network, you need to give your machine a static IP address.
+
+Check if the DHCP client daemon (DHCPCD) is active.
+~~~~
+sudo service dhcpcd status
+~~~~
+If you don't get any status, you should start the `dhcpcd` daemon:
+~~~~
+sudo service dhcpcd start
+sudo systemctl enable dhcpcd
+~~~~
+Check the IP address the RPi is running on at the moment:
+~~~~
+$ ifconfig
+
+wlan0     Link encap:Ethernet  HWaddr 74:da:38:28:72:72  
+          inet addr:192.168.178.82  Bcast:192.168.178.255  Mask:255.255.255.0
+          ...
+~~~~
+You can see that the IP address is 192.168.178.82. We want to assign a static address 192.168.178.199.
+
+**Note:** assigning a static address can create conflict with other devices on the same network which might get the same address assigned. Therefore, if you can, check your router configuration and see if you can assign a range of IP addresses for static use.
+
+Change the IPv4 configuration inside the file `/etc/dhcpcd.conf`.
+~~~~
+sudo nano /etc/dhcpcd.conf
+~~~~
+Don't be surprised, if the file is empty. Then only add the lines below. In my case, I added the following lines to assign the static IP. You need to adjust this to your network needs:
+
+~~~~
+interface wlan0
+static ip_address=192.168.178.201/24
+static routers=192.168.178.1
+static domain_name_servers=192.168.178.1
+~~~~
+Save the changes with `Ctrl & O` then `Enter` then `Ctrl & X`.
+
+
+## <a name="ssh-install"></a>Installation and configuration via SSH / headless installation
+**Only needed if not set in the Raspberry Pi Imager settings!**
+
+Setting up the Phoniebox via a SSH connection saves the need for a monitor and a mouse.
+
+* Install a RPi OS 'lite'-Version as described [here](INSTALL#install-raspberry-pi-os-previously-raspbian-on-your-rpi)
+* Eject the card and insert it again to your computer. This should get the `boot` partition mounted.
+* In the boot partition, create a new empty file called `ssh` (no file extension). This will enable the SSH server later.
+* Create another file in the same place called `wpa_supplicant.conf`. Set the file content according to the following example:
+
+   ```
+   ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+   update_config=1
+   country=DE
+   network={
+      ssid="YOUR_NETWORK_NAME"
+      psk="YOUR_PASSWORD"
+      key_mgmt=WPA-PSK
+   }
+   ```
+   Replace `DE` with your 2-letter ISO code for your country
+   The mentioned ISO code is DE for Germany, US for USA... Complete list can be found [here](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2#Officially_assigned_code_elements).
+
+   Note: This works for WPA-secured wifi networks, which should be the vast majority.
+
+* Save the file
+* Unmount and eject the card, insert it into the Raspy, boot.
+* Find out the IP address of the raspberry. Most Wifi routers have a user interface that lists all devices in the network with the IP address they got assigned.
+* Connect via ssh with username `pi` and password `raspberry`.
+
+Sources
+
+* [how-to-set-up-wifi-on-your-raspberry-pi-without-ethernet](https://howchoo.com/g/ndy1zte2yjn/how-to-set-up-wifi-on-your-raspberry-pi-without-ethernet)
+* [how-to-enable-ssh-on-raspbian-without-a-screen](https://howchoo.com/g/ote0ywmzywj/how-to-enable-ssh-on-raspbian-without-a-screen)
+* [Connect to WiFi in Linux using NMCLI command](https://kifarunix.com/connect-to-wifi-in-linux-using-nmcli-command/)
+
+
+# Configure your Phoniebox on RPi OS
 
 ## Identify and configure your RFID reader
 

@@ -47,10 +47,7 @@ Before you can install the Phoniebox software, you need to prepare your Raspberr
 1. Click `Write`
 1. Wait for the imaging process to be finished (it'll take a few minutes)
 
----
-
-## 3. Initial Boot
-
+### 2.1 Configure Wifi
 You will need a terminal, like PuTTY for Windows or the Terminal for Mac to proceed with the next steps.
 
 1. Open a terminal of your choice
@@ -87,6 +84,10 @@ You will need a terminal, like PuTTY for Windows or the Terminal for Mac to proc
         psk="network-password"
     }
     ```
+
+---
+
+## 3. Initial Boot
 
 1. Eject your SD card and insert it into your Raspberry Pi
 1. Start your Raspberry Pi by attaching a power supply
