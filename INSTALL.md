@@ -69,7 +69,7 @@ Installation steps:
     - if you want to use a preloaded image, choose **Use Custom**
 1. Select your Micro SD card (your card will be formatted)
 1. Open Settings and ...
-    - make sure to use the username 'pi' (other usernames are currently not supported)
+    - **make sure to use the username 'pi' (other usernames are currently not supported)**
     - enable and configure Wifi
     - enable and configure SSH access
     - configure locale settings
