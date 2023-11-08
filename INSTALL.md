@@ -1,4 +1,4 @@
-# <a name="install"></a>Installing Phoniebox
+# Installing Phoniebox<a name="install"></a>
 
 > **:warning: Attention: The Phoniebox software V2.x works with the Raspberry Pi OS *Buster* or *Bullseye*. *Bullseye* sometimes still causes issues for users.**
 
@@ -9,7 +9,7 @@ Once you finished the installation, read the [manual](MANUAL) to add audio files
 
 This project has been tested on Raspberry Pi model 1, 2, 3, 4, and Zero.
 
-## <a name="oneLineInstall"></a>One line install command
+## One line install command<a name="oneLineInstall"></a>
 
 There is a one line script. Copy and paste it into your Pi terminal - if you have your
 

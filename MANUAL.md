@@ -38,7 +38,7 @@ You can later delete these folders with the following command:
 cd /home/pi/RPi-Jukebox-RFID/scripts/helperscripts/; ./DeleteSampleAudiofoldersStreams.sh
 ~~~
 
-## <a name="settings"></a>Changing Phoniebox settings
+## Changing Phoniebox settings<a name="settings"></a>
 
 Changing the behaviour or your Phoniebox can be done in the WebUI under the menu item "Settings". Here is a list of the other available settings.
 
@@ -153,7 +153,7 @@ Used in `rfid_trigger_play.sh`.
 Contains the poweroff command executed when triggering a shutdown (manually via interface or via auto shutdown), by default `sudo poweroff`.
 If you are powering your RPi via the extension board *MoPi2*, you can change the content of `Poweroff_Command` to `sudo mopicli -wsd 1`. This will trigger the *MoPi2* to power off the RPi in the prefered way which finally also turns off the extension board. In general, this option provides a hook for whatever stuff you likes to add before the actual power off, e.g. some LED illumination or daytime dependend shutdown sound.
 
-## <a name="connect"></a>Connecting to the Phoniebox over SSH
+## Connecting to the Phoniebox over SSH<a name="connect"></a>
 
 Many things can be done via the web app. For some things, you might want to connect to the Phoniebox to upload a bunch of files at once or add RFID cards to change the Phoniebox system behaviour. There are two ways to connect to the Phoniebox.
 
@@ -191,7 +191,7 @@ Find out more about how to [connect over SSH from Windows, Mac, Linux or Android
 3. Press enter, and when asked enter and confirm username and password
 4. Manage audio files in the 'phoniebox_audiofile' subfolder
 
-## <a name="registercardswebapp">Registering RFID cards using the web app
+## Registering RFID cards using the web app<a name="registercardswebapp"></a>
 
 Registering a card means: linking the card ID to an action (like: volume up) or a folder (containing audio files or a link to a podcast or live stream). Then, when swiping the card, the audio folder is being played or the action performed. 
 The easiest way to add and edit cards is done using the web app. Let's start with an empty Phoniebox. 
@@ -251,7 +251,7 @@ On the home page you will find a link in the list of audio folders to the card t
 
 ![Add new card ID form](img/Phoniebox_Manual_HomeEditCardLink.png "Add new card ID form")
 
-## <a name="registercardssamba">Registering cards manually (through samba without the web app)
+## Registering cards manually (through samba without the web app)<a name="registercardssamba"></a>
 
 This is how you figure out the ID of a RFID card:
 
@@ -367,7 +367,7 @@ _Replace "[...]" with your setup. The example uses an ext4 USB stick patition. P
 
 See [issue](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/181) for more details.
 
-### <a name="webstreams"></a>Adding webradio station and other online streams
+### Adding webradio station and other online streams<a name="webstreams"></a>
 
 In short:
 
@@ -406,7 +406,7 @@ That's it. Now, if you swipe with the card, the Phoniebox will open the matching
 * if you are playing files with a high quality, they might break off and/or stutter. This is a buffering issue. See [troubleshooting](Troubleshooting-FAQ). 
 * if you add a web stream or URL which is invalid, this might create the audio player to revert to what it played the last time it was launched. If your Phoniebox seems to become erratic, check the URLs in your audio folder.
 
-### <a name="mixwebstreams"></a>Mixing audio files and web streams
+### Mixing audio files and web streams<a name="mixwebstreams"></a>
 
 As described above, the media player will (attempt to) play any content it finds in a folder in alphabetical order. I decided to work with the audio player because it is very robust and really tries to play anything it can. This means it also mixes audio files and web streams.
 
@@ -414,7 +414,7 @@ If you want to create such a mix, simply mix the content inside the audio folder
 
 **Note:** if you add a URL from a live web station to the playlist, the Phoniebox will never get to play the files after this URL - because the live radio never stops.
 
-### <a name="podcasts"></a>Adding podcasts
+### Adding podcasts<a name="podcasts"></a>
 
 The podcast feature allows you to play a podcast on your Phoniebox. The latest episode will be played automaticall. Using the previous and next option on the web app, with RFID cards or GPIO buttons, you can skip to other episodes as you would in any other playlist. The number of episodes the Phoniebox will play depends on the number of episodes listed in the podcast.
 
@@ -426,7 +426,7 @@ In short:
 
 **Good to know:** A podcast is an RSS-feed containing a list of items featuring the special `enclosure` tag. This special tag has the `url` attribute pointing to an audio file on the web. The file ending for a podcast is often `.rss` or `.xml`. 
 
-## <a name="webapp"></a>The Phoniebox Web App
+## The Phoniebox Web App<a name="webapp"></a>
 
 You can control the Phoniebox with your mobile phone, smart TV or through a browser on a computer. On any device connected to the same WiFi home network as your Phoniebox, open the browser and type in the static IP address of your Phoniebox. If you do this on your phone, the web app should something look like this:
 
@@ -468,7 +468,7 @@ Click on *Shutdown* to shutdown the RPi gracefully. While it is perfectly save t
 
 If you use the *Shutdown* option, unplug the RPi power supply after the machine has shut down to save energy.
 
-## <a name="cardcontrol"></a>Phoniebox controls using RFID cards
+## Phoniebox controls using RFID cards<a name="cardcontrol"></a>
 
 You can control the Phoniebox via RFID cards, like *pause*, *stop*, *skip to next track*, *volume up*, *switch off wifi*, *start / stop recording*, and the like. You don't need to use the arcade buttons for these controls. A complete list of things that can be controlled via RFID cards in this file: [rfid_trigger_play.conf.sample](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/settings/rfid_trigger_play.conf.sample). Take a look.
 
@@ -524,5 +524,5 @@ Save the changes and close the editor. The changes takes effect immediately.
 
 **Note:** if you (accidently) assign a command and an audio folder to the same card, the Phoniebox will not play the audio. It will only execute the command.
 
-# <a name="faq"></a>Troubleshooting / FAQ
+# Troubleshooting / FAQ<a name="faq"></a>
 ... moved to a new document: [Troubleshooting-FAQ.md](Troubleshooting-FAQ)

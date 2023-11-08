@@ -1,4 +1,4 @@
-# <a name="faq"></a>Troubleshooting / FAQ
+# Troubleshooting / FAQ<a name="faq"></a>
 
 ## Spotify won’t play, but after scan of library it works
 
@@ -74,7 +74,7 @@ mpc update
 mpc update
 ~~~
 
-## <a name="faqaudioimprovement"></a>I want to improve the onboard audio quality
+## I want to improve the onboard audio quality<a name="faqaudioimprovement"></a>
 
 The Pi onboard audio quality is not the best. If you don't intend to go with an external USB card, these hints might help to improve the quality. Please share your experience in the "issues" section on github. These suggestions might depend on your operating system, so don't just throw them all in the mix :) Here you can find a [good list of audio improvements to try](https://github.com/superjamie/lazyweb/wiki/Raspberry-Pi-3.5mm-Audio-Hiss). What seems to work for many:
 
@@ -95,7 +95,7 @@ It can also later be configured manually with the [setup script](https://github.
 
 If the hotspot is active you can connect to the WiFi with any device and access Phoniebox. The detection if a known network is around is timed to every 5 minutes via a cron job. If you need to adjust this value, login to your Phoniebox via ssh and run `crontab -e` and change it accordingly.
 
-## <a name="changewifisettings"></a>I am moving, how do I get the Phoniebox into my new WiFi network?
+## I am moving, how do I get the Phoniebox into my new WiFi network?<a name="changewifisettings"></a>
 
 You will need to open the Phoniebox and connect it to a monitor. The next question would be: do you need the graphical interface or are you good to go with the command line in the terminal window?
 
@@ -137,7 +137,7 @@ static domain_name_servers=192.168.178.1
 ~~~~
 Save the changes with `Ctrl & O` then `Enter` then `Ctrl & X`.
 
-## <a name="addmultiplewifissids"></a>I want to add another Wi-ssid e.g. at a friend?
+## I want to add another Wi-ssid e.g. at a friend?<a name="addmultiplewifissids"></a>
 To add multiple wifi networks you can simply add and ssid section into dhcpd.conf.
 This can be usefull if you take your phoniebox on a trip to a friend or want to control it on the go by let the phoniebox connect to your mobiles own hotspot.
 
@@ -212,7 +212,7 @@ $ sudo reboot
 * via browser http://phoniebox (be sure to use the http:// - if it didn't work, it could be you land on phoniebox.de ;) )
 * via ssh using phoniebox:22
 
-## <a name="faqAudioNotWorking"></a>Audio is not working
+## Audio is not working<a name="faqAudioNotWorking"></a>
 
 Before you file a ticket on github, please read this section and when you file it, please answer these questions:
 
@@ -270,7 +270,7 @@ Now the audio card for the system is set to 1. Reboot the RPi:
 $ sudo reboot
 ~~~
 
-### <a name="faqAudioChangedSoundcard"></a>Audio worked, then you changed the sound card and it stopped working
+### Audio worked, then you changed the sound card and it stopped working<a name="faqAudioChangedSoundcard"></a>
 
 If you change your sound card, you need to alter the configuration in two parts by adding the iFace name:
 

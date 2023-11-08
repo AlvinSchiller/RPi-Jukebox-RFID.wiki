@@ -114,7 +114,7 @@ static domain_name_servers=192.168.178.1
 Save the changes with `Ctrl & O` then `Enter` then `Ctrl & X`.
 
 
-## <a name="ssh-install"></a>Installation and configuration via SSH / headless installation
+## Installation and configuration via SSH / headless installation<a name="ssh-install"></a>
 **Only needed if not set in the Raspberry Pi Imager settings!**
 
 Setting up the Phoniebox via a SSH connection saves the need for a monitor and a mouse.
@@ -219,7 +219,7 @@ sudo chown pi:pi rfid_trigger_play.conf
 sudo chmod 665 rfid_trigger_play.conf
 ~~~~
 
-## <a name="configAudioIFace"></a>Create settings for audio playout
+## Create settings for audio playout<a name="configAudioIFace"></a>
 
 Creating files for the `settings` folder which contain the short name
 of the amixer iface used and the percentage the volume increase or 
@@ -402,7 +402,7 @@ sudo chown -R pi:www-data /path/to/your/audiofiles
 sudo chmod -R 775 /path/to/your/audiofiles
 ~~~~
 
-## <a name="systemdautostart"></a>Auto-start the Phoniebox
+## Auto-start the Phoniebox<a name="systemdautostart"></a>
 
 This is the final tweak to the configuration: automatically start our Phoniebox software after the RPi has booted and have it listen to RFID cards. The Raspbian OS 9 (stretch) uses systemd to start the components.
 
