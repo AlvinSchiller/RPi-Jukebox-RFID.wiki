@@ -2,23 +2,21 @@
 
 :warning: Attention: The Phoniebox software V2.x works with the Raspberry Pi OS **Buster** or **Bullseye**. **Bullseye** automatically ships with the Raspberry Pi Imager 1.6.2. This newer version sometimes still causes issues for users.  If you still want to use **Buster** it can be [downloaded from their website](https://downloads.raspberrypi.org/raspios_oldstable_lite_armhf/images/raspios_oldstable_lite_armhf-2021-12-02/). To use Buster with RPi Imager, choose the option `Use custom` and install it the normal way.
 
-**Important: Please use the [One line install command](INSTALL#a-default-install-script-for-buster-recommended) below which says "A. Default install script".**
+- [One line install command](#one-line-install-command)
+- [Install Raspberry Pi OS (previously Raspbian) on your RPi](#install-raspberry-pi-os-previously-raspbian-on-your-rpi)
 
-The installation script gets your Phoniebox up and running and **automatically** configures all necessary parts. For manual details on configuration, please check [configuration](CONFIGURE).
-
-Once you finished with the configuration, read the [manual](MANUAL) to add audio files and RFID cards.
+Once you finished the installation, read the [manual](MANUAL) to add audio files and RFID cards.
 
 This project has been tested on Raspberry Pi model 1, 2, 3, 4, and Zero.
 
 ## <a name="oneLineInstall"></a>One line install command
 
-There is the one line script. Copy and paste it into your Pi terminal - if you have your
+There is a one line script. Copy and paste it into your Pi terminal - if you have your
 
-* Raspberry Pi up and running on Buster (any version) or Bullseye (since 2.4.0) and
-* use the default user "pi" with its corresponding group "pi" and home "/home/pi"
+* [Raspberry Pi OS up and running]((#install-raspberry-pi-os-previously-raspbian-on-your-rpi)) and 
 * are connected to the Internet
 
-After successfully running the one line script on Buster Phoniebox is ready to go.
+This script gets your Phoniebox up and running and automatically configures all necessary parts.
 
 ### Raspberry Pi OS (previously Raspbian) Buster/Bullseye
 
@@ -173,187 +171,6 @@ static domain_name_servers=192.168.178.1
 ~~~~
 Save the changes with `Ctrl & O` then `Enter` then `Ctrl & X`.
 
-## Configure your system
-
-### Samba: Share files and folder over your home network 
-
-To make the Phoniebox easy to administer, it is important that you can add new songs and register new RFID cards over your home network. This can be done from any machine. The way to integrate your RPi into your home network is using *Samba*, the standard [Windows interoperability suite for Linux and Unix](https://www.samba.org/).
-
-Open a terminal and install the required packages with this line:
-~~~~
-sudo apt install samba samba-common smbclient
-~~~~
-
-First, let's edit the *Samba* configuration file and define the workgroup the RPi should be part of.
-
-~~~~
-sudo nano /etc/samba/smb.conf
-~~~~
-
-Edit the entries for workgroup and wins support:
-
-~~~~
-workgroup = WORKGROUP
-wins support = yes
-~~~~
-
-If you are already running a windows home network, add the name of the network where I have added `WORKGROUP`. 
-
-Now add the specific folder that we want to be exposed to the home network in the `smb.conf` file.
-
-~~~~
-[phoniebox]
-   comment=Pi Jukebox
-   path=/home/pi/RPi-Jukebox-RFID/shared
-   browseable=Yes
-   writeable=Yes
-   only guest=no
-   create mask=0777
-   directory mask=0777
-   public=no
-   veto files=/._*/.DS_Store/
-~~~~
-
-**Note:** the `path` given in this example works (only) if you are installing the Phoniebox code in the directory `/home/pi/`.
-
-If the audio files are not inside the `shared` folder, you might want to add another section to the config file. Otherwise you can not manage audio files over the samba / windows network. This might look like this - changing the path to your needs:
-
-~~~~
-[phoniebox_audio]
-   comment=Pi Jukebox
-   path=/path/to/audiofolders
-   browseable=Yes
-   writeable=Yes
-   only guest=no
-   create mask=0777
-   directory mask=0777
-   public=no
-   veto files=/._*/.DS_Store/
-~~~~
-
-Finally, add the user `pi` to *Samba*. For simplicity and against better knowledge regarding security, I suggest to stick to the default user and password:
-
-~~~~
-user     : pi
-password : raspberry
-~~~~
-
-Type the following to add the new user:
-
-~~~~
-sudo smbpasswd -a pi
-~~~~
-### Running the web app
-
-There is a second way to control the RFID Phoniebox: through the browser. You can open a browser on your phone or computer and type in the static IP address that we assigned to the RPi earlier. As long as your phone or PC are connected to the same WiFi network that the RPi is connected to, you will see the web app in your browser.
-### File upload via web app: changes in php.ini
-
-The Phoniebox web app allows to upload files through the web app. To do so, php needs to understand that it is allowed to ignore files sizes and maximum size per file and the like. Such restrictions are set in the file `/etc/php/7.0/fpm/php.ini`. What you need to change (or use the sample script in the following step) are these variables - they need to be changed to read like the following:
-
-~~~
-file_uploads = On
-upload_max_filesize = 0
-max_file_uploads = 20
-post_max_size = 0
-~~~
-
-Copy the `php.ini` file to the right place and change the user and access rights:
-
-~~~
-sudo cp /home/pi/RPi-Jukebox-RFID/misc/sampleconfigs/php.ini.stretch-default.sample /etc/php/7.0/fpm/php.ini
-sudo chown root:root /etc/php/7.0/fpm/php.ini
-sudo chmod 644 /etc/php/7.0/fpm/php.ini
-~~~
-
-If you don't want to reboot your Phoniebox, you need to restart `php7.0-fpm` to load the new `php.ini` file.
-
-~~~
-sudo service php7.0-fpm restart
-~~~
-
-### Make a copy of the web app config file
-
-There is a sample config file in the `htdocs` folder which you need to copy to `config.php`.
-This assures that you can make changes to `config.php` which will not be affected by updates
-in the upstream repository.
-
-~~~~
-sudo cp /home/pi/RPi-Jukebox-RFID/htdocs/config.php.sample /home/pi/RPi-Jukebox-RFID/config.php
-~~~~
-
-Make sure the `shared` and `htdocs` folders are accessible by the web server:
-
-~~~~
-sudo chown -R pi:www-data /home/pi/RPi-Jukebox-RFID/shared
-sudo chmod -R 775 /home/pi/RPi-Jukebox-RFID/shared
-sudo chown -R pi:www-data /home/pi/RPi-Jukebox-RFID/htdocs
-sudo chmod -R 775 /home/pi/RPi-Jukebox-RFID/htdocs
-~~~~
-
-If your audiofiles are not in the `shared` folder, you may want to make them accessible by the web server as well:
-~~~~
-sudo chown -R pi:www-data /path/to/your/audiofiles
-sudo chmod -R 775 /path/to/your/audiofiles
-~~~~
-
-## Install MPD, the music player daemon
-
-[Music Player Daemon](https://www.musicpd.org/) (MPD) is a flexible, powerful, server-side application for playing music. Through plugins and libraries it can play a variety of sound files while being controlled by its network protocol. While MPD is running in the background, MPC acts like a player 'on top'. 
-
-You need to change the configuration file.
-~~~
-sudo nano /etc/mpd.conf
-~~~
-
-Find these options and change to the following:
-
-* `music_directory "/home/pi/RPi-Jukebox-RFID/shared/audiofolders"`
-* `playlist_directory "/home/pi/RPi-Jukebox-RFID/playlists"`
-* `user "root"`
-* `auto_update "yes"` (you have to remove the # in front of that line)
-* `auto_update_depth "10"` (remove the # and change the value to 10)
-* `mixer_control "yourAudioIfaceNameHere"` (you need to uncomment this line and change the audio iFace shortname)
-
-**Maybe you need to change the audio iFace ("yourAudioIfaceNameHere") in the config file, too.** By default it uses `PCM` which should work out of the box. If it doesn't, type in terminal:
-
-~~~
-amixer scontrols
-~~~
-
-This should create an output similar to this:
-
-~~~
-Simple mixer control 'Speaker',0
-Simple mixer control 'Mic',0
-Simple mixer control 'Auto Gain Control',0
-~~~
-
-In which case, instead of `PCM` you need to use `Speaker`.
-
-
-Then you need to update `mpc`:
-
-~~~
-mpc update
-~~~
-
-## Using a USB soundcard
-
-In order to use an external USB soundcard instead of the inbuilt audio out, you might need to update your system and tweak a couple of config files, depending on your card. The most comprehensive explanation on why and how, you can find at [adafruit](https://learn.adafruit.com/usb-audio-cards-with-a-raspberry-pi/instructions). 
-
-Using the Jessie distribution, you might be lucky and there is a quick fix setting the [~/.asoundrc](https://raspberrypi.stackexchange.com/questions/39928/unable-to-set-default-input-and-output-audio-device-on-raspberry-jessie) file.
-
-## Reboot your Raspberry Pi
-
-Ok, after all of this, it's about time to reboot your Phoniebox. Make sure you have the static IP address at hand to login over SSH after the reboot.
-
-~~~~
-sudo reboot
-~~~~
-
-# Configure the Phoniebox
-
-Continue with the configuration in the file [`CONFIGURE.md`](CONFIGURE).
 
 # APPENDIX
 

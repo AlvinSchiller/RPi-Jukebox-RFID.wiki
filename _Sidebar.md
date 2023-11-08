@@ -5,8 +5,8 @@
 
 * Setup / Upgrades
     * [Install](INSTALL)
-        * [From scratch incl. hardware](INSTALL-COMPLETE-GUIDE)
-    * [Configure](CONFIGURE)
+        * [Configure (only manual)](CONFIGURE)
+        * [Example incl. hardware](INSTALL-COMPLETE-GUIDE)
     * [Upgrade](Upgrade)
 * **[Manual](MANUAL)**
     * [Read the full Manual](MANUAL)

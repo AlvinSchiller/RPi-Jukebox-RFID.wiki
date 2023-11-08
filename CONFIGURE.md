@@ -1,6 +1,6 @@
-# Configure your Phoniebox on RPi Stretch and Buster
+# Configure your Phoniebox on RPi OS
 
-*Written for an tested on Raspbian GNU/Linux 9.4 (stretch) Kernel version: 4.14*
+> **Important: Please prefer to use the [One line install command](INSTALL#a-default-install-script-for-buster-recommended) for installation, which will configure Phoniebox automatically**
 
 This is the second step. Make sure to go through the [installation](INSTALL) first.
 
@@ -8,7 +8,7 @@ Once you finished with the configuration, read the [manual](MANUAL) to add audio
 
 ## Identify and configure your RFID reader
 
-**MUST READ: if you encounter problems, please read this page in the wiki: [RFID Reader Special](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/RFID-Reader-Special)**
+**MUST READ: if you encounter problems, please read this page in the wiki: [RFID Reader Special](RFID-Reader-Special)**
 
 The RFID reader is connected to your RPi via USB. As you plug it in, it should have made a 'beep'. And each time you swipe a keyring or card across the card reader, it should also make a 'beep'.
 
@@ -29,7 +29,7 @@ In my case, this will list the Barcode Reader and show that the system can inter
 lrwxrwxrwx 1 root root   9 Apr 30 09:55 usb-Sycreader_USB_Reader_08FF20150112-event-kbd -> ../event1
 ~~~
 
-## Register your USB device for the Phoniebox
+### Register your USB device for the Phoniebox
 
 Now we know a lot about the RFID reader attached to our RPi. In order to use it as a controller for our Phoniebox, the software needs to know which device to listen to.
 
@@ -57,7 +57,7 @@ cat deviceName.txt
 
 Now your Phoniebox knows which device to listen to when you are swiping your cards or keyrings.
 
-## Copy the RFID chip configuration file
+### Copy the RFID chip configuration file
 
 Inside the directory `/home/pi/RPi-Jukebox-RFID/settings/` you find the file `rfid_trigger_play.conf.sample` You need to make a copy of this files, to avoid overwriting changes if the content might change in the git repo.
 
@@ -90,6 +90,170 @@ echo "3" > /home/pi/RPi-Jukebox-RFID/settings/Audio_Volume_Change_Step
 echo "100" > /home/pi/RPi-Jukebox-RFID/settings/Max_Volume_Limit
 echo "0" > /home/pi/RPi-Jukebox-RFID/settings/Idle_Time_Before_Shutdown
 ~~~
+
+## Install MPD, the music player daemon
+
+[Music Player Daemon](https://www.musicpd.org/) (MPD) is a flexible, powerful, server-side application for playing music. Through plugins and libraries it can play a variety of sound files while being controlled by its network protocol. While MPD is running in the background, MPC acts like a player 'on top'. 
+
+You need to change the configuration file.
+~~~
+sudo nano /etc/mpd.conf
+~~~
+
+Find these options and change to the following:
+
+* `music_directory "/home/pi/RPi-Jukebox-RFID/shared/audiofolders"`
+* `playlist_directory "/home/pi/RPi-Jukebox-RFID/playlists"`
+* `user "root"`
+* `auto_update "yes"` (you have to remove the # in front of that line)
+* `auto_update_depth "10"` (remove the # and change the value to 10)
+* `mixer_control "yourAudioIfaceNameHere"` (you need to uncomment this line and change the audio iFace shortname)
+
+**Maybe you need to change the audio iFace ("yourAudioIfaceNameHere") in the config file, too.** By default it uses `PCM` which should work out of the box. If it doesn't, type in terminal:
+
+~~~
+amixer scontrols
+~~~
+
+This should create an output similar to this:
+
+~~~
+Simple mixer control 'Speaker',0
+Simple mixer control 'Mic',0
+Simple mixer control 'Auto Gain Control',0
+~~~
+
+In which case, instead of `PCM` you need to use `Speaker`.
+
+
+Then you need to update `mpc`:
+
+~~~
+mpc update
+~~~
+
+## Samba: Share files and folder over your home network 
+
+To make the Phoniebox easy to administer, it is important that you can add new songs and register new RFID cards over your home network. This can be done from any machine. The way to integrate your RPi into your home network is using *Samba*, the standard [Windows interoperability suite for Linux and Unix](https://www.samba.org/).
+
+Open a terminal and install the required packages with this line:
+~~~~
+sudo apt install samba samba-common smbclient
+~~~~
+
+First, let's edit the *Samba* configuration file and define the workgroup the RPi should be part of.
+
+~~~~
+sudo nano /etc/samba/smb.conf
+~~~~
+
+Edit the entries for workgroup and wins support:
+
+~~~~
+workgroup = WORKGROUP
+wins support = yes
+~~~~
+
+If you are already running a windows home network, add the name of the network where I have added `WORKGROUP`. 
+
+Now add the specific folder that we want to be exposed to the home network in the `smb.conf` file.
+
+~~~~
+[phoniebox]
+   comment=Pi Jukebox
+   path=/home/pi/RPi-Jukebox-RFID/shared
+   browseable=Yes
+   writeable=Yes
+   only guest=no
+   create mask=0777
+   directory mask=0777
+   public=no
+   veto files=/._*/.DS_Store/
+~~~~
+
+**Note:** the `path` given in this example works (only) if you are installing the Phoniebox code in the directory `/home/pi/`.
+
+If the audio files are not inside the `shared` folder, you might want to add another section to the config file. Otherwise you can not manage audio files over the samba / windows network. This might look like this - changing the path to your needs:
+
+~~~~
+[phoniebox_audio]
+   comment=Pi Jukebox
+   path=/path/to/audiofolders
+   browseable=Yes
+   writeable=Yes
+   only guest=no
+   create mask=0777
+   directory mask=0777
+   public=no
+   veto files=/._*/.DS_Store/
+~~~~
+
+Finally, add the user `pi` to *Samba*. For simplicity and against better knowledge regarding security, I suggest to stick to the default user and password:
+
+~~~~
+user     : pi
+password : raspberry
+~~~~
+
+Type the following to add the new user:
+
+~~~~
+sudo smbpasswd -a pi
+~~~~
+
+## Running the web app
+
+There is a second way to control the RFID Phoniebox: through the browser. You can open a browser on your phone or computer and type in the static IP address that we assigned to the RPi earlier. As long as your phone or PC are connected to the same WiFi network that the RPi is connected to, you will see the web app in your browser.
+
+### File upload via web app: changes in php.ini
+
+The Phoniebox web app allows to upload files through the web app. To do so, php needs to understand that it is allowed to ignore files sizes and maximum size per file and the like. Such restrictions are set in the file `/etc/php/7.0/fpm/php.ini`. What you need to change (or use the sample script in the following step) are these variables - they need to be changed to read like the following:
+
+~~~
+file_uploads = On
+upload_max_filesize = 0
+max_file_uploads = 20
+post_max_size = 0
+~~~
+
+Copy the `php.ini` file to the right place and change the user and access rights:
+
+~~~
+sudo cp /home/pi/RPi-Jukebox-RFID/misc/sampleconfigs/php.ini.stretch-default.sample /etc/php/7.0/fpm/php.ini
+sudo chown root:root /etc/php/7.0/fpm/php.ini
+sudo chmod 644 /etc/php/7.0/fpm/php.ini
+~~~
+
+If you don't want to reboot your Phoniebox, you need to restart `php7.0-fpm` to load the new `php.ini` file.
+
+~~~
+sudo service php7.0-fpm restart
+~~~
+
+### Make a copy of the web app config file
+
+There is a sample config file in the `htdocs` folder which you need to copy to `config.php`.
+This assures that you can make changes to `config.php` which will not be affected by updates
+in the upstream repository.
+
+~~~~
+sudo cp /home/pi/RPi-Jukebox-RFID/htdocs/config.php.sample /home/pi/RPi-Jukebox-RFID/config.php
+~~~~
+
+Make sure the `shared` and `htdocs` folders are accessible by the web server:
+
+~~~~
+sudo chown -R pi:www-data /home/pi/RPi-Jukebox-RFID/shared
+sudo chmod -R 775 /home/pi/RPi-Jukebox-RFID/shared
+sudo chown -R pi:www-data /home/pi/RPi-Jukebox-RFID/htdocs
+sudo chmod -R 775 /home/pi/RPi-Jukebox-RFID/htdocs
+~~~~
+
+If your audiofiles are not in the `shared` folder, you may want to make them accessible by the web server as well:
+~~~~
+sudo chown -R pi:www-data /path/to/your/audiofiles
+sudo chmod -R 775 /path/to/your/audiofiles
+~~~~
 
 ## <a name="systemdautostart"></a>Auto-start the Phoniebox
 
@@ -156,6 +320,15 @@ cp /home/pi/RPi-Jukebox-RFID/misc/sampleconfigs/startupsound.mp3.sample /home/pi
 cp /home/pi/RPi-Jukebox-RFID/misc/sampleconfigs/shutdownsound.mp3.sample /home/pi/RPi-Jukebox-RFID/shared/shutdownsound.mp3
 ```
 
+## Reboot your Raspberry Pi
+
+Ok, after all of this, it's about time to reboot your Phoniebox. Make sure you have the static IP address at hand to login over SSH after the reboot.
+
+~~~~
+sudo reboot
+~~~~
+
+
 # Connecting the hardware
 
 Once the software is all in place, make sure the hardware is connected correctly.
@@ -167,10 +340,16 @@ Once the software is all in place, make sure the hardware is connected correctly
     * External soundcard (optional)
 3. Connect the speakers with the 3.5mm jack to the soundcard (either the built in one from the RPi or the external one attached to the RPi over USB).
 
-# Push buttons (GPIO) for volume control and the like
+## Using a USB soundcard
+
+In order to use an external USB soundcard instead of the inbuilt audio out, you might need to update your system and tweak a couple of config files, depending on your card. The most comprehensive explanation on why and how, you can find at [adafruit](https://learn.adafruit.com/usb-audio-cards-with-a-raspberry-pi/instructions). 
+
+Using the Jessie distribution, you might be lucky and there is a quick fix setting the [~/.asoundrc](https://raspberrypi.stackexchange.com/questions/39928/unable-to-set-default-input-and-output-audio-device-on-raspberry-jessie) file.
+
+## Push buttons (GPIO) for volume control and the like
 
 Adding control buttons for volume, skipping tracks, pause, play, read the [GPIO buttons installation guide](Using-GPIO-hardware-buttons).
 
 # Phoniebox manual
 
-Now the installation and configuration are complete. Time to read the manual of the Phoniebox to add songs, web streams, register new cards and so on. Read the [`MANUAL.md`](MANUAL).
+Now the installation and configuration are complete. Time to read the manual of the Phoniebox to add songs, web streams, register new cards and so on. Read the [Manual](MANUAL).
