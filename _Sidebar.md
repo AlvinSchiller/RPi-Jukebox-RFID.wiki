@@ -4,7 +4,7 @@
 # Installation
 
 * Setup / Upgrades
-    * [Install](INSTALL-stretch)
+    * [Install](INSTALL)
     * [(Manual) Configure](CONFIGURE-stretch)
     * [Upgrade](Upgrade)
 * **[Manual](MANUAL)**

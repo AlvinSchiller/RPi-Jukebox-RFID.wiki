@@ -2,7 +2,7 @@
 
 *Written for an tested on Raspbian GNU/Linux 9.4 (stretch) Kernel version: 4.14*
 
-This is the second step. Make sure to go through the [installation](INSTALL-stretch) first.
+This is the second step. Make sure to go through the [installation](INSTALL) first.
 
 Once you finished with the configuration, read the [manual](MANUAL) to add audio files and RFID cards.
 

@@ -31,7 +31,7 @@ If you want to integrate Spotify:
 
 ## Installation
 
-Your best start will be to start a FRESH INSTALLATION, please read [more here](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL-stretch#one-line-install-command).
+Your best start will be to start a FRESH INSTALLATION, please read [more here](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL#one-line-install-command).
 
 The one-line-install should detect an existing installation and ask you if you want to keep the content.
 Please create a backup upfront, just to be sure :simple_smile:

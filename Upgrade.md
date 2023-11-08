@@ -7,7 +7,7 @@ The latest code base requires the Pi OS `buster`.
 
 ## Upgrade if you run on `buster`
 
-The best way to upgrade would be running the [one-line-install script](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL-stretch#one-line-install-command).
+The best way to upgrade would be running the [one-line-install script](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL#one-line-install-command).
 
 If you run the script on top of an existing installation, the installer will detect the existing installation and ask you what to do (use audio files, use RFID configs, etc.). See below for details.
 
@@ -20,7 +20,7 @@ If you plan to upgrade...
 2. Then [install a fresh `buster` system on a SD-Card](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 3. Copy your backup to the new SD-Card, so that you have the same location as before:
     * `/home/pi/RPi-Jukebox-RFID`
-4. Run the [one-line-install script](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL-stretch#one-line-install-command)
+4. Run the [one-line-install script](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL#one-line-install-command)
     * The script will detect your Phoniebox folder (which is why it is important that it's in the same location!)
 
 ## How the install script reacts with an existing installation
