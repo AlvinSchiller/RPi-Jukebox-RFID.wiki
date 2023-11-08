@@ -5,7 +5,7 @@ If you like Phoniebox, consider: [buy me a coffee or PayPal](https://github.com/
 <hr>
 
 * Code: [https://github.com/MiczFlor/RPi-Jukebox-RFID](https://github.com/MiczFlor/RPi-Jukebox-RFID)
-* Phoniebox home page: [English](http://phoniebox.de/index.php?l=en) | [Deutsch](http://phoniebox.de/)
+* Phoniebox home page: [English](https://phoniebox.de/index-en.html) | [Deutsch](http://phoniebox.de/)
 
 <hr>
 
