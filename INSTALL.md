@@ -5,8 +5,6 @@
 - [One line install command](#one-line-install-command)
 - [Install Raspberry Pi OS (previously Raspbian) on your RPi](#install-raspberry-pi-os-previously-raspbian-on-your-rpi)
 
-Once you finished the installation, read the [manual](MANUAL) to add audio files and RFID cards.
-
 This project has been tested on Raspberry Pi model 1, 2, 3, 4, and Zero.
 
 ## One line install command<a name="oneLineInstall"></a>
@@ -17,6 +15,7 @@ There is a one line script. Copy and paste it into your Pi terminal - if you hav
 * are connected to the Internet
 
 This script gets your Phoniebox up and running and automatically configures all necessary parts.
+Once you finished the installation, read the [manual](MANUAL) to add audio files and RFID cards.
 
 ### A. Default install script (recommended)
 
