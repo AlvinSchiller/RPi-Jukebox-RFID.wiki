@@ -14,15 +14,15 @@ This project has been tested on Raspberry Pi model 1, 2, 3, 4, and Zero.
 
 There is the one line script. Copy and paste it into your Pi terminal - if you have your
 
-* Raspberry Pi up and running on Buster and
+* Raspberry Pi up and running on Buster (any version) or Bullseye (since 2.4.0) and
 * use the default user "pi" with its corresponding group "pi" and home "/home/pi"
 * are connected to the Internet
 
 After successfully running the one line script on Buster Phoniebox is ready to go.
 
-### Raspberry Pi OS (previously Raspbian) Buster
+### Raspberry Pi OS (previously Raspbian) Buster/Bullseye
 
-#### A. Default install script for Buster (recommended)
+#### A. Default install script (recommended)
 
 :warning: 
 Spotify has [disabled access to libspotify on May 16, 2022](https://developer.spotify.com/community/news/2022/04/12/libspotify-sunset/).
@@ -44,7 +44,7 @@ The one line install command contains five separate commands linked up by replac
 * `chmod +x buster-install-default.sh` - make the script executable
 * `./buster-install-default.sh` - run the script
 
-#### B. Developer install script for Buster
+#### B. Developer install script
 
 For latest updates, try the version in the `develop` branch. **Attention:** it’s likely that things on develop are broken or have to be changed by yourself.
 
