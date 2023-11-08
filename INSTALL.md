@@ -4,7 +4,7 @@
 
 **Important: Please use the [One line install command](INSTALL#a-default-install-script-for-buster-recommended) below which says "A. Default install script".**
 
-The installation script gets your Phoniebox up and running and **automatically** configures all necessary parts. For manual details on configuration, please check [configuration](CONFIGURE-stretch).
+The installation script gets your Phoniebox up and running and **automatically** configures all necessary parts. For manual details on configuration, please check [configuration](CONFIGURE).
 
 Once you finished with the configuration, read the [manual](MANUAL) to add audio files and RFID cards.
 
@@ -353,7 +353,7 @@ sudo reboot
 
 # Configure the Phoniebox
 
-Continue with the configuration in the file [`CONFIGURE-stretch.md`](CONFIGURE-stretch).
+Continue with the configuration in the file [`CONFIGURE.md`](CONFIGURE).
 
 # APPENDIX
 

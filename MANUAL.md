@@ -1,7 +1,7 @@
 # Phoniebox Manual
 
 Before you can run the Phoniebox, you need to have it installed and configured.
-Make sure to go through the [installation](INSTALL) and [configuration](CONFIGURE-stretch) first.
+Make sure to go through the [installation](INSTALL) and [configuration](CONFIGURE) first.
 
 In this manual you will learn:
 

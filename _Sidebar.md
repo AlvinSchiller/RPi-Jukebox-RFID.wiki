@@ -5,7 +5,7 @@
 
 * Setup / Upgrades
     * [Install](INSTALL)
-    * [(Manual) Configure](CONFIGURE-stretch)
+    * [(Manual) Configure](CONFIGURE)
     * [Upgrade](Upgrade)
 * **[Manual](MANUAL)**
     * [Read the full Manual](MANUAL)
