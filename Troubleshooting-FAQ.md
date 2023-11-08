@@ -395,9 +395,9 @@ Run this script every minute by adding the following line via crontab:
 
 ## The RFID Reader doesn't seem to work
 
-There could be many reasons why the RFID Reader is not working reliably or behaves strangely. This could be due to a weak power supply or an insuficient power bank. Worth trying out before you try anything else.
+There could be many reasons why the RFID Reader is not working reliably or behaves strangely. This could be due to a weak power supply or an insuficient power bank. Or not connecting all pins if you use a non-USB reader. Worth trying out before you try anything else.
 
-If you used the install script, you might have forgotten to register your RFID card reader. See the section *Register your USB device for the Phoniebox* inside [CONFIGURE.md](CONFIGURE).
+If you used the install script, you might have forgotten to register your RFID card reader. See [Identify and configure your RFID reader](CONFIGURE#identify-and-configure-your-rfid-reader).
 
 ## How can I disable the beeping noixe of the RFID Reader?
 
