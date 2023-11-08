@@ -188,7 +188,7 @@ Save the changes with `Ctrl & O` then `Enter` then `Ctrl & X`.
 Some words to security and costs:
 
 **Mobile Hotspot use:**
-Be aware your PI is using your perhaps expensive 3G data plan (e.g. in foreign country) so perhaps deactivate mobile data prior to letting PI connect.
+Be aware your PI is using your perhaps expensive data plan (e.g. in foreign country) so perhaps deactivate mobile data prior to letting PI connect.
 
 **Hotel use / Hotspot use:**
 Be aware that everyone on that wifi can connect to your Pi and could at least control mpc and upload files.

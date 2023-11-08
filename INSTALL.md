@@ -59,8 +59,7 @@ cd; rm buster-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Juk
 There are a number of operating systems to chose from on the [official RPi download page](https://www.raspberrypi.org/software/operating-systems/).
 
 Currently we recommend to use the latest [**legacy**](https://www.raspberrypi.org/software/operating-systems/#raspberry-pi-os-legacy) release image.
-- The **32-bit** Version is essential. 64-bit is not supported.
-- Use the 'lite'-Version if you want to have a headless installation and configuration via ssh.
+- Use the 'lite'-Version if you don't need a Desktop UI and want to make configuration via ssh.
 
 Installation steps:
 1. Connect your Micro SD card (through a card reader) to your computer
