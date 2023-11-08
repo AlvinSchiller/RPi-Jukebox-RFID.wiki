@@ -2,7 +2,7 @@
 
 :warning: Attention: The Phoniebox software V2.x works with the Raspberry Pi OS **Buster** or **Bullseye**. **Bullseye** automatically ships with the Raspberry Pi Imager 1.6.2. This newer version sometimes still causes issues for users.  If you still want to use **Buster** it can be [downloaded from their website](https://downloads.raspberrypi.org/raspios_oldstable_lite_armhf/images/raspios_oldstable_lite_armhf-2021-12-02/). To use Buster with RPi Imager, choose the option `Use custom` and install it the normal way.
 
-**Important: Please use the [One line install command](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL#a-default-install-script-for-buster-recommended) below which says "A. Default install script".**
+**Important: Please use the [One line install command](INSTALL#a-default-install-script-for-buster-recommended) below which says "A. Default install script".**
 
 The installation script gets your Phoniebox up and running and **automatically** configures all necessary parts. For manual details on configuration, please check [configuration](CONFIGURE-stretch).
 
