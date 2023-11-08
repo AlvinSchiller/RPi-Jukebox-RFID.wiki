@@ -1,6 +1,11 @@
 # Installing Phoniebox<a name="install"></a>
 
-> **:warning: Attention: The Phoniebox software V2.x works with the Raspberry Pi OS *Buster* or *Bullseye*. *Bullseye* sometimes still causes issues for users.**
+> [!WARNING] 
+> **The Phoniebox software V2.x currently does not support Raspberry Pi OS *Bookworm*!**
+
+> [!IMPORTANT] 
+> The Phoniebox software V2.x wiki pages have been mostly created for buster or earlier. As this should not be a problem in general, some instructions may not work out of the box on newer Raspberry Pi OS versions.
+> If you encounter problems please head to the [issue](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues) or [discussion](https://github.com/MiczFlor/RPi-Jukebox-RFID/discussions) section.
 
 - [One line install command](#one-line-install-command)
 - [Install Raspberry Pi OS (previously Raspbian) on your RPi](#install-raspberry-pi-os-previously-raspbian-on-your-rpi)
