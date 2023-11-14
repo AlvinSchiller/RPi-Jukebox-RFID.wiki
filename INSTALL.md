@@ -62,18 +62,30 @@ Currently we recommend to use the latest [**legacy**](https://www.raspberrypi.or
 - Use the 'lite'-Version if you don't need a Desktop UI and want to make configuration via ssh.
 
 Installation steps:
-1. Connect your Micro SD card (through a card reader) to your computer
-1. [Download](https://www.raspberrypi.org/software/) the [Raspberry Pi Imager](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/) and open it
-1. Select **Raspberry Pi OS** to use the latest release in the desktop version
-    - if you want to use another release or version, choose **Raspberry Pi OS (other)**
-    - if you want to use a preloaded image, choose **Use Custom**
+1. Connect a Micro SD card to your computer (preferable an SD card with high read throughput)
+1. Download the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and run it
+1. Click on "Choose Device" and select "No filtering"
+1. Click on "Choose OS" and select "Raspberry Pi OS (other)"
+	* Select **Raspberry Pi OS (Legacy) Lite** (prefered for Phoniebox)
+		* if you need a desktop environment, select the non lite version 
+	* if you want to use a preloaded image, go back and choose **Use Custom**
 1. Select your Micro SD card (your card will be formatted)
-1. Open Settings and ...
-    - **make sure to use the username 'pi' (other usernames are currently not supported)**
-    - enable and configure Wifi
-    - enable and configure SSH access
-    - configure locale settings
+1. After you click `Next`, a prompt will ask you if you like to customize the OS settings
+   * Click `Edit Settings` and configure
+     * At the `General` tab
+       * Provide a hostname.
+       * Username currently MUST be `pi`. Other usernames are currently not supported.
+       * User Password
+       * Wifi
+       * locale settings
+     * At the `Services` tab.
+       * Enable SSH with "Use password authentication"
+     * At the `Options` tab.
+       * Disable "Telemetrie" if you like
+     * Click `Save`
+   * Click `Yes` to use Settings
 1. Click `Write`
+1. Confirm the next warning about erasing the SD card with `Yes`
 1. Wait for the imaging process to be finished (it'll take a few minutes)
 
 Plug the SD into your Pi and optionally connect keyboard, monitor and mouse. And fire it up.
