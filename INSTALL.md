@@ -33,7 +33,7 @@ The problem is not our code but the cut off by Spotify.
 For more information, read the [Spotify-FAQ](Spotify-FAQ).
 
 ~~~
-cd; rm buster-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/master/scripts/installscripts/buster-install-default.sh; chmod +x buster-install-default.sh; ./buster-install-default.sh
+cd; rm install-jukebox.sh; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/master/scripts/installscripts/install-jukebox.sh; chmod +x install-jukebox.sh; ./install-jukebox.sh
 ~~~
 
 Having said this, you might learn a bit more about your Raspberry Pi to walk through the installation process step by step, like this:
@@ -41,10 +41,10 @@ Having said this, you might learn a bit more about your Raspberry Pi to walk thr
 The one line install command contains five separate commands linked up by replacing the *end of line* with `;`. The commands do the following:
 
 * `cd` - move to the home directory
-* `rm buster-install-*` - remove previously downloaded versions of the install script
+* `rm install-jukebox.sh` - remove previously downloaded versions of the install script
 * `wget https://raw.githubusercont...` - download the actual install script from github
-* `chmod +x buster-install-default.sh` - make the script executable
-* `./buster-install-default.sh` - run the script
+* `chmod +x install-jukebox.sh` - make the script executable
+* `./install-jukebox.sh` - run the script
 
 ### B. Developer install script
 

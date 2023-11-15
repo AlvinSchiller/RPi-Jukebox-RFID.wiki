@@ -194,7 +194,7 @@ If you want to install the **Spotify+ version**, [read this first](https://githu
 Run the following command in your SSH terminal and follow the instructions
 
 ```bash
-cd; rm buster-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/master/scripts/installscripts/buster-install-default.sh; chmod +x buster-install-default.sh; ./buster-install-default.sh
+cd; rm install-jukebox.sh; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/master/scripts/installscripts/install-jukebox.sh; chmod +x install-jukebox.sh; ./install-jukebox.sh
 ```
 
 1. `Yes` to `Continue interactive installation`
