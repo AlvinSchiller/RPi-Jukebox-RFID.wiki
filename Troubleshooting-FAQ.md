@@ -340,6 +340,7 @@ Jump to the section which covers [changes after changing the audio card](#faqAud
 ## Volume is generally too loud
 Issue found with Raspberry Pi 4 and HiFiBerry MiniAmp: Audio output is very loud despite low volumes (1..5%) set in Phoniebox can be solved on command line:
 1. Run `$ alsamixer`
+a. If "device does not have any controls" appears while the soundcard is correct, exit alsamixer and run `$ sudo raspi-config` and via "System Options" -> "S2 Audio" select the soundcard. Then re-run alsamixer.
 2. Set volume to maybe 40% using arrow keys (up and down)
 3. Close using CTRL+C
 4. Store setting permanently using `$ sudo alsactl store`
