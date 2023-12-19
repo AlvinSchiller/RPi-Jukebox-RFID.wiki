@@ -199,7 +199,7 @@ cd; rm install-jukebox.sh; wget https://raw.githubusercontent.com/MiczFlor/RPi-J
 
 1. `Yes` to `Continue interactive installation`
 1. `No` to the `Wifi Setting step` - it's already set!
-1. No to "Use Headphone as iFace?" in `CONFIGURE AUDIO INTERFACE (iFace)`- use `Speaker` 
+1. `No` to "Use Headphone as iFace?" in `CONFIGURE AUDIO INTERFACE (iFace)`- use `Speaker` 
 1. Setup Spotify (optional)
     1. You need to generate your personal Spotify client ID and secret
     1. Visit the [Mopidy Spotify Authentication Page](https://mopidy.com/ext/spotify/#authentication)
