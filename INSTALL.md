@@ -1,14 +1,8 @@
 # Installing Phoniebox<a name="install"></a>
 
-> [!WARNING] 
-> **The Phoniebox software V2.x currently does not support Raspberry Pi OS *Bookworm*!**
-
 > [!IMPORTANT] 
 > The Phoniebox software V2.x wiki pages have been mostly created for buster or earlier. As this should not be a problem in general, some instructions may not work out of the box on newer Raspberry Pi OS versions.
 > If you encounter problems please head to the [issue](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues) or [discussion](https://github.com/MiczFlor/RPi-Jukebox-RFID/discussions) section.
-
-> [!IMPORTANT] 
-> At least the PhonieBox v2.x is relying that your username is set to the standard (`pi`). It is recommended to stick to that. Otherwise the installation of the PhonieBox software or some modules will fail.
 
 - [One line install command](#one-line-install-command)
 - [Install Raspberry Pi OS (previously Raspbian) on your RPi](#install-raspberry-pi-os-previously-raspbian-on-your-rpi)
@@ -36,7 +30,7 @@ The problem is not our code but the cut off by Spotify.
 For more information, read the [Spotify-FAQ](Spotify-FAQ).
 
 ~~~
-cd; rm buster-install-*; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/master/scripts/installscripts/buster-install-default.sh; chmod +x buster-install-default.sh; ./buster-install-default.sh
+cd; rm install-jukebox.sh; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/master/scripts/installscripts/install-jukebox.sh; chmod +x install-jukebox.sh; ./install-jukebox.sh
 ~~~
 
 Having said this, you might learn a bit more about your Raspberry Pi to walk through the installation process step by step, like this:
@@ -44,10 +38,10 @@ Having said this, you might learn a bit more about your Raspberry Pi to walk thr
 The one line install command contains five separate commands linked up by replacing the *end of line* with `;`. The commands do the following:
 
 * `cd` - move to the home directory
-* `rm buster-install-*` - remove previously downloaded versions of the install script
+* `rm install-jukebox.sh` - remove previously downloaded versions of the install script
 * `wget https://raw.githubusercont...` - download the actual install script from github
-* `chmod +x buster-install-default.sh` - make the script executable
-* `./buster-install-default.sh` - run the script
+* `chmod +x install-jukebox.sh` - make the script executable
+* `./install-jukebox.sh` - run the script
 
 ### B. Developer install script
 
@@ -77,7 +71,7 @@ Installation steps:
    * Click `Edit Settings` and configure
      * At the `General` tab
        * Provide a hostname.
-       * Username currently MUST be `pi`. Other usernames are currently not supported.
+       * ⚠️ Username MUST be `pi`. Other usernames are not supported.
        * User Password
        * Wifi
        * locale settings
