@@ -11,7 +11,9 @@ Connecting your Raspberry Pi Phoniebox to Bluetooth speakers or headsets:
   * Phoniebox 1.1.7 *Classic* - without Spotify
 
 Make an update and install the required software:
-
+> [!NOTE]
+> The package `bluealsa` isn't available anymore since bullseye.
+> For bookworm you can use `bluez-alsa-utils` instead.
 ~~~
 sudo apt update && sudo apt upgrade
 sudo apt install bluealsa
