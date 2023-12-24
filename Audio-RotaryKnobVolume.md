@@ -41,8 +41,8 @@ Once you've got the hardware done, start the configuration:
 You need to edit `settings/gpio_buttons.ini`.
 
 Example configurations for rotary encoder can be found at:
-*  https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/develop/components/gpio_control/example_configs/gpio_setting_rotary_vol_prevnext.ini
-* https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/develop/components/gpio_control/example_configs/gpio_settings_rotary_and_led.ini
+*  https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/components/gpio_control/example_configs/gpio_setting_rotary_vol_prevnext.ini
+* https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/components/gpio_control/example_configs/gpio_settings_rotary_and_led.ini
 
 After editing the config file, restart the service:
 `sudo systemctl restart phoniebox-gpio-control`

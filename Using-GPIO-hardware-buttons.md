@@ -54,7 +54,7 @@ Please follow the instructions there to configure your GPIO devices.
 3. Then restarting the service with `sudo systemctl restart phoniebox-gpio-control` will activate the new settings.
 
 You can find more examples here:
-https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/develop/components/gpio_control/example_configs
+https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/master/components/gpio_control/example_configs
 
 ### Which pins to use
 

@@ -1,4 +1,4 @@
-**IMPORTANT NOTE: This section needs rework. Documentation is inconsistent with [gpio_control](https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/develop/components/gpio_control).**
+**IMPORTANT NOTE: This section needs rework. Documentation is inconsistent with [gpio_control](https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/master/components/gpio_control).**
 
 # Phoniebox status (on or off) is indicated by an led
 _Note Before we start_: Let's remember a Phoniebox rule: Just plug and play using USB, no soldering iron needed.
@@ -13,7 +13,7 @@ Before starting, please read the functionality that this LED will provide:
 
 # Configuring status LED
 
-Follow the [gpio control configuration](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-buttons#use-gpio-in-phoniebox) and add the `[StatusLED]` section of the [sample LED configuration file](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/develop/components/gpio_control/example_configs/gpio_settings_status_led.ini) to your GPIO configuration file.
+Follow the [gpio control configuration](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-buttons#use-gpio-in-phoniebox) and add the `[StatusLED]` section of the [sample LED configuration file](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/components/gpio_control/example_configs/gpio_settings_status_led.ini) to your GPIO configuration file.
 Change the GPIO number if needed.
 
 # Connecting the Status led

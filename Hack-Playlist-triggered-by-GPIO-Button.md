@@ -1,4 +1,4 @@
-> **Attention:** this Howto is outdated and needs to be adapted to the current [GPIO control](https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/develop/components/gpio_control) implementation. See also https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/1221 and https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/1268
+> **Attention:** this Howto is outdated and needs to be adapted to the current [GPIO control](https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/master/components/gpio_control) implementation. See also https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/1221 and https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/1268
 
 You can assign playlists to individual GPIO buttons. In simple words: a function is assigned to a button. And the function calls the script `rfid_trigger_play.sh` with a specific card ID (which is set in the code, i.e. hard coded).
 

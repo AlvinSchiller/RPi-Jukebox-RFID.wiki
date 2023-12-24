@@ -91,7 +91,7 @@ The default values during installation will be:
 - WiFi Country Code: "DE"
 - IP adress: "10.0.0.5"
 
-It can also later be configured manually with the [setup script](https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/develop/scripts/helperscripts#setup_autohotspotsh).
+It can also later be configured manually with the [setup script](https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/master/scripts/helperscripts#setup_autohotspotsh).
 
 If the hotspot is active you can connect to the WiFi with any device and access Phoniebox. The detection if a known network is around is timed to every 5 minutes via a cron job. If you need to adjust this value, login to your Phoniebox via ssh and run `crontab -e` and change it accordingly.
 

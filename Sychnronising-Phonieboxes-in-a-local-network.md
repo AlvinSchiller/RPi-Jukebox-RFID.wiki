@@ -6,7 +6,7 @@ It was inspired by Splitti's post and also is this manual, although the implemen
 
 
 To synchronise one to many Phonieboxes from a host in the local network (like a NAS, Main Phoniebox, etc) the component "synchronisation/sync-shared" can be used.
-Please check [sync-shared README](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/develop/components/synchronisation/sync-shared/README.md) for installation and configuration.
+Please check [sync-shared README](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/components/synchronisation/sync-shared/README.md) for installation and configuration.
 
 
 ## Accessing the host from the Phoniebox

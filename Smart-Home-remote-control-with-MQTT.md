@@ -1,7 +1,7 @@
 
 # Smart home integration using MQTT protocol
 
-See also https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/develop/components/smart-home-automation/MQTT-protocol
+See also https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/master/components/smart-home-automation/MQTT-protocol
 
 This module will integrate Phoniebox into a Smart Home environment and make it remotely controllable. It can be read out and controlled through MQTT which is widely supported in Smart Home environments. Several clients can connect to a MQTT server and exchange messages there just like in a chat room. Every MQTT client will publish messages and will also listen for messages. To make your Smart Home tool of choice talk to Phoniebox and vice versa both need to connect to a MQTT server that mostly comes with the Smart Home environment (e.g. [openHAB](https://openhab.org) comes with [Mosquitto](http://mosquitto.org/)). Phoniebox will automatically publish current status information periodically and in parallel listen for command messages from any MQTT client. Please refer to your Smart Home tool's documentation on how to setup MQTT for it. It will need to be able to listen for messages and also send messages to Phoniebox' "chat room" (=topic in MQTT terms).
 
@@ -117,7 +117,7 @@ All relevant files can be found in the folder:
 components/smart-home-automation/MQTT-protocol/
 ~~~
 
-See also here for details: https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/develop/components/smart-home-automation/MQTT-protocol#installation
+See also here for details: https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/master/components/smart-home-automation/MQTT-protocol#installation
 
 ## Auto-Starting the daemon at bootup
 
