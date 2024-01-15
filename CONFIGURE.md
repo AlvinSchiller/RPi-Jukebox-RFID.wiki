@@ -1,7 +1,10 @@
 
-> **Important: Please prefer to use the [One line install command](INSTALL#one-line-install-command) for installation, which will configure Phoniebox automatically**
+> [!IMPORTANT] 
+> Please use the [One line install command](INSTALL#one-line-install-command) for installation. It will also automatically configure the Phoniebox and already includes most of these steps.
+>
+> Some parts are outdated and must be adapt, e.g. to new filenames or lib versions.
 
-This is only for manual configuration. Make sure to go through the [installation](INSTALL) first.
+This is only for manual configuration or if you encounter problems. Make sure to go through the [installation](INSTALL) first.
 
 - [Configure RPi OS](#configure-rpi-os)
 - [Configure your Phoniebox on RPi OS](#configure-your-phoniebox-on-rpi-os)
