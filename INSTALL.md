@@ -14,7 +14,7 @@ This project has been tested on Raspberry Pi model 1, 2, 3, 4, and Zero.
 There are a number of operating systems to chose from on the [official RPi download page](https://www.raspberrypi.org/software/operating-systems/).
 
 Currently we recommend to use the latest [**legacy**](https://www.raspberrypi.org/software/operating-systems/#raspberry-pi-os-legacy) release image.
-- Use the 'lite'-Version if you don't need a Desktop UI and want to make configuration via ssh.
+- **Use the 'lite'-Version** (configuration via ssh). If you need the Desktop UI you may need to fix some audio things (see https://github.com/MiczFlor/RPi-Jukebox-RFID/discussions/2267#discussioncomment-8556789).
 
 Installation steps:
 1. Connect a Micro SD card to your computer (preferable an SD card with high read throughput)
