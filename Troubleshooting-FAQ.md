@@ -291,7 +291,7 @@ audio_output {
 ~~~
 Replace `%AUDIOiFace%` with the iFace name of your device. Other values might also need to be changed. Consult the `mpd` manual for details.
 
-**How do I get the right iFace name?**, you might wonder. Rightly so. In short: type `amixer scontrols`. This will return something like this:
+**How do I get the right iFace name?**, you might wonder. Rightly so. In short: type `sudo amixer scontrols`. This will return something like this:
 
 ~~~
 Simple mixer control 'Speaker',0
@@ -314,9 +314,9 @@ https://www.raspberrypi.org/blog/latest-raspberry-pi-os-update-may-2020/
 
 If you experience issues please check with
 
-`alsamixer`
+`sudo alsamixer`
 
-`amixer scontrols`
+`sudo amixer scontrols`
 
 `aplay -l`
 
@@ -339,7 +339,7 @@ Jump to the section which covers [changes after changing the audio card](#faqAud
 
 ## Volume is generally too loud
 Issue found with Raspberry Pi 4 and HiFiBerry MiniAmp: Audio output is very loud despite low volumes (1..5%) set in Phoniebox can be solved on command line:
-1. Run `$ alsamixer`
+1. Run `$ sudo alsamixer`
 a. If "device does not have any controls" appears while the soundcard is correct, exit alsamixer and run `$ sudo raspi-config` and via "System Options" -> "S2 Audio" select the soundcard. Then re-run alsamixer.
 2. Set volume to maybe 40% using arrow keys (up and down)
 3. Close using CTRL+C
@@ -477,7 +477,7 @@ then
 
 ## Using Logitech V20 Speaker
 
-They Logitech V20 Speaker has some keys and will be recognized as normal usb keyboard input. The following script can be added to make these recognised by Phoniebox (kudos to contributor [ekorn](https://github.com/ekorn):
+They Logitech V20 Speaker has some keys and will be recognized as normal usb keyboard input. The following script can be added to make these recognised by Phoniebox (kudos to contributor [ekorn](https://github.com/ekorn)):
 ~~~
 #File with Phoniebox keybindings for the Logitech V20 Speaker
 #loadkeys /home/pi/RPi-Jukebox-RFID/misc/mykeys

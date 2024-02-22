@@ -41,7 +41,7 @@ pcm.!default {
 
 ```
 
-Change the /etc/mpd.conf to use an ALSA device rather than the sound card hardware directly. Note that mixer_control "PCM" should match your sound card. Type `amixer scontrols` for a list of available controls.
+Change the /etc/mpd.conf to use an ALSA device rather than the sound card hardware directly. Note that mixer_control "PCM" should match your sound card. Type `sudo amixer scontrols` for a list of available controls.
 
 ```# An example of an ALSA output:
 #

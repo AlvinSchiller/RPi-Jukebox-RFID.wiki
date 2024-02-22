@@ -118,8 +118,8 @@ If you are a developer, here you can set the logging for specific parts of the P
 ### `settings/Audio_iFace_Name`
 This is a file containing a string, by default `PCM`.
 
-Inside `settings/Audio_iFace_Name` is the **iFace name** of the sound card. By default for the RPi this would be `PCM`. But this does not work for every setup. If you are using *phatbeat* as a DAC for example, you need to change the content of `Audio_iFace_Name` from `PCM` to `Master` or `Speaker`. Other external sound cards might use different interface names. To see if `PCM` could work for you, type `amixer sget PCM`.
-To list all available iFace names, type `amixer scontrols`.
+Inside `settings/Audio_iFace_Name` is the **iFace name** of the sound card. By default for the RPi this would be `PCM`. But this does not work for every setup. If you are using *phatbeat* as a DAC for example, you need to change the content of `Audio_iFace_Name` from `PCM` to `Master` or `Speaker`. Other external sound cards might use different interface names. To see if `PCM` could work for you, type `sudo amixer sget PCM`.
+To list all available iFace names, type `sudo amixer scontrols`.
 
 If your sound card supports multiple audio outputs with separate volume controls (e.g. speaker, headphone) like *WM8960 Hi-Fi HAT* does, you can switch between two outputs by placing the **iFace name** of the primary output in file `settings/Audio_iFace_Name_0` and the **iFace name** of the secondary output in file `settings/Audio_iFace_Name_1`. The swap can be triggered by RFID card command "Switch between primary/secondary audio iFace", see [Phoniebox controls using RFID cards](#phoniebox-controls-using-rfid-cards).
 Restriction: Only works with amixer as volume manager and MPD output set to a general iFace (e.g. "Playback").
