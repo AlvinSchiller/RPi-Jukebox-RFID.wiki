@@ -25,14 +25,3 @@ Every Phoniebox is an individual! This is one of the most inspiring and gratifyi
 | ![Caption](img/gallery/Steph-20171215_h90-01.jpg "Caption") | ![Caption](img/gallery/Elsa-20171210_h90-01.jpg "Caption") | ![Caption](img/gallery/Geliras-20171228-Jukebox-01-h90.jpg "Caption") | ![Caption](img/gallery/UlliH-20171210_h90-01.jpg "Caption") | ![Caption](img/gallery/KingKahn-20180101-Jukebox-01-h90.jpg "Caption") | ![Caption](img/gallery/hailogugo-20171222-h90-01.jpg "Caption") | 
 
 **See more innovation, upcycling and creativity in the [Phoniebox Gallery](GALLERY) or visit and share the project's homepage at [phoniebox.de](https://phoniebox.de/). There is also an [english Phoniebox page](https://phoniebox.de/index-en.html).**
-
-## Reporting bugs
-
-To make maintenance easier for everyone, please run the following script 
-and post the results when reporting a bug.
-(Note: the results contain some personal information like IP or SSID.
-You might want to erase some of it before sharing with the bug report.)
-~~~
-/home/pi/RPi-Jukebox-RFID/scripts/helperscripts/Analytics_AfterInstallScript.sh 
-~~~
-Just copy this line and paste it into your terminal on the pi.
