@@ -2,7 +2,8 @@
 
 > [!CAUTION]
 > Do NOT use the latest RaspberryPi OS Bookworm release (also don't upgrade via apt) with the new kernel 6.6, if you need to use GPIO components . There have been incompatible changes for the RPi.GPIO library, so Shims and Rfid Reader usage can be broken ([#2295](https://github.com/MiczFlor/RPi-Jukebox-RFID/discussions/2295)).
->**Using RaspberryPi OS _Bullseye_ is the current recommendation as it does not use the new kernel.**
+>
+> **Using RaspberryPi OS _Bullseye_ is the current recommendation as it does not use the new kernel.**
 
 > [!IMPORTANT]
 > The Phoniebox software V2.x wiki pages have been mostly created for buster or earlier. As this should not be a problem in general, some instructions may not work out of the box on newer Raspberry Pi OS versions.
