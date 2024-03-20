@@ -9,6 +9,7 @@
 * 🐛 [Report a bug](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/new?assignees=&labels=bug%2Clegacy_v2%2Cneeds+triage&projects=&template=bug_v2.yaml&title=%F0%9F%90%9B+%7C+)
 * ☑️ [Features](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/develop/README.md#features-version-2)
 * 📖 [Documentation](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/develop/README.md#documentation)
+* 🦄 Code: [Release Branch](https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/master), [Development Branch](https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/develop)
 
 <details>
 <summary>Version 2 Pages</summary>
