@@ -25,10 +25,4 @@ All the best, Micz
 
 ## Phoniebox Gallery
 
-Every Phoniebox is an individual! This is one of the most inspiring and gratifying experiences: Phoniebox is about Open Source *AND* Open Design. [Share your design here](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/5) and view the [Phoniebox Gallery here](GALLERY).
-
-|  |  |   |   |   |   |
-| --- | --- | --- | --- | --- | --- |
-| ![Caption](img/gallery/Steph-20171215_h90-01.jpg "Caption") | ![Caption](img/gallery/Elsa-20171210_h90-01.jpg "Caption") | ![Caption](img/gallery/Geliras-20171228-Jukebox-01-h90.jpg "Caption") | ![Caption](img/gallery/UlliH-20171210_h90-01.jpg "Caption") | ![Caption](img/gallery/KingKahn-20180101-Jukebox-01-h90.jpg "Caption") | ![Caption](img/gallery/hailogugo-20171222-h90-01.jpg "Caption") | 
-
-**See more innovation, upcycling and creativity in the [Phoniebox Gallery](GALLERY) or visit and share the project's homepage at [phoniebox.de](https://phoniebox.de/). There is also an [english Phoniebox page](https://phoniebox.de/index-en.html).**
+See innovation, upcycling and creativity in the [Phoniebox Gallery](GALLERY)

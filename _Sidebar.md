@@ -1,5 +1,6 @@
 # Home
 * [Home](Home)
+* [Gallery](GALLERY)
 
 ## 🎶 Version 2
 

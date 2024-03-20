@@ -1,6 +1,30 @@
-
 # Phoniebox Gallery
-Because everybody is an individual - and so are their Phonieboxes - I started this gallery. If you want to be part of it, either create a pull request or post your image to the [Pics of my Phoniebox](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/5) thread. I will copy them to the gallery.
+Every Phoniebox is an individual! 
+
+This is one of the most inspiring and gratifying experiences: Phoniebox is about Open Source *AND* Open Design. Feel free to share your [design](#designs) and visit the project's homepage: 
+[English](https://phoniebox.de/index-en.html) | [Deutsch](https://phoniebox.de/)
+
+* [Calendars](#calendars)
+* [Designs](#designs)
+* [3D printing](#thingyverse-for-3d-printing)
+
+## Calendars
+See the [design links](#designs) below to share and maybe be featured on next years calendar.
+
+|  |  |
+| --- | --- |
+| ![2019](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/2019-Phoniebox-Calendar.jpg) | ![2020](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/2020-Phoniebox-Calendar.jpg) |
+| [Link](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/2019-Phoniebox-Calendar.jpg) | [Link](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/2020-Phoniebox-Calendar.jpg) |
+| ![2021](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/2021-Phoniebox-Calendar.jpg) | ![2022](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/2022-Phoniebox-Calendar.jpg) |
+| [Link](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/2021-Phoniebox-Calendar.jpg) | [Link](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/2022-Phoniebox-Calendar.jpg) |
+| ![2023](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/2023-Phoniebox-Calendar.jpg) | ![2024](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/develop/docs/2024-Phoniebox-Calendar.jpg) |
+| [Link](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/2023-Phoniebox-Calendar.jpg) | [Link](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/develop/docs/2024-Phoniebox-Calendar.jpg) |
+
+## Designs
+* [Phoniebox Designs 2024/25](https://github.com/MiczFlor/RPi-Jukebox-RFID/discussions/2115)
+* [Phoniebox Designs 2022/23](https://github.com/MiczFlor/RPi-Jukebox-RFID/discussions/1642)
+* [Phoniebox Designs 2019/20/21](https://github.com/MiczFlor/RPi-Jukebox-RFID/discussions/1331)
+* [Some Jukebox Pics for inspiration](https://github.com/MiczFlor/RPi-Jukebox-RFID/discussions/1330)
 
 |  |  |
 | --- | --- |
