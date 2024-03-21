@@ -12,13 +12,13 @@ This is one of the most inspiring and gratifying experiences: Phoniebox is about
 See the [design links](#designs) below to share and maybe be featured on next years calendar.
 
 |  |  |
-| --- | --- |
-| ![2019](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/2019-Phoniebox-Calendar.jpg) | ![2020](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/2020-Phoniebox-Calendar.jpg) |
-| [Link](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/2019-Phoniebox-Calendar.jpg) | [Link](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/2020-Phoniebox-Calendar.jpg) |
-| ![2021](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/2021-Phoniebox-Calendar.jpg) | ![2022](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/2022-Phoniebox-Calendar.jpg) |
-| [Link](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/2021-Phoniebox-Calendar.jpg) | [Link](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/2022-Phoniebox-Calendar.jpg) |
-| ![2023](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/2023-Phoniebox-Calendar.jpg) | ![2024](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/develop/docs/2024-Phoniebox-Calendar.jpg) |
-| [Link](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/docs/2023-Phoniebox-Calendar.jpg) | [Link](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/develop/docs/2024-Phoniebox-Calendar.jpg) |
+| :---: | :---: |
+| ![2019](img/gallery/calendar/2019-Phoniebox-Calendar.jpg "2019") | ![2020](img/gallery/calendar/2020-Phoniebox-Calendar.jpg "2020") |
+| 2019 [JPG](img/gallery/calendar/2019-Phoniebox-Calendar.jpg) / [PDF](img/gallery/calendar/2019-Phoniebox-Calendar.pdf) | 2020 [JPG](img/gallery/calendar/2020-Phoniebox-Calendar.jpg) / [PDF](img/gallery/calendar/2020-Phoniebox-Calendar.pdf) |
+| ![2021](img/gallery/calendar/2021-Phoniebox-Calendar.jpg "2021") | ![2022](img/gallery/calendar/2022-Phoniebox-Calendar.jpg "2022") |
+| 2021 [JPG](img/gallery/calendar/2021-Phoniebox-Calendar.jpg) / [PDF](img/gallery/calendar/2021-Phoniebox-Calendar.pdf) | 2022 [JPG](img/gallery/calendar/2022-Phoniebox-Calendar.jpg) / [PDF](img/gallery/calendar/2022-Phoniebox-Calendar.pdf) |
+| ![2023](img/gallery/calendar/2023-Phoniebox-Calendar.jpg "2023") | ![2024](img/gallery/calendar/2024-Phoniebox-Calendar.jpg "2024") |
+| 2023 [JPG](img/gallery/calendar/2023-Phoniebox-Calendar.jpg) / [PDF](img/gallery/calendar/2023-Phoniebox-Calendar.pdf) | 2024 [JPG](img/gallery/calendar/2024-Phoniebox-Calendar.jpg) / [PDF](img/gallery/calendar/2024-Phoniebox-Calendar.pdf) |
 
 ## Designs
 * [Phoniebox Designs 2024/25](https://github.com/MiczFlor/RPi-Jukebox-RFID/discussions/2115)
