@@ -20,6 +20,11 @@ See innovation, upcycling and creativity in the [Phoniebox Gallery](GALLERY)
 >
 > **Using RaspberryPi OS _Bullseye_ is the current recommendation as it does not use the new kernel.**
 
+> [!NOTE]
+> Currently Version 2 is the default for Phoniebox. 
+>
+> But Version 3 is becoming mature and will soon be the new default. Therefore Version 2 is slowly going into a maintenance mode and no new features will be added to this version.
+
 > [!IMPORTANT] 
 > The Phoniebox software V2.x wiki pages have been mostly created for buster or earlier. As this should not be a problem in general, some instructions may not work out of the box on newer Raspberry Pi OS versions.
 > If you encounter problems please head to the [issue](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues) or [discussion](https://github.com/MiczFlor/RPi-Jukebox-RFID/discussions) section.
