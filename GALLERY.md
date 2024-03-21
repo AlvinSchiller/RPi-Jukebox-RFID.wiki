@@ -7,6 +7,7 @@ This is one of the most inspiring and gratifying experiences: Phoniebox is about
 * [Calendars](#calendars)
 * [Designs](#designs)
 * [3D printing](#thingyverse-for-3d-printing)
+* [Videos](#videos)
 
 ## Calendars
 See the [design links](#designs) below to share and maybe be featured on next years calendar.
@@ -50,3 +51,38 @@ See the [design links](#designs) below to share and maybe be featured on next ye
 | [Christoph Bunz](https://www.thingiverse.com/cbprint) provided a neat model for the front plate | [https://www.thingiverse.com/thing:3655105](https://www.thingiverse.com/thing:3655105) |
 | ![Caption](img/gallery/thingyverse-pedestal-figure.jpg "Caption") | ![Caption](img/gallery/thingyverse-pedestal-3dmodel.jpg "Caption") |
 | [esra](https://www.thingiverse.com/esra/about) created pedestalf for figures | [https://www.thingiverse.com/thing:3384990](https://www.thingiverse.com/thing:3384990) |
+
+## Videos
+
+<a href="https://youtu.be/7GI0VdPehQI" target="_blank"><img src="https://raw.githubusercontent.com/wiki/MiczFlor/RPi-Jukebox-RFID/img/iFun-YouTube.jpg" alt="Prototype of the RFID jukebox" width="800" height="450" border="1" /></a>
+
+See the Phoniebox code in action, watch this video and read the blog post from [iphone-ticker.de](https://www.iphone-ticker.de/wochenend-projekt-kontaktlose-musikbox-fuer-kinder-123063/)
+
+**We love Tech** published a video screencast on *how to build your Phoniebox* (in German), you can find all the steps and see the final product here:
+
+|  |  |   |
+| --- | --- | --- |
+| <a href="https://youtu.be/spHDGSxckmw" target="_blank"><img src="https://i.ytimg.com/vi/spHDGSxckmw/hqdefault.jpg"><br>Installation und Hardware</a> | <a href="https://youtu.be/9ZSKFoWr9WY" target="_blank"><img src="https://i.ytimg.com/vi/9ZSKFoWr9WY/hqdefault.jpg"><br>Web App and Audio / Spotify</a> | <a href="https://youtu.be/YucQuwUD7XE" target="_blank"><img src="https://i.ytimg.com/vi/YucQuwUD7XE/hqdefault.jpg"><br>The finished Phoniebox in action</a> |
+
+A new video screencast about
+
+**What makes this Phoniebox easy to install and use:**
+
+* Runs on all Raspberry Pi models (1, 2, 3 and 4) and [Raspberry Zero](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/15).
+* Just plug and play using USB, no soldering iron needed.
+* Once the Phoniebox is up and running, add music from any computer on your home network.
+* Register new RFID cards easily without having to connect to the RPi.
+* Play single or multiple files, podcasts or web streams.
+* Volume control is also done with RFID cards or key fobs.
+* Connect to your Phoniebox via your wifi network or run the Phoniebox like an access point and connect directly without a router.
+* **Bonus:** control the Phoniebox from your phone or computer via a web app.
+
+![The web app allows you to change the volume level, list and play audio files and folders, stop the player and shut down the RPi gracefully.](https://raw.githubusercontent.com/wiki/MiczFlor/RPi-Jukebox-RFID/img/web-app-iphone-screens.jpg "The web app allows you to change the volume level, list and play audio files and folders, stop the player and shut down the RPi gracefully.")
+
+The **web app** runs on any device and is mobile optimised. It provides:
+
+* An audio player to pause, resume, shuffle, loop, stop and skip to previous and next track.
+* Sub folder support: manage your collection in sub folders. Phoniebox has two play buttons: only this folder and eeeeverything in this folder.
+* Manage files and folders via the web app.
+* Register new RFID cards, manage Phoniebox settings, display system info and edit the wifi connection.
+* Covers displayed in the web app (files called `cover.jpg`).
