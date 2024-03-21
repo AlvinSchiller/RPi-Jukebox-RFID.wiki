@@ -2,7 +2,7 @@
 * [Home](Home)
 * [Gallery](GALLERY)
 
-## 🔥 Version 3
+## 🔥 [Version 3](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/future3/main/README.md)
 
 * ⭐ **[Releases](https://github.com/MiczFlor/RPi-Jukebox-RFID/releases?q=v3&expanded=true)**
 * 🎵 **[Install Jukebox Version 3](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/future3/main/documentation/builders/installation.md)**
@@ -22,7 +22,7 @@
 
 </details>
 
-## 🎶 Version 2
+## 🎶 [Version 2](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/develop/README.md)
 
 * ⭐ **[Releases](https://github.com/MiczFlor/RPi-Jukebox-RFID/releases?q=v2&expanded=true)**
 * 🎵 **[Install Jukebox Version 2](INSTALL)**
