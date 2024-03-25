@@ -1,6 +1,7 @@
 # Home
 * [Home](Home)
 * [Gallery](GALLERY)
+* [Contributing](Contributing)
 
 ## 🔥 [Version 3](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/future3/main/README.md)
 
@@ -95,7 +96,6 @@
 * [MPD status info command line](MPD-status-command-line)
 
 ### For Developers
-* [How we work](Architecture_HowWeWork) (for contributors)
 * Architecture
     * [Folders and Files](Architecture_FoldersFiles)
 
