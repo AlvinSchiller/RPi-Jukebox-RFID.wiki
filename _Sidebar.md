@@ -12,7 +12,7 @@
 * ☑️ [Feature Status](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/future3/main/documentation/developers/status.md)
 * 📖 [Documentation](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/future3/main/documentation/README.md)
 * 👩‍💻 [Development](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/future3/main/documentation/developers/README.md)
-* ✏️ [Contributing](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/future3/develop/CONTRIBUTING.md)
+* ✏️ [Contributing](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/future3/main/CONTRIBUTING.md)
 * 🦄 Code
   * [Release Branch](https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/future3/main)
   * [Development Branch](https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/future3/develop)
