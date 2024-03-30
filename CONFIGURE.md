@@ -78,6 +78,7 @@ And then check again with `iwconfig` that the line now says: `Power Management:o
 
 ## Set a static IP address for your RPi
 **This is already included in the one-line-install script!**
+**This configuration works only for `dhcpcd`. Since Raspberry Pi OS Bookworm `NetworkManager` is the new default.**
 
 To be able to log into your RPi over SSH from any machine in the network, you need to give your machine a static IP address.
 
@@ -119,6 +120,7 @@ Save the changes with `Ctrl & O` then `Enter` then `Ctrl & X`.
 
 ## Installation and configuration via SSH / headless installation<a name="ssh-install"></a>
 **Only needed if not set in the Raspberry Pi Imager settings!**
+**This configuration works only for `dhcpcd`. Since Raspberry Pi OS Bookworm `NetworkManager` is the new default.**
 
 Setting up the Phoniebox via a SSH connection saves the need for a monitor and a mouse.
 

@@ -93,97 +93,24 @@ The default values during installation will be:
 
 It can also later be configured manually with the [setup script](https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/master/scripts/helperscripts#setup_autohotspotsh).
 
-If the hotspot is active you can connect to the WiFi with any device and access Phoniebox. The detection if a known network is around is timed to every 5 minutes via a cron job. If you need to adjust this value, login to your Phoniebox via ssh and run `crontab -e` and change it accordingly.
+If the hotspot is active you can connect to the WiFi with any device and access your Phoniebox. The detection if a known network is around is timed to every 2 minutes.
 
-## I am moving, how do I get the Phoniebox into my new WiFi network?<a name="changewifisettings"></a>
+## I want to add another Wi-ssid e.g. at a friend, after moving?<a name="changewifisettings"></a>
 
-You will need to open the Phoniebox and connect it to a monitor. The next question would be: do you need the graphical interface or are you good to go with the command line in the terminal window?
+The easiest way is to add the new network via the wifi settings menu beforehand or setup the [autohotspot feature](#i-am-traveling-how-can-i-still-configure-my-phoniebox-without-a-network) to always be able to connect to your Phoniebox.
 
-If you need the command line only, disconnect the RFID reader but leave the WiFi in the USB. If you need keyboard and mouse for the GUI, you need a USB hub to connect keyboard and mouse to, then unplug the RFID reader and plug the hub in. (Note: if you have a RPi3 or higher, you are not limied to two USB slots and don't have that trouble :)
+If you have already lost access to your Phoniebox due to missing network, you need to connect a monitor and keyboard.
+Then run the following command and supply your configuration.
+This will work for `dhcpcd (<=bullseye)` and `NetworkManager (>=bookworm)`
 
-If you want to do this in the GUI, type
-~~~
-$ startx
-~~~
-And you are good to go.
-
-If you want to do it in the command line, here you can read more about the [WiFi configuration in the terminal on a Raspberry Pi](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli).
-
-What you need to do, in a nutshell: open the file with your WiFi SSID and password.
-
-~~~
-$ sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
-~~~
-Edit the content to fit your SSID and password here:
-~~~
-network={
-    ssid="testing"
-    psk="testingPassword"
-}
-~~~
-Save the changes with `Ctrl & O` then `Enter` then `Ctrl & X`.
-
-The second thing: give your Phoniebox an IP address that is free in your WiFi to use. Change the IPv4 configuration inside the file `/etc/dhcpcd.conf`.
-~~~~
-$ sudo nano /etc/dhcpcd.conf
-~~~~
-In my case, I added the following lines to assign the static IP. You need to adjust this to your network needs:
-
-~~~~
-interface wlan0
-static ip_address=192.168.178.199/24
-static routers=192.168.178.1
-static domain_name_servers=192.168.178.1
-~~~~
-Save the changes with `Ctrl & O` then `Enter` then `Ctrl & X`.
-
-## I want to add another Wi-ssid e.g. at a friend?<a name="addmultiplewifissids"></a>
-To add multiple wifi networks you can simply add and ssid section into dhcpd.conf.
-This can be usefull if you take your phoniebox on a trip to a friend or want to control it on the go by let the phoniebox connect to your mobiles own hotspot.
-
-~~~~
-$ sudo nano /etc/dhcpcd.conf
-~~~~
-
-If you need another wifi that automatically connects via DHCP e.g. an android-hotspot just add one line.
-If you need a static network configuration for home-wifi like metioned above, just put the static lines below that ssid line.
- 
-~~~~
-ssid androidhotspot
-
-ssid homewifi
-static ip_address=192.168.178.199/24
-static routers=192.168.178.1
-static domain_name_servers=192.168.178.1
-~~~~
-
-Save the changes with `Ctrl & O` then `Enter` then `Ctrl & X`.
-
-Then open file for ssid and password.
-
-~~~
-$ sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+~~~bash
+$ source scripts/helperscripts/inc.networkHelper.sh && add_wireless_network YOUR_WIFI_INTERFACE YOUR_WIFI_SSID YOUR_WIFI_PASSWORD YOUR_WIFI_PRIO
 ~~~
 
-Beside the ssid and passwords you can put a priotity to any ssid so the higher priority gets chosen if both networks are in the range.
-
+For example:
+~~~bash
+$ source scripts/helperscripts/inc.networkHelper.sh && add_wireless_network wlan0 homewifi homewifipassword 0
 ~~~
-network={
-        ssid="homewifi"
-        psk="passwordhere"
-        id_str="home"
-        priority=3
-}
-
-network={
-        ssid="androidhotspot"
-        psk="passwordhere"
-        id_str="mobile"
-        priority=5
-}
-~~~
-
-Save the changes with `Ctrl & O` then `Enter` then `Ctrl & X`.
 
 Some words to security and costs:
 
