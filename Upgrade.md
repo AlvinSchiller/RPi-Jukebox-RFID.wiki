@@ -1,7 +1,9 @@
 
 # Upgrade your Phoniebox to a newer version
 
-> 📝**NOTE:** This describes upgrading for **Version 2.x** (and even 1.x versions). For **Version 3** please see <https://rpi-jukebox-rfid.readthedocs.io/en/latest/migration.html>
+> [!NOTE] 
+> This describes upgrading for **Version 2.x** (and even 1.x versions). 
+> For **Version 3** please see [here](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/future3/main/README.md).
 
 ## Which version am I on?
 
