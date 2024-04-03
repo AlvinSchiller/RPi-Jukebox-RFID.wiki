@@ -371,7 +371,7 @@ post_max_size = 0
 Copy the `php.ini` file to the right place and change the user and access rights:
 
 ~~~
-sudo cp /home/pi/RPi-Jukebox-RFID/misc/sampleconfigs/php.ini.stretch-default.sample /etc/php/7.0/fpm/php.ini
+sudo cp /home/pi/RPi-Jukebox-RFID/misc/sampleconfigs/php.ini-default.sample /etc/php/7.0/fpm/php.ini
 sudo chown root:root /etc/php/7.0/fpm/php.ini
 sudo chmod 644 /etc/php/7.0/fpm/php.ini
 ~~~
@@ -416,8 +416,8 @@ This is the final tweak to the configuration: automatically start our Phoniebox 
 First copy the service config files to the correct directory:
 
 ```
-sudo cp /home/pi/RPi-Jukebox-RFID/misc/sampleconfigs/phoniebox-rfid-reader.service.stretch-default.sample /etc/systemd/system/phoniebox-rfid-reader.service
-sudo cp /home/pi/RPi-Jukebox-RFID/misc/sampleconfigs/phoniebox-startup-sound.service.stretch-default.sample /etc/systemd/system/phoniebox-startup-sound.service
+sudo cp /home/pi/RPi-Jukebox-RFID/misc/sampleconfigs/phoniebox-rfid-reader.service-default.sample /etc/systemd/system/phoniebox-rfid-reader.service
+sudo cp /home/pi/RPi-Jukebox-RFID/misc/sampleconfigs/phoniebox-startup-sound.service-default.sample /etc/systemd/system/phoniebox-startup-sound.service
 sudo cp /home/pi/RPi-Jukebox-RFID/misc/sampleconfigs/phoniebox-gpio-control.service.sample /etc/systemd/system/phoniebox-gpio-control.service
 sudo cp /home/pi/RPi-Jukebox-RFID/misc/sampleconfigs/phoniebox-idle-watchdog.service.sample /etc/systemd/system/phoniebox-idle-watchdog.service
 ```

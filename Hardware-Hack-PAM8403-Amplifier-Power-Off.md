@@ -14,7 +14,7 @@ I connected the PIN12 of the PAM8403 board to GPIO23 (PIN16) of the Raspberry PI
 ## Setting up the software
 Copy the service file to the systemd folder:
 ~~~
-sudo cp /home/pi/RPi-Jukebox-RFID/misc/sampleconfigs/phoniebox-activate-amplifier.service.stretch-default.sample /etc/systemd/system/phoniebox-activate-amplifier.service
+sudo cp /home/pi/RPi-Jukebox-RFID/misc/sampleconfigs/phoniebox-activate-amplifier.service-default.sample /etc/systemd/system/phoniebox-activate-amplifier.service
 ~~~
 Now systemd has to be notified that there are new service files:
 ~~~
