@@ -9,13 +9,13 @@
 
 There is a file `settings/version` containing the version number.
 
-## Upgrade if you run on `buster`
+## Upgrade if you run on the latest Raspberry Pi OS **legacy** version or newer
 
 The best way to upgrade would be running the [one-line-install script](INSTALL#one-line-install-command).
 
 If you run the script on top of an existing installation, the installer will detect the existing installation and ask you what to do (use audio files, use RFID configs, etc.). See below for details.
 
-## Upgrade if you run on `stretch`
+## Upgrade if you run on anything older than the latest Raspberry Pi OS **legacy** version
 
 If you plan to upgrade...
 
