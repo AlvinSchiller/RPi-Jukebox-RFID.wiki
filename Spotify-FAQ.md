@@ -1,6 +1,34 @@
 # Spotify support for Phoniebox 
 
-> [!IMPORTANT]
+With the integration of [#2315](https://github.com/MiczFlor/RPi-Jukebox-RFID/pull/2315) in Version v2.7.0,  Spotify will be usable again :tada:. The implementation is based on the prerelease package of [Mopidy-Spotify (5.0.0a1)](https://pypi.org/project/Mopidy-Spotify/5.0.0a1/). From the description there are currently not supported functions in this package. Please see there website for further details.
+
+> Mopidy-Spotify currently has no support for the following:
+> * Seeking
+> * Gapless playback
+> * Volume normalization
+> * Saving items to My Music - possible via web API
+> * Podcasts - unavailable
+> * Radio - unavailable
+> * Spotify Connect - unavailable
+
+**This document is a MUST read for all users of the +Spotify Edition**
+
+(If you have new information on using Spotify with Phoniebox, please create a ticket)
+
+If you want to integrate Spotify:
+
+* You **must have** A Spotify Premium subscription. Mopidy-Spotify will not work with Spotify Free, just Spotify Premium.
+* You need a non-Facebook Spotify username and password. 
+  * If you created your account through Facebook you'll need to create a "device password" to be able to use Phoniebox. Go to http://www.spotify.com/account/set-device-password/, login with your Facebook account, and follow the instructions. However, sometimes that process can fail for users with Facebook logins, in which case you can create an app-specific password on Facebook by going to facebook.com > Settings > Security > App passwords > Generate app passwords, and generate one to use with Mopidy-Spotify.
+* MP3 (local music) handling has completely changed for the +Spotify Edition. The tracks  need to be indexed by Mopidy & Mopidy-Spotify (this is the part of Phoniebox, which gives you spotify support) and the created M3U files do have another structure than normal M3U files.
+  * You have to scan your library every time you upload new local tracks to your Phoniebox (without restart).
+  * You can scan local files under "Folders & Files" (Top Navigation).
+  * For the future we try to integrate automation for that.
+* Some users have reported a bug where Spotify wouldn't start playing the very first time. When this occurs to you, check out this post [#1758](https://github.com/MiczFlor/RPi-Jukebox-RFID/discussions/1758) to approach the problem.
+
+---
+
+Old "spotify broken" message:
 >Spotify has [disabled access to libspotify on May 16, 2022](https://developer.spotify.com/community/news/2022/04/12/libspotify-sunset/).
 >
 >This means _**Spotify in Phoniebox doesn't work at the moment**_, as Phoniebox can not communicate with Spotify via libspotify (and mopidy-spotify) anymore. The problem is not our code but the cut off by Spotify.
@@ -13,27 +41,7 @@
 We are also curious to learn about alternative services we can connect with and which you would like to see supported -- or have developed support for already:
 https://github.com/MiczFlor/RPi-Jukebox-RFID/discussions/1835
 
-> [!TIP]
->While we are working to provide an integrated solution, a   possible fix to reactivate spotify with a manual installation for Version 2 is described [here](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/1815#issuecomment-1666535983)
-
----
-
 # Old Documentation
-
-**this document is a MUST read for all users of the +Spotify Edition**
-
-(If you have new information on using Spotify with Phoniebox, please add them here.)
-
-If you want to integrate Spotify:
-
-* You **must have** a Spotify Premium subscription. Phoniebox will not work with Spotify Free, just Spotify Premium. 
-* You need a non-Facebook Spotify username and password. 
-  * If you created your account through Facebook you'll need to create a "device password" to be able to use Phoniebox. Go to http://www.spotify.com/account/set-device-password/, login with your Facebook account, and follow the instructions. However, sometimes that process can fail for users with Facebook logins, in which case you can create an app-specific password on Facebook by going to facebook.com > Settings > Security > App passwords > Generate app passwords, and generate one to use with Phoniebox.
-* MP3 (local music) handling has completely changed for the +Spotify Edition. The tracks  need to be indexed by Mopidy & Mopidy-Spotify (this is the part of Phoniebox, which gives you spotify support) and the created M3U files do have another structure than normal M3U files.
-  * You have to scan your library once (if you hadn't yet) and every time you upload new local tracks to your Phoniebox.
-  * You can scan local files under "Folders & Files" (Top Navigation).
-  * For the future we try to integrate automation for that.
-* Some users have reported a bug where Spotify wouldn't start playing the very first time. When this occurs to you, check out this post [#1758](https://github.com/MiczFlor/RPi-Jukebox-RFID/discussions/1758) to approach the problem.
 
 ## Installation
 

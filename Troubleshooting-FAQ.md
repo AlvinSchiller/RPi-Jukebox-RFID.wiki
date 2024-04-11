@@ -14,6 +14,8 @@ More details also here: https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/893#
 
 Mopidy 3.1 also waits for an internet connection, which should reduce this problem, see https://github.com/mopidy/mopidy/pull/1946
 
+If you still experience this, you might want to additionally install this plugin [Mopidy-WaitForInternet](https://pypi.org/project/Mopidy-WaitForInternet/).
+
 ## Spotify does not connect or is really slow to connect
 
 Spotify can create problems when the Phoniebox tries to connect because of the time and date set on the Pi. It has been shown in two cases that installing a (low price) hardware RTC solves this issue. You can read more in this thread, [starting here](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/406#issuecomment-530441026).

@@ -79,12 +79,6 @@ Once you finished the installation, read the [manual](MANUAL) to add audio files
 
 Uses the latest release from the `master` branch.
 
-:warning:
-Spotify has [disabled access to libspotify on May 16, 2022](https://developer.spotify.com/community/news/2022/04/12/libspotify-sunset/).
-This means currently Phoniebox and many other services can not communicate with Spotify via libspotify (and mopidy-spotify) anymore.
-The problem is not our code but the cut off by Spotify.
-For more information, read the [Spotify-FAQ](Spotify-FAQ).
-
 ~~~
 cd; rm install-jukebox.sh; wget https://raw.githubusercontent.com/MiczFlor/RPi-Jukebox-RFID/master/scripts/installscripts/install-jukebox.sh; chmod +x install-jukebox.sh; ./install-jukebox.sh
 ~~~
