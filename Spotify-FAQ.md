@@ -1,6 +1,6 @@
 # Spotify support for Phoniebox 
 
-With the integration of [#2315](https://github.com/MiczFlor/RPi-Jukebox-RFID/pull/2315) in Version v2.7.0,  Spotify will be usable again :tada:. The implementation is based on the prerelease package of [Mopidy-Spotify (5.0.0a1)](https://pypi.org/project/Mopidy-Spotify/5.0.0a1/). From the description there are currently not supported functions in this package. Please see there website for further details.
+With the integration of [#2315](https://github.com/MiczFlor/RPi-Jukebox-RFID/pull/2315) in Version v2.7.0,  Spotify will be usable again :tada:. The implementation is based on the prerelease package of [Mopidy-Spotify (5.0.0a2)](https://pypi.org/project/Mopidy-Spotify/5.0.0a2/). From the description there are currently not supported functions in this package. Please see there website for further details.
 
 > Mopidy-Spotify currently has no support for the following:
 > * Seeking
