@@ -13,11 +13,11 @@ Before starting, please read the functionality that this LED will provide:
 
 # Configuring status LED
 
-Follow the [gpio control configuration](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-buttons#use-gpio-in-phoniebox) and add the `[StatusLED]` section of the [sample LED configuration file](https://github.com/MiczFlor/RPi-Jukebox-RFID/blob/master/components/gpio_control/example_configs/gpio_settings_status_led.ini) to your GPIO configuration file.
+Follow the [gpio control configuration](Using-GPIO-hardware-buttons#use-gpio-in-phoniebox) and add the `[StatusLED]` section of the [sample LED configuration](https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/master/components/gpio_control#statusled) to your GPIO configuration file.
 Change the GPIO number if needed.
 
 # Connecting the Status led
-As mentioned in the [flexible hardware layout](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Hardware-Pinout-Overview#flexible-pinout) the status LED has to be connected to GPIO 12 (which is pin 32). Pin numbering and positions on the Raspberry Pi can be found in the [description of the GPIO hardware buttons](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-buttons#pin-numbering-on-the-rpi).
+As mentioned in the [flexible hardware layout](Hardware-Pinout-Overview#flexible-pinout) the status LED has to be connected to GPIO 12 (which is pin 32). Pin numbering and positions on the Raspberry Pi can be found in the [description of the GPIO hardware buttons](Using-GPIO-hardware-buttons#pin-numbering-on-the-rpi).
 
 This pin is already configured as output by the configuration of the status LED. As documented at the [Raspberry Pi GPIO documentation](https://www.raspberrypi.org/documentation/usage/gpio/) this pin outputs 3.3 Volt. So you should pick an  led based on that together with a matching resistor and cables.
 

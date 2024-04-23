@@ -74,7 +74,6 @@
 
 ### Hardware Buttons
 * [Using GPIO hardware buttons](Using-GPIO-hardware-buttons)
-* [Volume control with rotary knob](Audio-RotaryKnobVolume)
 * [Capacitive touch sensors as buttons](Capacitive-touch-sensors)
 
 ### Displays (LED, LCD, Matrix, etc.)
