@@ -106,12 +106,12 @@ Then run the following command and supply your configuration.
 This will work for `dhcpcd (<=bullseye)` and `NetworkManager (>=bookworm)`
 
 ~~~bash
-$ source scripts/helperscripts/inc.networkHelper.sh && add_wireless_network YOUR_WIFI_INTERFACE YOUR_WIFI_SSID YOUR_WIFI_PASSWORD YOUR_WIFI_PRIO
+$ source scripts/helperscripts/inc.networkHelper.sh && add_wireless_network 'YOUR_WIFI_INTERFACE' 'YOUR_WIFI_SSID' 'YOUR_WIFI_PASSWORD' YOUR_WIFI_PRIO
 ~~~
 
 For example:
 ~~~bash
-$ source scripts/helperscripts/inc.networkHelper.sh && add_wireless_network wlan0 homewifi homewifipassword 0
+$ source scripts/helperscripts/inc.networkHelper.sh && add_wireless_network 'wlan0' 'homewifi' 'homewifipassword' 0
 ~~~
 
 Some words to security and costs:
