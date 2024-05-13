@@ -476,7 +476,7 @@ audio_output {
 ~~~
 add another line (within the curly brackets)
 ~~~
-format		„*:*:1“
+format		"*:*:1"
 ~~~
 This sets the audio output format to just one channel (i.e. mono).
 
