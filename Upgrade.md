@@ -61,6 +61,10 @@ Sound effects: use existing startup / shutdown sounds? [Y/n]
 
 ## Legacy Upgrade Manuals
 
+> [!ATTENTION]
+> Don’t use the following (outdated) manuals anymore! These are only for very old versions of Phoniebox.
+> Only use the manual at the top of this page.
+
 ### Upgrade for 2.x Versions
 
 Assuming that you use `git pull` to update the code base of your Phoniebox,
