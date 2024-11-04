@@ -1,6 +1,6 @@
 # Spotify support for Phoniebox 
 
-With the integration of [#2315](https://github.com/MiczFlor/RPi-Jukebox-RFID/pull/2315) in Version v2.7.0,  Spotify will be usable again :tada:. The implementation is based on the prerelease package of [Mopidy-Spotify (5.0.0a2)](https://pypi.org/project/Mopidy-Spotify/5.0.0a2/). From the description there are currently not supported functions in this package. Please see there website for further details.
+With the integration of [#2315](https://github.com/MiczFlor/RPi-Jukebox-RFID/pull/2315) in Version v2.7.0,  Spotify will be usable again :tada:. The implementation is based on the prerelease package of [Mopidy-Spotify (5.0.0a3)](https://pypi.org/project/Mopidy-Spotify/5.0.0a3/). From the description there are currently not supported functions in this package. Please see there website for further details.
 
 > Mopidy-Spotify currently has no support for the following:
 > * Seeking
@@ -18,8 +18,12 @@ With the integration of [#2315](https://github.com/MiczFlor/RPi-Jukebox-RFID/pul
 If you want to integrate Spotify:
 
 * You **must have** A Spotify Premium subscription. Mopidy-Spotify will not work with Spotify Free, just Spotify Premium.
-* You need a non-Facebook Spotify username and password. 
-  * If you created your account through Facebook you'll need to create a "device password" to be able to use Phoniebox. Go to http://www.spotify.com/account/set-device-password/, login with your Facebook account, and follow the instructions. However, sometimes that process can fail for users with Facebook logins, in which case you can create an app-specific password on Facebook by going to facebook.com > Settings > Security > App passwords > Generate app passwords, and generate one to use with Mopidy-Spotify.
+* Before starting Mopidy, you must visit https://mopidy.com/ext/spotify/#authentication to authorize this extension against your Spotify account:
+    ```
+    [spotify]
+    client_id = ... client_id value you got from mopidy.com ...
+    client_secret = ... client_secret value you got from mopidy.com ...
+    ```
 * MP3 (local music) handling has completely changed for the +Spotify Edition. The tracks  need to be indexed by Mopidy & Mopidy-Spotify (this is the part of Phoniebox, which gives you spotify support) and the created M3U files do have another structure than normal M3U files.
   * You have to scan your library every time you upload new local tracks to your Phoniebox (without restart).
   * You can scan local files under "Folders & Files" (Top Navigation).
