@@ -25,7 +25,7 @@ If you want to integrate Spotify:
     client_secret = ... client_secret value you got from mopidy.com ...
     ```
 * MP3 (local music) handling has completely changed for the +Spotify Edition. The tracks  need to be indexed by Mopidy & Mopidy-Spotify (this is the part of Phoniebox, which gives you spotify support) and the created M3U files do have another structure than normal M3U files.
-  * You have to scan your library every time you upload new local tracks to your Phoniebox (without restart).
+  * **You have to scan your library every time you upload new local tracks** to your Phoniebox (without restart).
   * You can scan local files under "Folders & Files" (Top Navigation).
   * For the future we try to integrate automation for that.
 * Some users have reported a bug where Spotify wouldn't start playing the very first time. When this occurs to you, check out this post [#1758](https://github.com/MiczFlor/RPi-Jukebox-RFID/discussions/1758) to approach the problem.
