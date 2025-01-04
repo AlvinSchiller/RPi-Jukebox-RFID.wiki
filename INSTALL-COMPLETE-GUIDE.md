@@ -206,7 +206,7 @@ cd; rm install-jukebox.sh; wget https://raw.githubusercontent.com/MiczFlor/RPi-J
     1. Click the button `Authenticate Mopidy with Spotify`
     1. Login to Spotify with your credentials
     1. Once logged in, the code snippet on the website is updated with your `client_id` and `client_secret`
-    1. Provide your Spotify `username`, `password` and paste your `client_id` and `client_secret` into your terminal
+    1. Provide your `client_id` and `client_secret` into your terminal when asked
 1. `Yes` to `CONFIGURE MPD`
 1. `Yes` to `FOLDER CONTAINING AUDIO FILES`
 1. Optional: In this scenario, we do not install GPIO buttons, so feel free to choose `No`
