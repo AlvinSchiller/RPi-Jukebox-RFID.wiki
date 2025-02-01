@@ -12,7 +12,7 @@ Connecting your Raspberry Pi Phoniebox to Bluetooth speakers or headsets:
 
 Make an update and install the required software:
 > [!NOTE]
-> The package `bluealsa` isn't available anymore since bullseye.
+> The package `bluealsa` isn't available anymore since bullseye and there is currently no replacement (see [Unofficial workaround for Bullseye](#unofficial-workaround-for-bullseye)).
 > For bookworm you can use `bluez-alsa-utils` instead.
 ~~~
 sudo apt update && sudo apt upgrade
@@ -100,3 +100,25 @@ Look for `audio_output` and edit some lines. In my case to this:
 ~~~
 
 Done and good luck! Questions, suggestion, etc in the thread linked at the top of this document.
+
+
+## Unofficial workaround for bullseye
+see [#2480](https://github.com/MiczFlor/RPi-Jukebox-RFID/discussions/2480#discussioncomment-11766525) for original post
+
+This is an unofficial workaround for the missing `bluealsa` and `bluez-alsa-utils` package on bullseye. Following this instruction is at own risk and may have unknown side effects.
+
+- add a new apt source list with the bookworm repo
+```bash
+echo "deb http://raspbian.raspberrypi.org/raspbian bookworm main" | sudo tee /etc/apt/sources.list.d/bookworm-bluetooth.list
+```
+- update and install `bluez-alsa-utils` from the bookworm repo (accept all prompts)
+```bash
+sudo apt update
+sudo apt install bluez-alsa-utils
+```
+- remove the list again, to not interfere on future installations
+```bash
+sudo rm /etc/apt/sources.list.d/bookworm-bluetooth.list
+sudo apt update
+```
+- reboot and follow the description from top
