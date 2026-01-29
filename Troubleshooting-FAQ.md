@@ -106,12 +106,12 @@ Then run the following command and supply your configuration.
 This will work for `dhcpcd (<=bullseye)` and `NetworkManager (>=bookworm)`
 
 ~~~bash
-$ source scripts/helperscripts/inc.networkHelper.sh && add_wireless_network 'YOUR_WIFI_INTERFACE' 'YOUR_WIFI_SSID' 'YOUR_WIFI_PASSWORD' YOUR_WIFI_PRIO
+source scripts/helperscripts/inc.networkHelper.sh && add_wireless_network 'YOUR_WIFI_INTERFACE' 'YOUR_WIFI_SSID' 'YOUR_WIFI_PASSWORD' YOUR_WIFI_PRIO
 ~~~
 
 For example:
 ~~~bash
-$ source scripts/helperscripts/inc.networkHelper.sh && add_wireless_network 'wlan0' 'homewifi' 'homewifipassword' 0
+source scripts/helperscripts/inc.networkHelper.sh && add_wireless_network 'wlan0' 'homewifi' 'homewifipassword' 0
 ~~~
 
 Some words to security and costs:
@@ -124,7 +124,7 @@ Be aware that everyone on that wifi can connect to your Pi and could at least co
 
 To always be able to connect to your phoniebox no matter what IP config the network has, be sure to know the hostname (default:raspberry) or change it to a more unique one.
 ~~~
-$ sudo nano /etc/hostname
+sudo nano /etc/hostname
 ~~~
 just put the name in there
 ~~~
@@ -134,7 +134,7 @@ phoniebox
 Save the changes with `Ctrl & O` then `Enter` then `Ctrl & X`.
 
 ~~~
-$ sudo reboot
+sudo reboot
 ~~~
 
 **Then always connect to your box, like this:**
@@ -160,14 +160,14 @@ Learn here why [to specify the audio iFace](https://github.com/MiczFlor/RPi-Juke
 
 If that doesn't work, check if the device is recognised by your Pi:
 ~~~
-$ cat /proc/asound/modules
+cat /proc/asound/modules
 0 snd_bcm2835
 1 snd_usb_audio
 ~~~
 This shows that device 1 is the usb audio card.
 Open the sound configuration file.
 ~~~
-$ sudo nano /usr/share/alsa/alsa.conf
+sudo nano /usr/share/alsa/alsa.conf
 ~~~
 Now replace the lines near the end of the file:
 ~~~
@@ -181,7 +181,7 @@ defaults.pcm.card 1
 ~~~
 [According to this post](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues/356) the better way is to add or modify file `/etc/asound.conf`. 
 ~~~
-$ sudo nano /etc/asound.conf
+sudo nano /etc/asound.conf
 ~~~
 And add the following content. You can change this, of course to match your settings:
 ~~~
@@ -196,7 +196,7 @@ ctl.!default {
 ~~~
 Now the audio card for the system is set to 1. Reboot the RPi:
 ~~~
-$ sudo reboot
+sudo reboot
 ~~~
 
 ### Audio worked, then you changed the sound card and it stopped working<a name="faqAudioChangedSoundcard"></a>
@@ -268,11 +268,11 @@ Jump to the section which covers [changes after changing the audio card](#faqAud
 
 ## Volume is generally too loud
 Issue found with Raspberry Pi 4 and HiFiBerry MiniAmp: Audio output is very loud despite low volumes (1..5%) set in Phoniebox can be solved on command line:
-1. Run `$ sudo alsamixer`
-a. If "device does not have any controls" appears while the soundcard is correct, exit alsamixer and run `$ sudo raspi-config` and via "System Options" -> "S2 Audio" select the soundcard. Then re-run alsamixer.
+1. Run `sudo alsamixer`
+a. If "device does not have any controls" appears while the soundcard is correct, exit alsamixer and run `sudo raspi-config` and via "System Options" -> "S2 Audio" select the soundcard. Then re-run alsamixer.
 2. Set volume to maybe 40% using arrow keys (up and down)
 3. Close using CTRL+C
-4. Store setting permanently using `$ sudo alsactl store`
+4. Store setting permanently using `sudo alsactl store`
 
 
 ## Fix broken youtube-dl while staying on same RPi-Jukebox-RFID releaseversion
