@@ -1,6 +1,87 @@
 # Phoniebox with read-only Filesystem
 
-In order to make the Phoniebox more resilient against sudden power loss a mostly read-only filesystem helps against filesystem corruption.
+In order to make the Phoniebox more resilient against sudden power loss a mostly read-only filesystem helps against filesystem corruption.   
+
+Using a read-only filesystem makes changes to the Phoniebox non-permanent or impossible.   
+This includes changes to folders where audio files are stored for example. Additionally settings, like the maximum volume allowed cannot be changed anymore.   
+Since this is not desired, this guide shows method to get a read-only filesystem with exception for folders that need to be writable to keep the features of the Phoniebox vital.   
+
+There are two methods available. Please choose which one fits your needs.   
+
+***With either method: Backup your system before applying changes.***   
+***Both methods are for intermediate Linux users.***
+
+## Method 1: Using overlay filesystem and bind mount
+
+> This method needs a separate partition or disk (USB stick for example) which is used for reading and writing.
+
+The raspberry operating system has the function to make the filesystem read-only built in, using an overlay filesystem.   
+That function makes the whole filesystem read-only.   
+Exceptions from that can be made using co called `bind mounts`.
+
+## Overview
+
+- Main filesystem is read-only
+- settings and audiofolders are stored on a separate partition or disk
+- settings folders and audiofolders are bind mounted read-write at their original places (at `/home/pi/RPi-Jukebox-RFID/settings/` and `/home/pi/RPi-Jukebox-RFID/shared/`)
+
+## Implementation
+
+> This is just an overview of the things to do. It assumes that the Phoniebox has an SD-Card only.   
+  Please check your situation and adopt these instructions to your needs.
+
+> There are guides for this on the internet - alternatively ask an AI chatbot on how to do it
+
+### Create alternative location and copy existing settings and audiofolders
+
+1. Backup your Phoniebox
+2. Insert a USB drive or create a separate partition on your SD-Card and format either one using an `ext4` filesystem   
+   > A USB drive is most likely the easier method   
+3. Create a folder to mount the partition or drive, like `sudo mkdir /mnt/USB-disk`
+4. Mount the new filesystem at the newly created folder (using `mount /dev/sda1 /mnt/USB-disk`)
+5. Copy audiofolders and settings to partition/drive like
+   * `cp --archive ~/RPi-Jukebox-RFID/settings/ /mnt/USB-disk/settings`
+   * `cp --archive ~/RPi-Jukebox-RFID/shared/ /mnt/USB-disk/shared`
+   > audiofolders are located in `shared` - `shared` contains some additional things that should be read-write, too   
+   > double check that the old folders and the new folders have the same permission (check with `ls -la ~/RPi-Jukebox-RFID/` and `ls -la /mnt/USB-disk`
+   > Potential output (identical for both, old and new folders)
+     ```
+     drwxrwxr-x  2 pi http     4096 Dec 25  2022 settings
+     drwxrwxr-x  4 pi http     4096 Dec 25  2022 shared
+     ```
+### Setup new locations on startup (boot)
+
+6. Setup autmatic mount of the usb stick on startup (boot) of the Phonibox in the file `/etc/fstab` like this:
+   > add a line like this - remember to adopt it to your needs, if needed. Check if your partition is different from `/dev/sda1`   
+   > Don't change existing text, unless you exactly know what you're doing
+   ```
+   /dev/sda1       /mnt/USB-disk/   ext4    defaults        0       0
+   ```
+7. Setup bind mounts to mount the `settings` and `shared` folder at startup at their old locations, but with read-write permissions in the file `/etc/fstab` like this:
+   ```
+   /media/pi/PHOBOX_STORAGE/shared/      /home/pi/RPi-Jukebox-RFID/shared/  none    bind    0       0
+   /media/pi/PHOBOX_STORAGE/settings/      /home/pi/RPi-Jukebox-RFID/settings/  none    bind    0       0
+   ```
+   > You can use the editor `nano` for this with `sudo nano /etc/fstab`. Read about how this editor works before.   
+   > These folders are mounted back to their "_old_" locations to keep the Phoniebox software working. It assumes those folders are at `/home/pi/RPi-Jukebox-RFID/`. The bind mount "links" them to the USB stick now - this is invisible to the Phoniebox software, so they are just where they need to be from the software's perspective.
+
+### Enable read-only filesystem in `raspi-config`
+
+8. Open a terminal and enter `sudo raspi-config`
+9. In the following menu go to `Advanced Options`, then chose `Overlay FS`. Confirm to anable the overlay fs (read-only filesystem) by chosing `yes`
+10. Reboot
+
+> After reboot you can still make changes everywhere. Those changes are gone after another reboot.   
+> To make permanent changes again:
+> * Disable Overlay FS (read-only filesystem), then
+> * reboot
+> * Make your desired changes
+> * Enable read-only filesystem again and
+> * reboot
+
+> If you have issues with this guide, [create an issue here](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues)
+
+## Method 2: Using mount and tmpfs
 
 First we need to mount a read-write Partition to /home/pi/RPi-Jukebox-RFID/shared/. This can bei either a further partition on the SD card or an USB drive connected to the Pi. If you want to store the shared partition on the sd card you need to first resize the main
 partition. In a normal raspbian install there is one small partition and one that fills the rest of the card. There is a good HOWTO on how to resize the partition here: <https://www.howtoforge.com/partitioning_with_gparted>
