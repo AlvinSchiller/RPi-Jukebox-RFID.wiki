@@ -1,8 +1,8 @@
 # Installing Phoniebox<a name="install"></a>
 
 > [!CAUTION]
-> RaspberryPi OS _Trixie_ is not yet supported. 
-> **Using RaspberryPi OS _Bookworm_ is the current recommendation.** 
+> Raspberry Pi OS _Trixie_ is not yet supported. 
+> **Using Raspberry Pi OS _Bookworm_ is the current recommendation.** 
 
 > [!IMPORTANT]
 > The Phoniebox software V2.x wiki pages have been mostly created for buster or earlier. As this should not be a problem in general, some instructions may not work out of the box on newer Raspberry Pi OS versions.
