@@ -1,7 +1,12 @@
 # Phoniebox Gallery
+
+Everyone builds an original!
+
 Every Phoniebox is an individual! 
 
-This is one of the most inspiring and gratifying experiences: Phoniebox is about Open Source *AND* Open Design. Feel free to share your [design](#designs) and visit the project's homepage: 
+This is one of the most inspiring and gratifying experiences: Phoniebox is about Open Source *AND* Open Design.
+
+Feel free to share your [design](#designs) and visit the project's homepage: 
 [English](https://phoniebox.de/index-en.html) | [Deutsch](https://phoniebox.de/)
 
 * [Calendars](#calendars)
