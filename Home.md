@@ -15,11 +15,6 @@ See innovation, upcycling and creativity in the [Phoniebox Gallery](GALLERY)
 
 ## Notice
 
-> [!CAUTION]
-> Do NOT use the latest RaspberryPi OS Bookworm release (also don't upgrade via apt) with the new kernel 6.6, if you need to use GPIO components . There have been incompatible changes for the RPi.GPIO library, so Buttons, Shims and Rfid Reader usage can be broken ([#2295](https://github.com/MiczFlor/RPi-Jukebox-RFID/discussions/2295)).
->
-> **Using RaspberryPi OS _Bullseye_ is the current recommendation as it does not use the new kernel.**
-
 > [!NOTE]
 > Currently Version 2 is the default for Phoniebox. 
 >
