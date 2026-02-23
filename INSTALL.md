@@ -1,5 +1,9 @@
 # Installing Phoniebox<a name="install"></a>
 
+> [!CAUTION]
+> RaspberryPi OS _Trixie_ is not yet supported. 
+> **Using RaspberryPi OS _Bookworm_ is the current recommendation.** 
+
 > [!IMPORTANT]
 > The Phoniebox software V2.x wiki pages have been mostly created for buster or earlier. As this should not be a problem in general, some instructions may not work out of the box on newer Raspberry Pi OS versions.
 > If you encounter problems please head to the [issue](https://github.com/MiczFlor/RPi-Jukebox-RFID/issues) or [discussion](https://github.com/MiczFlor/RPi-Jukebox-RFID/discussions) section.

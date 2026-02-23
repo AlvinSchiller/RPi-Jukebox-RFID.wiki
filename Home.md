@@ -15,6 +15,10 @@ See innovation, upcycling and creativity in the [Phoniebox Gallery](GALLERY)
 
 ## Notice
 
+> [!CAUTION]
+> RaspberryPi OS _Trixie_ is not yet supported. 
+> **Using RaspberryPi OS _Bookworm_ is the current recommendation.** 
+
 > [!NOTE]
 > Currently Version 2 is the default for Phoniebox. 
 >
