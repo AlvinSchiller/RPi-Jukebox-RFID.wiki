@@ -18,14 +18,35 @@ This project has been tested on Raspberry Pi model 1, 2, 3, 4, and Zero.
 
 ## Install Raspberry Pi OS (previously Raspbian) on your RPi
 
-There are a number of operating systems to chose from on the [official RPi download page](https://www.raspberrypi.org/software/operating-systems/).
+This instruction uses the official [Raspberry Pi Imager](https://www.raspberrypi.com/software/).
 
-Currently we recommend to use the latest [**legacy**](https://www.raspberrypi.org/software/operating-systems/#raspberry-pi-os-legacy) release image.
-- **Use the 'lite'-Version** (configuration via ssh). If you need the Desktop UI you may need to fix some audio things (see https://github.com/MiczFlor/RPi-Jukebox-RFID/discussions/2267#discussioncomment-8556789).
+We recommend using the latest [**Legacy Lite**](https://www.raspberrypi.org/software/operating-systems/#raspberry-pi-os-legacy) release image.
+- The Lite-Version uses ssh for configuration. If you need the Desktop UI you may need to fix some audio things (see https://github.com/MiczFlor/RPi-Jukebox-RFID/discussions/2267#discussioncomment-8556789).
 
-Installation steps:
+### For Raspberry Pi Imager Version >= 2.0.0
+
 1. Connect a Micro SD card to your computer (preferable an SD card with high read throughput)
-1. Download the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and run it
+1. Start the Raspberry Pi Imager
+1. Model: select "No filtering"
+1. OS: select "Raspberry Pi OS (other)"
+    * Select **Raspberry Pi OS (Legacy) Lite** (prefered for Phoniebox)
+        * if you need a desktop environment, select the non lite version
+1. Storage: Select your Micro SD card (your card will be formatted)
+1. Customize: 
+    * Hostname: choose hostname for the network (e.g. "phoniebox")
+    * Localization: choose acording to your location
+    * User: ⚠️ Username MUST be `pi`. Other usernames are not supported. Choose a password
+    * Wifi: provide your wifi settings
+    * Remote: Enable SSH with "Use password authentication"
+1. Click `Write`
+1. Confirm the next warning about erasing the SD card with `Yes`
+1. Wait for the imaging process to be finished (it'll take a few minutes)
+1. Plug the SD into your Pi and optionally connect keyboard, monitor and mouse. And fire it up.
+
+### For Raspberry Pi Imager Version < 2.0.0
+
+1. Connect a Micro SD card to your computer (preferable an SD card with high read throughput)
+1. Start the Raspberry Pi Imager
 1. Click on "Choose Device" and select "No filtering"
 1. Click on "Choose OS" and select "Raspberry Pi OS (other)"
     * Select **Raspberry Pi OS (Legacy) Lite** (prefered for Phoniebox)
@@ -49,8 +70,7 @@ Installation steps:
 1. Click `Write`
 1. Confirm the next warning about erasing the SD card with `Yes`
 1. Wait for the imaging process to be finished (it'll take a few minutes)
-
-Plug the SD into your Pi and optionally connect keyboard, monitor and mouse. And fire it up.
+1. Plug the SD into your Pi and optionally connect keyboard, monitor and mouse. And fire it up.
 
 See the  [official RPi guide](https://www.raspberrypi.org/documentation/computers/getting-started.html) for further information.
 
